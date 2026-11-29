@@ -1,385 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-11-28T13:25:14+09:00",
+ "updated_at": "2026-11-29T12:23:47+09:00",
  "entries": [
-  {
-   "url_hash": "e4ac1d3f295acd6002b61261949e9040b5dc3cd2",
-   "url": "https://techcrunch.com/2026/10/24/forced-to-pick-groks-ai-model-chooses-republicans-openais-picks-democrats/",
-   "simhash": "84c6d91714dc9481",
-   "event_key": "5b5e90d162fc3d08adf0a3fb54e57aebd2f4aad3",
-   "title": "Forced to pick, Grok’s AI model chooses Republicans. OpenAI’s picks Democrats.",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "chooses",
-    "democrats",
-    "forced",
-    "model",
-    "openai",
-    "republicans"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "291ce9d20d65f8ff5e35622b2f18c5a33f662293",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qQ212WDZ6S01oZ1AzNEZiYlpKTEVXeVRjZEpiWmhQbHdTVEdBUmxraHltV3c3VEp5NHlFeW80YzhhbVBmUzliT0NlUXh4TkFKZHg3dndIRjViRklpVHRBdtIBeEFVX3lxTE5YeUluaWppZjREX0tMV1hLeUtIeUFpSlBQamdMU0xCTjJYV3RhN0ZYb25OY1o3QTBGc2lYdUxjXzNfYXVDQloyVENXZFBCSEpoWi03QTkyT0JQZEEyblVCN24zNmFLVDN1RTkwZnFhV0l6SnVMMmlTSw?oc=5",
-   "simhash": "75b2850e64f92dcd",
-   "event_key": "c2de0a1a40d6981f63a01c0e19dfffeb88b47ea0",
-   "title": "\"GPU 아닌 메모리가 발목 잡는다\"…AI가 바꾼 반도체 판도 변화",
-   "source": "뉴시스",
-   "category": "ai",
-   "tokens": [
-    "gpu",
-    "메모리",
-    "바꾼",
-    "발목",
-    "아닌",
-    "잡는다"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "dbe76530e9896fc9916adb72c771caca0b8db0a3",
-   "url": "https://techcrunch.com/2026/10/24/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "simhash": "633d8d1375ce6aa5",
-   "event_key": "b51334b9bb36ae07b8f92bcff1f457f6ef4521e8",
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "didn",
-    "graveyard",
-    "list",
-    "projects",
-    "running",
-    "startups"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "9b8120e0fa72918c6be6762f34a977da953f0cda",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBVREE1RHI5WTJFVXNEWHVHUkNrQkZxZ2dMdnBtREtFVnR3WDhzMElTOFUtdlJrWDh4Y2xGNkNXc0RfV2w4X0hNbkZUTWF5NjBCcEV3eEVIVEZ6TVVpTHBqMXE3Y21tWVE?oc=5",
-   "simhash": "85a1909742cf4b6f",
-   "event_key": "a75d823342474f52989869786ea11f87791f1def",
-   "title": "반도체 소부장, AI 타고 ’훨훨’…글로벌 진출 확대",
-   "source": "연합뉴스TV",
-   "category": "ai",
-   "tokens": [
-    "글로벌",
-    "소부장",
-    "진출",
-    "타고",
-    "확대",
-    "훨훨"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "415c1fc18c354ec6a508fabb55c6d5296ac968fb",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQVTNzSkZUQnFFU3l0VmdyVmNOeUliOEMwaklCYlMxOWN0WS1mMXIzNmxpMGx5NGxUY0pjdUJKaDAzWXZvWHBFSFJHckotVkNrNFHSAVNBVV95cUxORl9MeTRNMktDM0F2MjlCRnprel85ZUFKUWhyWGNxdWJLVlhfLXNJSzdQdlVZLXl1WUMzb3Z1UjRxT3k0WmlHSjM1ckNUTGJ6aWw3UQ?oc=5",
-   "simhash": "f6d6b3e26bd887db",
-   "event_key": "5d86f36e479870b7e25f779efd5c7fd9d332cec4",
-   "title": "美, 중국 AI·첨단 반도체 투자 옥죈다…생명공학까지 규제 확대",
-   "source": "서울경제",
-   "category": "ai",
-   "tokens": [
-    "규제",
-    "생명공학",
-    "옥죈다",
-    "중국",
-    "첨단",
-    "확대"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0759a7f4986928415b0db965359514a56e79a292",
-   "url": "https://www.venturesquare.net/1122608/",
-   "simhash": "d6f27ed64767b607",
-   "event_key": "85fc6dcdafb3683f491ee288c3863c3a845a1abb",
-   "title": "지역 이전 스타트업에 최대 6억원…창업도시 10곳, 기업 정착까지 이끌 수 있을까",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "기업",
-    "억원",
-    "있을까",
-    "지역",
-    "창업도시",
-    "최대"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2dbfe6b5456951beb2ad941cdc2b7c629ee1f2a0",
-   "url": "https://platum.kr/archives/296915?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b3%25bc%25ec%2588%2598%25ec%259b%2590-%25eb%25a1%259c%25eb%25b4%2587%25ec%259d%25b4-%25eb%25ac%25bc%25eb%25a5%2598%25eb%25a1%259c-%25ea%25b0%2584-%25ec%259d%25b4%25ec%259c%25a0-%25ec%25a0%2584%25ed%2599%2594%25ec%2584%25b1-%25eb%258c%2580%25ed%2591%259c-%25ec%258b%25a0%25ea%25b0%2584%25ec%259d%25b4-%25ec%25a7%259a",
-   "simhash": "883b0c4c1a0264ee",
-   "event_key": "956a7d335ed500fcb8f812af5a6f960fccc2e540",
-   "title": "과수원 로봇이 물류로 간 이유, 전화성 대표 신간이 짚은 농식품 스타트업 92곳의 사업화",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "과수원",
-    "농식품",
-    "로봇",
-    "물류",
-    "사업화",
-    "전화성"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2203bd1a772ab1e2b9393af5d51e360dfc54175b",
-   "url": "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
-   "simhash": "a5ff7fcb3430fa2d",
-   "event_key": "6ccf912147ad471e6cc1e0f09cab24c000086ca1",
-   "title": "Former OpenAI science lead launches Warp Science to automate wet labs with robots",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "automate",
-    "former",
-    "launches",
-    "openai",
-    "robots",
-    "science"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "524cd08eca42e99e6e5d2fcf001032696c94995f",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWHJKN3pSeFJ5LUE4WmlreTFrZEZzSFJ2eGV1Y21OWDRRN0ZUTVpTWllHb3FLWlNkNWRLWDNsZE51RVluVXlPaldwbmpncE52Y0RLQ19EeUpScVRJeHFRX2hTeE1kTzNZaTYxYmF0V0g1RVpxcHBnc2lUb1VEN2o0Yg?oc=5",
-   "simhash": "8e230cac22029337",
-   "event_key": "e62b77e23695346198f025c1bf4392b115c4c226",
-   "title": "“대출·상환유예만으론 부족”…소상공인대회서 정책 전환 촉구",
-   "source": "이데일리",
-   "category": "biz",
-   "tokens": [
-    "대출",
-    "부족",
-    "상환유예만으론",
-    "소상공인대회서",
-    "전환",
-    "정책"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f80c4bbdb8d6f14796b2ac73993c90b835082432",
-   "url": "https://philipotoole.com/twelve-years-of-distributed-sqlite/",
-   "simhash": "1435cad1b039565b",
-   "event_key": "6d12112ea137a96ec73d10f699b083e7e0a6d81d",
-   "title": "Twelve years of distributed SQLite",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "distributed",
-    "sqlite",
-    "twelve",
-    "years"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8912df83a8373cf557e5e447a638e259be592a97",
-   "url": "https://www.yna.co.kr/view/AKR20261024053200001",
-   "simhash": "8eb7c2a59fddc930",
-   "event_key": "baabacb3a386c09634b072b5cfa7bee1e49e85fa",
-   "title": "법무장관 檢출신 박균택·양부남 2인 압축…李대통령 막판 고심",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "대통령",
-    "박균택",
-    "법무장관",
-    "압축",
-    "양부남",
-    "출신"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ff4e323de18477147093b4bc1cbc21f08179e90a",
-   "url": "https://www.yna.co.kr/view/AKR20261024040400001",
-   "simhash": "1889c6249403fb6f",
-   "event_key": "10e20e7a64232972109f4876744b83a32c8b1f73",
-   "title": "조작기소 특검법안 처리 시동거는 與…'曺문제'도 연내매듭 목표",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "문제",
-    "시동거",
-    "연내매듭",
-    "조작기소",
-    "처리",
-    "특검법안"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b583b277a0ab25636748efd35f097d0a6cc625b9",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008813212",
-   "simhash": "0387b2941be04faf",
-   "event_key": "cab0d87f0040597ecd9728bf2cd075a03355b2f7",
-   "title": "윤건영 \"김정은, 왕후닝 만남…당초 리창 계획 변경\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "계획",
-    "당초",
-    "리창",
-    "만남",
-    "왕후닝",
-    "윤건영"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1a87b239933b698f10604bf22295ddba575bb9bd",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008813587",
-   "simhash": "06a1fc72ca9d8448",
-   "event_key": "69919aa6ee1ffb84302f7bf853451745dd100385",
-   "title": "북한 \"한국, 자체 핵무기 개발하겠다는 건가\"…유엔서 남북 설전",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "개발하겠다",
-    "북한",
-    "유엔서",
-    "자체",
-    "한국",
-    "핵무기"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3f8acb8f163e07c882d226f297ce60e9c5c34323",
-   "url": "https://www.mk.co.kr/news/politics/12184887",
-   "simhash": "f253cca209d0c850",
-   "event_key": "3e65fec419bb8a85e04e250c2c372a42a689e256",
-   "title": "[속보] 여당 정보위 간사 “김정은, 중국서 리창 아닌 왕후닝 만났다…계획변경”",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "계획변경",
-    "만났다",
-    "여당",
-    "왕후닝",
-    "정보위",
-    "중국서"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "cec8687397fb1db8d9b154ba9c599bf2dffc7acf",
-   "url": "https://www.theguardian.com/politics/2026/oct/25/andy-burnham-says-he-wants-honest-discussion-about-freedom-of-movement-with-eu",
-   "simhash": "96433c28c1a80d00",
-   "event_key": "9df0bb6fc3fd92dc8412f17297501570bf5d3265",
-   "title": "Andy Burnham says he wants ‘honest discussion’ about freedom of movement with EU",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "burnham",
-    "discussion",
-    "freedom",
-    "honest",
-    "movement",
-    "wants"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8869d0c82143ba0cf671b1896374ad3a07ace95d",
-   "url": "https://www.theguardian.com/world/2026/oct/24/lula-da-silva-supporters-rally-eve-brazil-election-runoff-bolsonaro",
-   "simhash": "76e2cbdb8ddc1691",
-   "event_key": "6f319f667568631de130c444df576b273be2c6cd",
-   "title": "More than one million Lula supporters rally on eve of Brazilian election runoff",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "brazilian",
-    "election",
-    "million",
-    "rally",
-    "runoff",
-    "supporters"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a410ce36da580d888db1ea9eb07a28edebc89874",
-   "url": "https://www.aljazeera.com/economy/2026/10/24/how-have-democrats-policies-shifted-since-the-last-major-us-election?traffic_source=rss",
-   "simhash": "8abac79b22991111",
-   "event_key": "9b4a55a5457e11e8905c0dc50b177901475b65ae",
-   "title": "How have Democrats’ policies shifted since the last major US election?",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "democrats",
-    "election",
-    "major",
-    "policies",
-    "shifted",
-    "since"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "bc0af080b9e19bbd738e7a673dfe65c26e243447",
-   "url": "https://www.aljazeera.com/video/inside-story/2026/10/24/could-israels-military-crackdown-influence-tuesdays-election?traffic_source=rss",
-   "simhash": "a42e6d9b11b952d0",
-   "event_key": "cacbe10d1182e287cf9bf9b5958934e88ed6be50",
-   "title": "Could Israel’s military crackdown influence Tuesday’s election?",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "crackdown",
-    "election",
-    "influence",
-    "israel",
-    "military",
-    "tuesday"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5743e620e8f94d9424d55ffbb36ae536f0194fd3",
-   "url": "https://www.bbc.co.uk/news/articles/cqd09k1k7532o?at_medium=RSS&at_campaign=rss",
-   "simhash": "b4a2d090c909c4d9",
-   "event_key": "b2478a4736454446a5c37a936f43c8ab942e0991",
-   "title": "Palestinian families displaced as Israeli forces demolish Hebron homes",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "demolish",
-    "displaced",
-    "families",
-    "forces",
-    "israeli",
-    "palestinian"
-   ],
-   "sent_at": "2026-10-25T09:41:12+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "bf7f18e0418c7776f9fc7fa37af8a7e82508f5b0",
    "url": "https://techcrunch.com/2026/10/25/grok-releases-the-first-seven-minutes-of-its-ai-generated-odyssey/",
@@ -12022,6 +11644,374 @@
    ],
    "sent_at": "2026-11-28T13:25:14+09:00",
    "followup_count": 0
+  },
+  {
+   "url_hash": "7441c59b5063247a349c7272a88b2615bbb1673a",
+   "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+   "simhash": "b59d7812651ab790",
+   "event_key": "624f03b37332685125467e274813b419fe3d6580",
+   "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "anthropic",
+    "claude",
+    "denies",
+    "sabotage",
+    "trained",
+    "work"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ddb36794339fcee5490475c6da04ad17fa3eec05",
+   "url": "https://www.etnews.com/20261127000003",
+   "simhash": "cd79bf0bb6ec1bed",
+   "event_key": "eea32bda358ad80e40d81e5bdec679988553556b",
+   "title": "은행권 'GPU 확보전' 불붙었다",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "gpu",
+    "불붙었다",
+    "은행권",
+    "확보전"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "0658f00a015759a4ac4e38c04256f2540a441187",
+   "url": "https://www.etnews.com/20261127000264",
+   "simhash": "e8e78a82d2456df7",
+   "event_key": "abb92be8ad7eb346c0fd35ae300edea01cbead42",
+   "title": "[국가AI전략위원회 지역특위] 5극·3특 시대, 지역 AX와 K-AI 도시를 잇다",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "도시",
+    "잇다",
+    "지역"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "da0dc6110f1178a441f33fc8469d8721d237ac83",
+   "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+   "simhash": "51304b9265d38027",
+   "event_key": "f340b90b62e3395dc95c97cc03bfa8c3be53c1a9",
+   "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "accuses",
+    "countersuit",
+    "openai",
+    "pressuring",
+    "unlawfully",
+    "vendors"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b2cd59aa6d3d4bd75a0b855bf28f1370f997e8e7",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03LUp5eFdiTEtsQnV4djYyY1A4X1h1T2ZtdkxwTVQtYTE0SVk3aUxMWDNlM1NSaDFuYVRZenFtbGxDOXF0b0tBd01oUEtJQjUwMGpWc3duOUh6dnpMVnZHUjdLajRIRWc?oc=5",
+   "simhash": "d5705bc64d01ce68",
+   "event_key": "157be2fcebb70b7b8073421b9809defc877c7bee",
+   "title": "지스트 안창욱 교수팀, AI로 래퍼 김하온의 음색·랩 스타일 구현…SNS 영상 조회 수 700만회 돌파",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "sns",
+    "교수팀",
+    "김하온",
+    "스타일",
+    "안창욱",
+    "지스트"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "499d2bce22276d29b5836476378a9d136cfaf136",
+   "url": "https://platum.kr/archives/299682?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2586%258c%25ec%2583%2581%25ea%25b3%25b5%25ec%259d%25b8-%25eb%25a7%2588%25ec%25bc%2580%25ed%258c%2585-ai%25c2%25b7%25eb%25b3%25b4%25ed%2597%2598%25ec%25b2%25ad%25ea%25b5%25ac-%25ec%2595%25b1-kt%25ec%2599%2580-%25ec%2586%2590%25ec%259e%25a1%25ec%259d%2580-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-6",
+   "simhash": "8f1308e6afa2198c",
+   "event_key": "6b06df25ccc67bae4da447fcf8733548d33260fd",
+   "title": "소상공인 마케팅 AI·보험청구 앱, KT와 손잡은 스타트업 6곳 협력 성과 공유",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "공유",
+    "마케팅",
+    "보험청구",
+    "성과",
+    "손잡",
+    "협력"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "944304b8db804136e82421d7fc1919b169e6326e",
+   "url": "https://platum.kr/archives/299581?utm_source=rss&utm_medium=rss&utm_campaign=kaist-%25ea%25b5%2590%25ec%259b%2590%25ec%25b0%25bd%25ec%2597%2585-%25ec%2598%25a4%25ed%2581%2590%25ed%258b%25b0-%25ec%259b%2590%25ec%259e%2590-1200%25ea%25b0%259c-%25eb%25b0%25b0%25ec%2597%25b4%25ed%2595%259c-%25ec%2596%2591%25ec%259e%2590%25ed%2594%2584%25eb%25a1%259c%25ec%2584%25b8%25ec%2584%259c-%25ed%2585%258c",
+   "simhash": "d265a72262e7c42d",
+   "event_key": "2e907965e5ffaa557391c800089c277bdcce7072",
+   "title": "KAIST 교원창업 오큐티, 원자 1,200개 배열한 양자프로세서 테스트베드 구축… 연구진 7명 공동창업자 합류",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "kaist",
+    "공동창업자",
+    "교원창업",
+    "양자프로세서",
+    "오큐티",
+    "테스트베드"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "70547830df95c59d731a4a26586112b7c5ffebef",
+   "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+   "simhash": "33e97396b808c175",
+   "event_key": "3ab3302c97f4c5d6abb95bfe392c48623f5be16f",
+   "title": "This new sports app is designed specifically for women’s sports",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "app",
+    "designed",
+    "specifically",
+    "sports",
+    "women"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c9209ee2080d8f723443084eb5a57de02cc27fe6",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GbHhfZ2pKYlJtYXJkMjRhTk9jYm11VXNYNmY1ZVVPWE44d1JCUjhSQ0EycVpnQUhtTVZVcUVGVTl2Yml1TWx6eDJNYlB4d2FnZVFTdzBn?oc=5",
+   "simhash": "05244a36e3a1ab1d",
+   "event_key": "7f7ebc032f6cee0c0faf86e4ff14d8e34c7d045d",
+   "title": "계명대 창업기업 미오플래닛, 뷰티 소상공인 겨냥한 AI 광고 플랫폼 개발",
+   "source": "매일경제",
+   "category": "biz",
+   "tokens": [
+    "겨냥한",
+    "계명대",
+    "미오플래닛",
+    "뷰티",
+    "창업기업",
+    "플랫폼"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7e44fa4e8d4d50156a2b952c7a07d6801e59a233",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "simhash": "85e647cad9c47ec2",
+   "event_key": "43255cdaf83d1193e22bb3928e8a556bcc00ff95",
+   "title": "PocketBase has moved off GitHub",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "github",
+    "moved",
+    "pocketbase"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "26fabe8fbdbbefe8f7466990ae691d050131fa6c",
+   "url": "https://www.khan.co.kr/article/202611291144001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "3aa4c87808c90227",
+   "event_key": "f0132cd1e78a2dbd5fa29ba154fc98a76e235af1",
+   "title": "[단독]이임성 특검 후보자 “검사가 기소했으면 책임 있게”…형사제도 개편엔 “헛소리 경연대회”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "개편엔",
+    "경연대회",
+    "기소했으면",
+    "이임성",
+    "형사제",
+    "후보자"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f41ed605bcf82dd496b488bec1280461555a43f6",
+   "url": "https://www.khan.co.kr/article/202611291106001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "71ce8ad3edfec296",
+   "event_key": "e7216c565a896e3df1c3b1b047cf7c6b9cc181cc",
+   "title": "“15명 단체장 중 6명 법정에”···충남 시장·군수 줄줄이 수사·재판",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "군수",
+    "단체장",
+    "법정",
+    "시장",
+    "줄줄",
+    "충남"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e1e2a6e4f69903d47e24955b405f5097cae28df7",
+   "url": "https://www.yna.co.kr/view/AKR20261127121800054",
+   "simhash": "984e185aded39180",
+   "event_key": "6a17c886f2af8c3fee2ea1e371731e0f039f927d",
+   "title": "전남광주 통합지원금 투자 밑그림 정부에 미리 제시…왜?",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "미리",
+    "밑그림",
+    "전남광주",
+    "정부",
+    "통합지원금",
+    "투자"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e343c1ae7840664b6360f33c3219c068212831c3",
+   "url": "https://www.yna.co.kr/view/AKR20261129027600001",
+   "simhash": "95f9b0e13ac04210",
+   "event_key": "d22353e7553e0c78856e0c131cb615a270582a21",
+   "title": "與, 법관회의 하루 앞두고 \"조희대 지키는 데 그쳐선 안 돼\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "그쳐선",
+    "법관회",
+    "앞두고",
+    "조희대",
+    "지키",
+    "하루"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7e5137eb9df63f30c7ddc869ba6541d157b5b731",
+   "url": "https://www.mk.co.kr/news/economy/12220865",
+   "simhash": "214010b18e4d8ea4",
+   "event_key": "680b7b116ee824e2bab3aae3016affb7d5d45903",
+   "title": "“할인쿠폰 오픈런” 美 블프 소비 역대급...금리인상 우려도",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "금리인상",
+    "블프",
+    "소비",
+    "역대급",
+    "오픈런",
+    "할인쿠폰"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f405709e14fed576af0658505cf3284769726494",
+   "url": "https://www.aljazeera.com/news/2026/11/29/can-the-us-regain-influence-in-the-sahel?traffic_source=rss",
+   "simhash": "54df23599e6f32ce",
+   "event_key": "e97c14cb0aab15c8f394bd24cdf6cfdf82d24b6e",
+   "title": "Can the US regain influence in the Sahel?",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "influence",
+    "regain",
+    "sahel"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ab8173144114adaddbb1e8d709a56b77b3006730",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/police-officer-set-on-fire-during-albania-protests?traffic_source=rss",
+   "simhash": "2f8256cf7b5cb42f",
+   "event_key": "e291ab41a8c425c1dfbc3b0663bd3280018dc6dd",
+   "title": "Police officer set on fire during Albania protests",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "albania",
+    "during",
+    "fire",
+    "officer",
+    "police",
+    "protests"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "201388b0d5d6d8b7441fa14dc51f2a89ff6b9f55",
+   "url": "https://www.yna.co.kr/view/AKR20261129018000009",
+   "simhash": "21c2d32e20002046",
+   "event_key": "f8e47aa82a2cfb01058f01171ed5ed7252c1450a",
+   "title": "\"젤렌스키, '푸틴의 자존심' 크림대교 완파 지시\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "완파",
+    "자존심",
+    "젤렌스키",
+    "지시",
+    "크림대교",
+    "푸틴"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d39cf1f4032a4bb2cd21f1c461bf287c1774a398",
+   "url": "https://www.yna.co.kr/view/AKR20261129012151073",
+   "simhash": "1bd31c9be4de6987",
+   "event_key": "86d8871e0f1fc4b635d2a146e09028d7ce64cdb7",
+   "title": "\"12월 초 북중정상회담 가능성\"…단둥 압록강변 호텔 예약 중단(종합)",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "가능성",
+    "단둥",
+    "북중정상회담",
+    "압록강변",
+    "예약",
+    "호텔"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "15e872c3b0339fc7e305c6461308788a736b62f8",
+   "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+   "simhash": "ad4af971659ed57d",
+   "event_key": "0303c90f6d6019ccb70b64d2e766054997de1924",
+   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "clinic",
+    "israeli",
+    "killed",
+    "medical",
+    "staff",
+    "strike"
+   ],
+   "sent_at": "2026-11-29T12:23:47+09:00",
+   "followup_count": 1
   }
  ]
 }
