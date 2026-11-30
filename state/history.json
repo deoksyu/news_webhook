@@ -1,383 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-11-29T12:23:47+09:00",
+ "updated_at": "2026-11-30T12:51:16+09:00",
  "entries": [
-  {
-   "url_hash": "bf7f18e0418c7776f9fc7fa37af8a7e82508f5b0",
-   "url": "https://techcrunch.com/2026/10/25/grok-releases-the-first-seven-minutes-of-its-ai-generated-odyssey/",
-   "simhash": "4b1c828328af6552",
-   "event_key": "c2533fdab81c481be685d5d535fc142a8f372e41",
-   "title": "Grok releases the first seven minutes of its AI-generated ‘Odyssey’",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "first",
-    "generated",
-    "minutes",
-    "odyssey",
-    "releases",
-    "seven"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a32ee2905bc32235221aac68b96d3cbc9d74e479",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9RYTJ2WG8yMW00bXRDdFhxQ0xtOEJzTWhzQVNIOVhLQlhiUFllR09aLWxkSjAzQUp4bnlKU0d3Zi1RUURjaVpjSFR3M2ZLbExXMnNmVg?oc=5",
-   "simhash": "7677c60b2718dfe4",
-   "event_key": "163c4086b175338d906c10eb3d0fd38597d0cb71",
-   "title": "진옥동 ‘피지컬 AI 중심지’ 中 선전 방문…인공지능 혁명 직접 챙긴다",
-   "source": "매일경제",
-   "category": "ai",
-   "tokens": [
-    "방문",
-    "선전",
-    "중심지",
-    "진옥동",
-    "챙긴다",
-    "피지컬"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "52c1883660bd04eba151b1101b140e1e77b5e834",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkNUE5S296ZEs0dFZFZkgzZHp0WGpOQURBQzdqSkRGbnhtZ2x5aDg1dUpsVV9zRkhEcnpjTlBUVnhjTHUxdFN2cks4UHNtWnZfcW1vU0x6MVJwQdIBWEFVX3lxTFAzdkdBcnItLVRFVFBYMlJPWm9wTjFldWtHUFB1bmRwallNUV9tUGZSOTlMSllaMzJ2MWQ3N2pHb1N4Y3lENXZZbVNMQkpwYXhSeGN3aERoTzk?oc=5",
-   "simhash": "719917aed67ef2f7",
-   "event_key": "c5d965f5938d747925970794ed5d3334430c460c",
-   "title": "반도체 클러스터 광주에서 AI 반도체 기술 전시회...취업박람회도 열려",
-   "source": "아주경제",
-   "category": "ai",
-   "tokens": [
-    "광주",
-    "기술",
-    "열려",
-    "전시회",
-    "취업박람회",
-    "클러스터"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "65911dd7c2ac7ba3ec307d1f06c39f608416e6fe",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzaWdDN0dYU0lwcFJTTEhtaEpJcUREeVN0OThzMklQZHdYZU01aWk1WXpaWlR6RlFBcDFaNHBMZlQzM3J1cDJYLWxaSVdFc2dndzdURThZNU1oaFhnMUl1ZdIBeEFVX3lxTE5zVEx1LWpzSzFuS25RRjcxbzVoUkNFT2dIMzhnRTBITjFKUGJ4WFlJeWhBeHFXQkJObDliSVJDS2R5UW5vdEVHMkgwTnRZQmt6NVptRlNDVHJLbElTdGtVOUhKbTFPTnRFQnQ0SDJXZjlqcTMwZ2ppMQ?oc=5",
-   "simhash": "5b8960e4be5e828a",
-   "event_key": "ae26f33c5ea393af2102b59d71c8eb6045451fcc",
-   "title": "폴라리스오피스, 생성형 AI 활용 기업 보안시장 공략",
-   "source": "뉴시스",
-   "category": "ai",
-   "tokens": [
-    "공략",
-    "기업",
-    "보안시장",
-    "폴라리스오피스",
-    "활용"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "efda2609c622351c869e16985f66da5d1d0feb3c",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YdVFfbXFxck4zN0hTSFAzcENZTm5ZMFVMYlMyWXJyNUxRa3VZb1lQQmc3M0duVW44eEk4S0dCdFhGZ0pzVHMtekJLWVBLUQ?oc=5",
-   "simhash": "35aefaf969fa2764",
-   "event_key": "e9a38d436386b38656dd364e1531ff63056eeb61",
-   "title": "경북, 반도체·드론·미래차 투자와 피지컬 AI 협력 잇는다",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "경북",
-    "드론",
-    "미래차",
-    "잇는다",
-    "피지컬",
-    "협력"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7c80e18304945a3eaf67c429c4224bcbeef82fda",
-   "url": "https://platum.kr/archives/296795?utm_source=rss&utm_medium=rss&utm_campaign=ai-%25eb%25b2%2584%25eb%25b8%2594%25eb%25a1%25a0-%25ec%2586%258d%25ec%2597%2590%25ec%2584%259c-%25ec%259d%25b4%25ec%259d%25b5-%25eb%2582%25b4%25eb%258a%2594-%25ed%2595%2599%25ec%258a%25b5-%25eb%258d%25b0%25ec%259d%25b4%25ed%2584%25b0-%25ea%25b3%25b5%25ea%25b8%2589%25ec%2582%25ac-%25ed%2594%258c%25eb%25a6%25ac%25ed%2586%25a0",
-   "simhash": "8b287906164d9493",
-   "event_key": "77ae64b0b0ff146f5e028c9b66a602a62414d815",
-   "title": "AI 버블론 속에서 이익 내는 학습 데이터 공급사, 플리토의 수익 구조",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "공급사",
-    "데이터",
-    "버블론",
-    "속에서",
-    "이익",
-    "플리토"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "251148042839dcd3885218c27bd9376d94a5f573",
-   "url": "https://www.venturesquare.net/1122669/",
-   "simhash": "96b46a635dcc538c",
-   "event_key": "2fd80f0e8da5b720bda8535cca56c86f8ab478cd",
-   "title": "“AI가 추천하는 브랜드를 설계한다”… 스토어링크, AI 마케팅 플랫폼으로 전환",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "마케팅",
-    "브랜드",
-    "설계",
-    "스토어링크",
-    "추천하",
-    "플랫폼"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "016a2813f783e5110bfdbe871abb45b88974ac05",
-   "url": "https://techcrunch.com/2026/10/22/investors-break-down-how-founders-can-raise-a-series-a-today/",
-   "simhash": "de14c6baca8f1c00",
-   "event_key": "bc95173368b4c27fd3a55ee980510e8d3a9fefdc",
-   "title": "Investors break down how founders can raise a Series A today",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "break",
-    "founders",
-    "investors",
-    "raise",
-    "series",
-    "today"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b4a35c7f657f6220427fb5696e2075a7a6397870",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tSkhxMFQwUEE1bEt4aVJvUkFHMVhRZUh6U2RJOU1KRktWeFBHVE5PYkJGdk9uS1h5aW5rOXdVcV9wN3dCTGllQ1NOX284d3J6Rk1ydEZmdDAzNk1pV18w?oc=5",
-   "simhash": "8546ed6b07501081",
-   "event_key": "5ebada1fa3a8ce8c8e246c49ac24ad512299f45c",
-   "title": "\"월 임대료 1만원에 빈 점포 쓰세요\"…부산시, 창업자·소상공인 모집",
-   "source": "뉴스1",
-   "category": "biz",
-   "tokens": [
-    "만원",
-    "부산시",
-    "쓰세요",
-    "임대료",
-    "점포",
-    "창업자"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "89e06d81e035773e874b16087863c67464a33c9c",
-   "url": "https://imaginationlibrary.com/",
-   "simhash": "a7065483a7082560",
-   "event_key": "01f09d286e2d651241033247489737cbfca65e3e",
-   "title": "Dolly Parton's Imagination Library",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "dolly",
-    "imagination",
-    "library",
-    "parton"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "63f1f321c74e28c146753d84055ec1006ff40f1a",
-   "url": "https://www.yna.co.kr/view/AKR20261025034100371",
-   "simhash": "622aa634326cbccb",
-   "event_key": "13f55ee3b59575c201bdbfd39cf953afab9b89e4",
-   "title": "오현주 코이카 이사장 내정자 내달 중순 부임…'예산 국회' 대응",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "내달",
-    "내정자",
-    "오현주",
-    "이사장",
-    "중순",
-    "코이카"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "dc36b687529cbfb50b7750fedfd0facb6ef4f533",
-   "url": "https://www.khan.co.kr/article/202610260841001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "523712ae01e02c00",
-   "event_key": "30ca842a5d42f5db52a08dbada87d644392dde89",
-   "title": "트럼프 “전쟁으로 인한 유가 상승, 예상만큼은 아냐···후회 없어”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "상승",
-    "예상만큼",
-    "유가",
-    "인한",
-    "전쟁",
-    "트럼프"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0b82667bf9d7763a31c5ced440b67ae33488dd20",
-   "url": "https://www.yna.co.kr/view/AKR20261025030300001",
-   "simhash": "8ef8ff62c1f0dafe",
-   "event_key": "fcb8741389871a2aef6a9777cdbce7ea6bf6f10b",
-   "title": "막바지 접어든 국감…대법관 재제청·소방 예산 등 쟁점",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국감",
-    "대법관",
-    "막바지",
-    "소방",
-    "재제청",
-    "접어든"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5527552ac4acc62019fb0521a13d0342d85e69f1",
-   "url": "https://www.khan.co.kr/article/202610260700001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "636db98a796c2a71",
-   "event_key": "8a832304dad3c3dc92df2c338353ea1c59294793",
-   "title": "[점선면]민주당, 반도체 R&amp;D ‘52시간’ 제외 검토…전엔 반대하더니?",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "amp",
-    "민주당",
-    "반대하더니",
-    "반도체",
-    "시간",
-    "제외"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ecee0745345b7877aac51bf7a0717ddff4d93dda",
-   "url": "https://www.mk.co.kr/news/stock/12185433",
-   "simhash": "3850875ae1ad68f4",
-   "event_key": "d20bbceec4485688f5f74c70dbe35ba906741873",
-   "title": "중간선거후 코스피 반등할까…“5600선 이하면 분할매수” [오늘 나온 보고서]",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "5600",
-    "반등할까",
-    "분할매수",
-    "이하면",
-    "중간선거후",
-    "코스피"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ccf10dcf281ed1a142e99d99a18825da5ea6a68e",
-   "url": "https://www.theguardian.com/world/live/2026/oct/25/brazil-election-runoff-live-updates-flavio-bolsonaro-lula",
-   "simhash": "8197bdc0922b1717",
-   "event_key": "927bcc491052eab1b0473f6d26ac3a78758150a8",
-   "title": "Brazil runoff live updates: Lula has defeated Bolsonaro, electoral court announces",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "announces",
-    "bolsonaro",
-    "brazil",
-    "defeated",
-    "electoral",
-    "updates"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d5fcfc6bcc2ba4d2c7efbdbeae919a39ead4decd",
-   "url": "https://www.bbc.co.uk/news/articles/ckpdgy6pl7xlo?at_medium=RSS&at_campaign=rss",
-   "simhash": "a38a7bd2271902f2",
-   "event_key": "900487a02f8a9188b222962af571a1f36f97490b",
-   "title": "Deeply divided Israel braces for pivotal election",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "braces",
-    "deeply",
-    "divided",
-    "israel",
-    "pivotal"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a4b1c590466316e811955305e298d99726ce0673",
-   "url": "https://www.theguardian.com/world/live/2026/oct/25/europe-serbia-elections-aleksander-vucic-student-list-protests-bulgaria-latest-news-updates",
-   "simhash": "944e54deccb9a9e5",
-   "event_key": "dbc9c05d3e4ca75885450e76175615337457ac8f",
-   "title": "‘Door to EU is open’ new Serbian government told after Vučić concedes election – Europe live as it happened",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "concedes",
-    "door",
-    "europe",
-    "government",
-    "happened",
-    "serbian"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4ae3771600d789a61c70aa4b106750f4a4fe1154",
-   "url": "https://www.aljazeera.com/news/2026/10/25/bulgaria-election-heads-to-a-run-off-amid-low-voter-turnout?traffic_source=rss",
-   "simhash": "ac837f500c8ff9aa",
-   "event_key": "807477a4005a475e9bbee6490a7ea1f9b4a9224c",
-   "title": "Bulgaria election heads to a run-off amid low voter turnout",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "bulgaria",
-    "heads",
-    "low",
-    "run",
-    "turnout",
-    "voter"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f35ad33bab15901943a0b109908c4fbd8a2c765a",
-   "url": "https://www.bbc.co.uk/news/articles/cq8ez592pp0eo?at_medium=RSS&at_campaign=rss",
-   "simhash": "84e3dfef9ea5e062",
-   "event_key": "1e9deae46118d1209ce3ffa42b633f646186098c",
-   "title": "Venezuelan opposition leader María Machado returns after months in exile",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "leader",
-    "machado",
-    "months",
-    "opposition",
-    "returns",
-    "venezuelan"
-   ],
-   "sent_at": "2026-10-26T09:52:24+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "a462225aebb51403db5e93dd677050ac19faf012",
    "url": "https://www.etnews.com/20261027000007",
@@ -12012,6 +11636,383 @@
    ],
    "sent_at": "2026-11-29T12:23:47+09:00",
    "followup_count": 1
+  },
+  {
+   "url_hash": "42191d682aa56e95f6d71c4a9f419d1493986845",
+   "url": "https://www.etnews.com/20261130000005",
+   "simhash": "6b6af77766cae14b",
+   "event_key": "bf49bfe166af1906fbfbefe9ad3d2e9a356be4aa",
+   "title": "반도체 ETF 20%대 하락…소부장도 21% 빠져",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "etf",
+    "빠져",
+    "소부장",
+    "하락"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "fa0d25c418abb46884204da0b4ad4bab2095c299",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TOWtMUEF4U2Fod2VsSFJGZDlhWUZwd2NxTk9DRUtlRjZhaUR4Q1BYRGJuM294anRWaXh1cjZOaFZhOExlVEdTV3hiQ21KdXlqS2wtN2ZERkxVMmhUUU440gFfQVVfeXFMTlM5a0xQQXhTYWh3ZWxIUkZkOWFZRnB3Y3FOT0NFS2VGNmFpRHhDUFhEYm4zb3hqdFZpeHVyNk5oVmE4TGVUR1NXeGJDbUp1eWpLbC03ZkRGTFUyaFRRTjg?oc=5",
+   "simhash": "96be65d7fdd67d49",
+   "event_key": "5e7330d782db8f32f6ed79b44d384a901c9050ba",
+   "title": "KT, GPU 한 장으로 구동 가능한 AI 모델 ‘믿:음 K 3.0 프로’ 공개",
+   "source": "경향신문",
+   "category": "ai",
+   "tokens": [
+    "gpu",
+    "가능한",
+    "구동",
+    "모델",
+    "장으로",
+    "프로"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1d3a68494d26af4d07d1d90f4d3bc08ef93daa27",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqQ3QyX3B2bGhvZF9KeTNrMTBSMG9PNXZKNHAyUVF1MGNqZm84enN6RlNGN2FTbjZVQ3g4Z2s4YkVNLTRUMjc1SHJ4OXBkdk5wa0dlT0d5RlBmbmo4Q0JqaHpIS1c2dVE?oc=5",
+   "simhash": "50fe11584344b0b5",
+   "event_key": "a1a725bbb1487f47f3b5b2deca88b588cbc75102",
+   "title": "AI 데이터센터 반도체 시장 커진다…마이크로칩, 데이터센터 솔루션 사업 독립·기업공개 추진",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "기업공개",
+    "데이터센터",
+    "마이크로칩",
+    "솔루션",
+    "시장",
+    "커진다"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d7b12f753611f56a71971748dbe913d0e8f598c1",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZMDk5SkJybUZ3dEtNbnJ3SlY2bzJwMVluRkx0S05GS1pkdFJrSTlHZUpWNmtHMlZ1WnhzMWdZZlFrQkY1S0h0cXpKaUVfbEw1NEZSSTFLamJSSy1KYmdLM2paNm80VlNz0gFuQVVfeXFMTjdaWUhQRWJhdmlxbkZPSDlDSTdkby1HUFFQLXYwc3hoZTFhUGllMDdoYWphWmxVcXVnX3RBcjk2ZkZhWDJDUTRJcERGTU9zUlpmZ0l0TmwxVXdramZRVHVPeFNJOFJ4eWgwcGtVWFE?oc=5",
+   "simhash": "d41b5593f2fc0dee",
+   "event_key": "e0f64550383fb9f7698974850f103abd28643dd0",
+   "title": "AI 반등 무한 신뢰…반도체 3배·앤트로픽·나스닥100 순매수[서학픽] - 머니투데이",
+   "source": "머니투데이",
+   "category": "ai",
+   "tokens": [
+    "나스닥",
+    "머니투데",
+    "무한",
+    "반등",
+    "순매수",
+    "앤트로픽"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e3830a55a7f16ab2661cce8a21cee3a6b8ba7278",
+   "url": "https://www.etnews.com/20261130000047",
+   "simhash": "3a06f3d54781c101",
+   "event_key": "e97eacdf131a128652142bee21c5ee08dbbb658b",
+   "title": "코스피, 2% 상승해 5012.87에 개장…AI주 반등 영향",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "5012",
+    "개장",
+    "반등",
+    "상승해",
+    "영향",
+    "코스피"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "26cea9b7aec49a337756aaa792a67e98cd51417a",
+   "url": "https://www.venturesquare.net/1132418/",
+   "simhash": "cb02462e23421ab6",
+   "event_key": "d24b5c897e24ea5aa8203f15c18fe42494dbb471",
+   "title": "소풍커넥트·플러그앤플레이, 창업 아이디어를 사업모델로…대구서 실전형 액셀러레이팅",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "대구서",
+    "사업모델",
+    "소풍커넥트",
+    "아이디어",
+    "액셀러레이팅",
+    "플러그앤플레"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "209237af330caf448be2945b9bece5be84290b79",
+   "url": "https://www.venturesquare.net/1132397/",
+   "simhash": "8c75af99e891ae7b",
+   "event_key": "1f033035f64ba2988ef5d66a827f710209d3bdad",
+   "title": "아누아, PDRN 라인 매출 184% 성장…‘2026 올리브영 어워즈’ 3관왕",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "2026",
+    "pdrn",
+    "라인",
+    "아누아",
+    "어워즈",
+    "올리브영"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1b1f1914ab9fe50a2887ddd036c604da9baba918",
+   "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+   "simhash": "dc764f0d83b77670",
+   "event_key": "3a80b7267f0dc3c8742b34d3d2fe7dc5dbd5d7ab",
+   "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "astrobase",
+    "india",
+    "raises",
+    "reusable",
+    "rockets",
+    "spacex"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "13fbc40c07b28324c57334034448e93294479b38",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84R3dYWEhFNkE1N2JKdzVINHg0SWQtTzVTLVBHaGRIWXkwTjlBOVA4dWQ4X25iRmhHMTczMHFqbkxXNXk4MVU4V1NkQzVzWVhOc1VyUG5YSEY0R2JiSGstTzlCTjVsUkx5b1E?oc=5",
+   "simhash": "8cecba512817bc02",
+   "event_key": "654fd01135d527b8bebbacf7b5e9c58c2ab3bd58",
+   "title": "안동 전통시장이 젊어진다...빈점포 청년CEO 수혈 '창업지원사업', 상권 자생력에도 '한 몫'",
+   "source": "안동인터넷뉴스",
+   "category": "biz",
+   "tokens": [
+    "ceo",
+    "빈점포",
+    "자생력에",
+    "전통시장",
+    "젊어진다",
+    "창업지원사업"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d29d74c6430cb5d15763db44120afd5c0c8600be",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "simhash": "0851883a42541523",
+   "event_key": "08a761103a23c4b61af78868302876c7600acbe4",
+   "title": "Claude and I found a dwarf planet candidate",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "candidate",
+    "claude",
+    "dwarf",
+    "found",
+    "planet"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2a30f0139917cf93189c15c2224c0b82156cd065",
+   "url": "https://www.yna.co.kr/view/AKR20261130089300001",
+   "simhash": "5db170f1d824ad38",
+   "event_key": "a759aa3f3fff2199399d0310dd79990813a306d9",
+   "title": "국정원 \"김정은 오늘 중국행…단둥 경유해 정상외교후 내달3일 복귀\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "경유해",
+    "국정원",
+    "김정",
+    "단둥",
+    "정상외교후",
+    "중국행"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d03367286c277ea2d1cd5572fedd1db19c645958",
+   "url": "https://www.yna.co.kr/view/AKR20261130090300001",
+   "simhash": "30799efd30d5920a",
+   "event_key": "a1003d000b8bcb41e67b64fbaecf21f7f22d20b9",
+   "title": "재경위 조세소위, '전기차 국내생산세액공제 신설' 등 의결",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국내생산세액공제",
+    "신설",
+    "의결",
+    "재경위",
+    "전기차",
+    "조세소위"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "674729ed0d0b980a6410be77da1347d316b39a74",
+   "url": "https://www.mk.co.kr/news/politics/12221475",
+   "simhash": "82f061d58d8115c3",
+   "event_key": "5c185ccb4617be7db3e7e31eb1478d24eba8a41a",
+   "title": "“핵심지 부동산 놀랄정도 떨어져” 李 발언에…장동혁 “강남 집값만 보이나”",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "놀랄정",
+    "떨어져",
+    "보이나",
+    "부동산",
+    "장동혁",
+    "핵심지"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8f80d474e45707355eadcce1fb8bb9eea3687c5f",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869574",
+   "simhash": "97b61638f0502e5a",
+   "event_key": "30dbb0d802e2882fd7d2d104548c5c91a4b13d0b",
+   "title": "장동혁 \"대법원장 탄핵, 스리랑카 등 일부 국가만…그것도 짧게 10년 전\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "국가",
+    "대법원장",
+    "스리랑카",
+    "일부",
+    "장동혁",
+    "탄핵"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f60237712823a52e7bef15af3df56629b0cf150e",
+   "url": "https://www.khan.co.kr/article/202611301206001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "47dbc0a03c420528",
+   "event_key": "eb33d17af1eef69f84fdefdf63b0cf864744be1a",
+   "title": "‘쉬었음’ 청년 10명 중 8명은 일해봤다…“‘재취업 사다리’ 마련해야”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "마련해야",
+    "사다리",
+    "쉬었음",
+    "일해봤다",
+    "재취업",
+    "청년"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c6223df8b9045fce16d1e72c622f11d21b45f278",
+   "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+   "simhash": "68a173e894f7ecb0",
+   "event_key": "557b3e4ace5bf83edac364ac2bf02f2a4c7ae2fa",
+   "title": "Kim Jong Un to visit China, says state media",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "china",
+    "jong",
+    "kim",
+    "media",
+    "state",
+    "visit"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "0281a66992f6cf0ee2921fc98384e9c5ffed1136",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/11/30/iran-war-live-tehran-says-no-progress-in-us-talks-yemens-ras-isa-hit?traffic_source=rss",
+   "simhash": "427df0f1dc15834a",
+   "event_key": "c128d3eb283ef1f3dac5fc83e2331f896709108f",
+   "title": "Iran war live: Tehran says no progress in US talks; ISF to enter Gaza",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "enter",
+    "iran",
+    "live",
+    "progress",
+    "talks",
+    "tehran"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "050ed993fadcbc57ce30f599c9ca0c1c6d9aff9f",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/trump-hails-spanish-pm-sanchezs-election-defeat-as-great?traffic_source=rss",
+   "simhash": "24b5d039c9190e59",
+   "event_key": "1ad4f27ea6fc5b5f445124a02593bae5c69e054e",
+   "title": "Trump hails Spanish PM Sanchez’s election defeat as ‘great news’",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "defeat",
+    "election",
+    "hails",
+    "sanchez",
+    "spanish",
+    "trump"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5d3de9ade05baffdc791141caf25f091b789a461",
+   "url": "https://www.yna.co.kr/view/AKR20261130043600083",
+   "simhash": "36639a77f440408a",
+   "event_key": "6ac9820a15d5a12fdb7bf27dec6ad91d179d73ec",
+   "title": "미중, 중남미서 통신망 구축 놓고 충돌…中 \"내정간섭\" 반발",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "구축",
+    "내정간섭",
+    "놓고",
+    "미중",
+    "중남미서",
+    "통신망"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f114ee97f2dc306e8de0968c86ddbe9e7f39f378",
+   "url": "https://www.yna.co.kr/view/AKR20261130024100009",
+   "simhash": "c1d874500bb2656a",
+   "event_key": "d5acc48817a6ee0dc817238a5034fdb93f72907f",
+   "title": "러, 우크라 담배공장 공습…\"탄약 제조\" 주장",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "공습",
+    "담배공장",
+    "우크라",
+    "제조",
+    "주장",
+    "탄약"
+   ],
+   "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
   }
  ]
 }
