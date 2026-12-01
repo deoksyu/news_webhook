@@ -1,384 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-11-30T12:51:16+09:00",
+ "updated_at": "2026-12-01T20:21:42+09:00",
  "entries": [
-  {
-   "url_hash": "a462225aebb51403db5e93dd677050ac19faf012",
-   "url": "https://www.etnews.com/20261027000007",
-   "simhash": "0232157a1c18cd7f",
-   "event_key": "90724863dca230146602a5bba3f9332dacc6bfa9",
-   "title": "오픈AI “수학·컴퓨터과학·물리 난제 해결”…노벨상 수상자가 검증한다",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "노벨상",
-    "물리",
-    "수상자",
-    "수학",
-    "오픈",
-    "컴퓨터과학"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "e77389cc0789c84c6b8befbbbf1bfeca2ac103ae",
-   "url": "https://www.etnews.com/20261027000006",
-   "simhash": "14a883fef60c1a75",
-   "event_key": "79f3defea6d1257f0d6ceea4cd070eda40d40a76",
-   "title": "오픈AI, 비용 효율 높인 'GPT-6.1 테라' 공개…시각·조작 강화",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "gpt",
-    "높인",
-    "비용",
-    "오픈",
-    "테라",
-    "효율"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "9af0a1a0b38746665a507309048947ee3ecd9b26",
-   "url": "https://techcrunch.com/2026/10/26/cohere-says-alibabas-qwen-model-tried-to-send-a-file-to-beijing/",
-   "simhash": "8d89f1664d865bb1",
-   "event_key": "06730ed587ede64f0b06a76956cd810f10a945a5",
-   "title": "Cohere says Alibaba’s Qwen model tried to send a file to Beijing",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "alibaba",
-    "beijing",
-    "cohere",
-    "model",
-    "qwen",
-    "tried"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b14ae2720380493e07e5fd2da39c9abc67f4cc13",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1019143/openai-eth-kaseya-science-math-physics",
-   "simhash": "9d3c5e53915e4e21",
-   "event_key": "eb5cf7e77ef2971c5e29e1482f683f286fe82fe5",
-   "title": "OpenAI announces three big science discoveries and a new way to work with academics",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "academics",
-    "announces",
-    "discoveries",
-    "openai",
-    "science",
-    "three"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0314877842008d997685ec62298eaf72574fb885",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1018994/anthropic-ipo-ai-data-center-energy-climate-risk",
-   "simhash": "bd87853c31722c44",
-   "event_key": "5bb158c6adeb37ea7275c76774490f2a7e613cd4",
-   "title": "Anthropic is burning gas to feed the AI boom",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "anthropic",
-    "boom",
-    "burning",
-    "feed",
-    "gas"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0ad06a798de1da48be9e3bf52a38965e29e6cc11",
-   "url": "https://www.venturesquare.net/1123090/",
-   "simhash": "3960bcef8c24871a",
-   "event_key": "8d7d771f4159130b8a1dfe8fd44cf25cdbf1c291",
-   "title": "경기창조경제혁신센터, 딥테크 스타트업 6개사 TIPS 진입 지원…투자사 5곳과 IR 진행",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "tips",
-    "개사",
-    "경기창조경제혁신",
-    "딥테크",
-    "센터",
-    "투자사"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "e8c10868350882066269ff925a3dca2ed6ed24dd",
-   "url": "https://www.venturesquare.net/1123063/",
-   "simhash": "8a2197744eaa599b",
-   "event_key": "68c5571623466d6ef3d760ede99ce391d8bc6c18",
-   "title": "경기콘텐츠진흥원, 투자유치 471억원 성과 공유…11월 4일 콘텐츠 스타트업 12개사 데모데이 개최",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "경기콘텐츠진흥원",
-    "공유",
-    "데모데",
-    "성과",
-    "억원",
-    "콘텐츠"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "72ccc8baf2db903540f3115f7ad58ff06811053b",
-   "url": "https://techcrunch.com/2026/10/26/databricks-co-founder-shares-his-secrets-for-winning-big-enterprises-customers/",
-   "simhash": "ef37beca001c321c",
-   "event_key": "f54545385442626d7913209602665049b17c31c2",
-   "title": "Databricks co-founder shares his secrets for winning big enterprise customers",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "customers",
-    "databricks",
-    "enterprise",
-    "founder",
-    "secrets",
-    "winning"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5fcf31f4b592a6f00f26d405570cc62e3008f009",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEN096elFtUEtWdzF2NkdGQWVjb0VlZ2RTOE4yQWJqdndVd3RfTDNybzZTVjlTdzFRLVRqVFlRV2praXV0VnVrVWtsblVsdHg3bVl5UTBDQTVwcWtha2w3bjZPYzRFYWM?oc=5",
-   "simhash": "021e43d6804f82b8",
-   "event_key": "98aea46637f3e417cb3ab0d76218db1b62324ac0",
-   "title": "순천 청년 창업상품, 시 공식 기념품 될까…지역 브랜드 판로 확대 검토",
-   "source": "지이코노미",
-   "category": "biz",
-   "tokens": [
-    "공식",
-    "기념품",
-    "브랜드",
-    "순천",
-    "창업상품",
-    "청년"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "820116fa460fbcd2d0d9530d862393d6050e4e3a",
-   "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/paper.pdf",
-   "simhash": "c7c2ab680a36f103",
-   "event_key": "e0f9064cec082b6ef6819f36c9d05003a6171137",
-   "title": "The Exponential Time Hypothesis Is False [pdf]",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "exponential",
-    "false",
-    "hypothesis",
-    "time"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c8d69fc4b1fca2c6ed88989796e11eb727e7a1c4",
-   "url": "https://www.yna.co.kr/view/AKR20261027052500001",
-   "simhash": "647045c86d14efe0",
-   "event_key": "505c6fe3f325afb3f0ff0fc846e03b53693d9eed",
-   "title": "국힘, '송미령이 농지조사 제안' 李대통령에 \"비열·무책임\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국힘",
-    "농지조사",
-    "대통령",
-    "무책임",
-    "송미령",
-    "제안"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "edd24a6768f182d7dfe5075e931dc3227ff9872c",
-   "url": "https://www.yna.co.kr/view/AKR20261027056100063",
-   "simhash": "9d4297e89c4c8720",
-   "event_key": "0ad9d33fa0e3e5bbbbcbb78e7c5dda12e85c0491",
-   "title": "세종시장, 국회 찾아 양성자 암치료센터 등 국비 지원 요청",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국비",
-    "국회",
-    "세종시장",
-    "암치료센터",
-    "양성자",
-    "찾아"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5f172504193633422932adfbc2727dd566ce4ea9",
-   "url": "https://www.khan.co.kr/article/202610271040011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "da5a95c88c31ce69",
-   "event_key": "00ca8a80e3ee1699326539b7ea18d2591de8b420",
-   "title": "민주당 “가상자산 과세, 신속한 당정 협의로 입장 정리...오늘 당내 의견 수렴”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "가상자산",
-    "과세",
-    "당정",
-    "민주당",
-    "신속한",
-    "협의"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5d1f3cce0b62b508949c0a52dc492d99e509a5c0",
-   "url": "https://www.khan.co.kr/article/202610270920001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "a57d2380cbef9f2c",
-   "event_key": "356eef8589ff84d24bc34b9ecb6682ca8abd26d7",
-   "title": "민주당, 오늘 의원총회서 ‘조희대 국정조사’ 추진 여부 결정",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "국정조사",
-    "민주당",
-    "여부",
-    "의원총회서",
-    "조희대",
-    "추진"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2bffcd04cc7c123b8b2fc4da75ac467190a98739",
-   "url": "https://www.mk.co.kr/news/politics/12186741",
-   "simhash": "6307d28ee31473ae",
-   "event_key": "56c442ed55208202d040a2e9a982c626fd2a2289",
-   "title": "“영부인에 ‘황제 골프’ 운운…법적 책임 묻겠다”…민주, 주진우에 맹공",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "골프",
-    "묻겠다",
-    "영부인",
-    "운운",
-    "주진우",
-    "황제"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0da5a6bff017f78a67e338385c8c523fc68987d7",
-   "url": "https://www.theguardian.com/us-news/live/2026/oct/26/donald-trump-abdul-el-sayed-midterms-michigan-rally-space-latest-us-politics-news-updates",
-   "simhash": "2dd2d067fabf95eb",
-   "event_key": "c024743f1425a6c10079dea9d89fe050b26ecb8a",
-   "title": "Trump continues midterm campaign blitz in Mississippi amid outcry over racist, Islamophobic attacks – live",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "attacks",
-    "campaign",
-    "continues",
-    "islamophobic",
-    "midterm",
-    "mississippi"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8fe526b6e345ecadd5f976277e48089b3a6e2c16",
-   "url": "https://www.aljazeera.com/news/2026/10/27/romania-says-russia-run-sabotage-network-set-fire-near-weapons-factory?traffic_source=rss",
-   "simhash": "cc2b3503d5e20a22",
-   "event_key": "f03a7b27a7d06192d42c22264ad35e10f0fb1156",
-   "title": "Romania says Russia-run sabotage network set fire near weapons factory",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "factory",
-    "network",
-    "romania",
-    "russia",
-    "sabotage",
-    "weapons"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "32461db0357c77f5c84bbfa49a0b979aee9c081c",
-   "url": "https://www.theguardian.com/world/2026/oct/26/netanyahu-reportedly-pressured-israel-military-attack-iran-runup-to-election",
-   "simhash": "af2c0095358a85e1",
-   "event_key": "ac55702f84e3a6f920e04d21bebe9c013bbbb5bc",
-   "title": "Netanyahu reportedly pressured military to attack Iran in run-up to election",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "attack",
-    "election",
-    "military",
-    "netanyahu",
-    "pressured",
-    "reportedly"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "19b8decc79c3c22ac614946bb13c8b472663153c",
-   "url": "https://www.aljazeera.com/news/2026/10/27/us-court-rules-against-trump-administration-in-california-voting-case?traffic_source=rss",
-   "simhash": "0e91d15b19095c69",
-   "event_key": "e863774b48822644b6612186e9483a5c43e118bd",
-   "title": "US court rules against Trump administration in California voting case",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "administration",
-    "against",
-    "california",
-    "court",
-    "rules",
-    "voting"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "988704257a2908f0afec2dcde30e3350962a7bc4",
-   "url": "https://www.yna.co.kr/view/AKR20261027027800098",
-   "simhash": "746af2bdb37c5d99",
-   "event_key": "fd969e9dff47abba344cbcae92308196c7005273",
-   "title": "EU 하이브리드차 긴급수입제한, 韓업계에도 불똥…금주 조사시작",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "금주",
-    "긴급수입제한",
-    "불똥",
-    "업계에",
-    "조사시작",
-    "하이브리드차"
-   ],
-   "sent_at": "2026-10-27T10:43:39+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "a2f907c053dad857c45d188e32d412297851d431",
    "url": "https://techcrunch.com/2026/10/27/parents-sue-openai-alleging-gpt-4o-coached-their-daughter-off-seizure-medication/",
@@ -12012,6 +11635,380 @@
     "탄약"
    ],
    "sent_at": "2026-11-30T12:51:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "639aee3f76777f2606b8cb3a380ff044e7adce6a",
+   "url": "https://www.etnews.com/20261201000322",
+   "simhash": "4a0c074c08ec3362",
+   "event_key": "c08378ecd68f6f9d457103fdfd5cb6ec62847498",
+   "title": "AI 에이전트 확산 시대, 기업 운영부터 SW 구독 모델까지 바뀐다",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "기업",
+    "바뀐다",
+    "시대",
+    "에이전트",
+    "운영",
+    "확산"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e238c675d14d5537aab7cf09d3b673043d6adb2d",
+   "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+   "simhash": "a559d0da5b68642b",
+   "event_key": "b5ccbcafc3f339ea066dd0f4508d16bc4b991530",
+   "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "tokens": [
+    "actually",
+    "anthropic",
+    "bombshell",
+    "breakthrough",
+    "cryptography",
+    "kind"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "6e44771c1761900a1ec4a957caa5547eb1315ebd",
+   "url": "https://www.etnews.com/20261201000237",
+   "simhash": "2ca195085b584325",
+   "event_key": "839e227a40a19b931efdde89918ef31b99d5afb8",
+   "title": "[단독] 김혜정 위대한상상 대표 “이달 내 통합 결제 도입…AI 에이전트도 대비”",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "김혜정",
+    "대표",
+    "에이전트",
+    "위대한상상",
+    "이달",
+    "통합"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e9327b8cb1533e6af89ad5accc8e0ea1a16993fe",
+   "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+   "simhash": "813e957a1a027d81",
+   "event_key": "a85df2976771b7b445df171c603abe4fb74d2ad9",
+   "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "ambitions",
+    "balked",
+    "india",
+    "leads",
+    "round",
+    "soket"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5e96a7c737304ab8bb0090e0fcf76c803ef9fbc4",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "simhash": "3c594fb2f41ef36a",
+   "event_key": "ff0a4b72ad7565ffce2d986836a0cceff8bb0a94",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "anthropic",
+    "call",
+    "details",
+    "echoes",
+    "minus",
+    "openai"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ff3043a312618483143f6ac65ac1c587d7a40c4f",
+   "url": "https://platum.kr/archives/299781?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25aa%25a8%25eb%2591%2590%25ec%259d%2598-%25ec%25b0%25bd%25ec%2597%2585-2%25ec%25b0%25a8-1%25eb%259d%25bc%25ec%259a%25b4%25eb%2593%259c-%25ed%2586%25b5%25ea%25b3%25bc%25ec%259e%2590%25eb%2593%25a4-%25eb%258c%2580%25ea%25b5%25ac%25ec%2584%259c-%25ec%2582%25ac%25ec%2597%2585%25ea%25b3%2584%25ed%259a%258d%25ec%2584%259c",
+   "simhash": "bd8ecd274f98163e",
+   "event_key": "8f0577729fc79d6df0994ce47474cb1e6a17435e",
+   "title": "모두의 창업 2차 1라운드 통과자들, 대구서 사업계획서 발표하고 투자자 피드백 받아",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "대구서",
+    "라운드",
+    "발표하고",
+    "사업계획서",
+    "통과자들",
+    "투자자"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7879f99ec43a98079368dba8f2ff5a23723a5673",
+   "url": "https://platum.kr/archives/299770?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25af%25b8%25ea%25b5%25ad%25ec%2584%259c-%25ec%25b0%25bd%25ec%2597%2585%25ed%2595%259c-%25ed%2595%259c%25ec%259d%25b8-%25ea%25b8%25b0%25ec%2597%2585%25eb%258f%2584-%25ed%2595%259c%25ea%25b5%25ad-%25ec%25a7%2580%25ec%259b%2590-%25eb%25b0%259b%25eb%258a%2594%25eb%258b%25a4-%25ec%258b%25a4%25eb%25a6%25ac%25ec%25bd%2598",
+   "simhash": "7e34fa47bcb995a0",
+   "event_key": "38ed439e29ec523282739b3c9d7168216031c4d1",
+   "title": "미국서 창업한 한인 기업도 한국 지원 받는다, 실리콘밸리서 ‘국외창업기업’ 제도 알리기",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "국외창업기업",
+    "미국서",
+    "받는다",
+    "실리콘밸리서",
+    "알리기",
+    "창업한"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "747b32f9ee466077cfc0fbcef715b2d1c12cdd96",
+   "url": "https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent/",
+   "simhash": "fd7dd319bd3d37fa",
+   "event_key": "67873ac466f0ed51fb8d0ad0cd79bc410b600766",
+   "title": "Africa’s Loftyinc Capital closes $60M fund to back early-stage startups",
+   "source": "TechCrunch Venture",
+   "category": "biz",
+   "tokens": [
+    "africa",
+    "capital",
+    "closes",
+    "early",
+    "loftyinc",
+    "startups"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "26af5dc82998681e8d92babac938aaf66df0a9ec",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBBTktNUXVpOUQtSzBVRlVNcmlmeTM0cjlGaFBQdlRuRm5sX0ZPSWVHUU16V1hQV0VKdXNGelM3N1hPaUtDMjdiQkFVeGZaemdoSXhPaS10c0FZZw?oc=5",
+   "simhash": "0c96fd5e83140a9f",
+   "event_key": "9ab34718dd68bf3f0d9019e88683460f72170598",
+   "title": "정부 지원사업부터 상권 분석까지…'소상공인 전용 AI' 나온다",
+   "source": "한국경제",
+   "category": "biz",
+   "tokens": [
+    "나온다",
+    "분석",
+    "상권",
+    "소상공인",
+    "정부",
+    "지원사업"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "00d0ad161b5f76bfa6ed240882c391b06b145b46",
+   "url": "https://www.hetzner.com/ai/inference-api/",
+   "simhash": "e06273ca13324610",
+   "event_key": "4acc5df41fa1e7cf0668122aab6cd7404d8ae7e5",
+   "title": "Hetzner Inference API",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "api",
+    "hetzner",
+    "inference"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ffd256c66b531835c42a1cbb45b2ac197ae9106f",
+   "url": "https://www.yna.co.kr/view/AKR20261201088052004",
+   "simhash": "cbb4a9e62a6cd7bf",
+   "event_key": "a1e9d4b2b071122df40d723580b44bb7bf467a16",
+   "title": "이임성 조작기소 특검 \"위헌 논란 잘 알아…중립적 수사할 것\"(종합)",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "수사할",
+    "위헌",
+    "이임성",
+    "조작기소",
+    "중립적",
+    "특검"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f2cb281e6f62720233fea68dc016ca3d272980ba",
+   "url": "https://www.yna.co.kr/view/AKR20261201093151001",
+   "simhash": "b7912c6a890dce81",
+   "event_key": "9ad0834ea8cb57e5bc60f3f4588f47107cc89492",
+   "title": "국힘 \"뉴스통신진흥법 개정안, 경영진에 대한 영향력 확대 우려\"(종합)",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "개정안",
+    "경영진",
+    "국힘",
+    "뉴스통신진흥법",
+    "영향력",
+    "확대"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ce6610fde0b95e65c62941a0e73d9e7fd71c189c",
+   "url": "https://www.khan.co.kr/article/202612012003005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "d362ce9b2f37a39b",
+   "event_key": "f76bbfe794a57d737ce8338ee440d2345b9dc1ed",
+   "title": "[강준만의 화이부동]한동훈, 왜 자꾸 국민의힘 주변을 맴도는가",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "국민의힘",
+    "맴도는",
+    "자꾸",
+    "주변",
+    "한동훈"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "fc6f09224876a1c7a468ab2f90433096d7b5260d",
+   "url": "https://www.khan.co.kr/article/202612011958005/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "5ecaccea822694d7",
+   "event_key": "8d4182099625f57693902b1d85e1a48e517d8cca",
+   "title": "[경제직필]빚이 있어도 저축해야 하는 이유",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "빚이",
+    "이유",
+    "있어",
+    "저축해야"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "358a4d574c0bf297b39910bf5d35de309b96bdd7",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008872796",
+   "simhash": "953f34670bf005c1",
+   "event_key": "c442123e9a46d680819cd08d50d45e6dced1c679",
+   "title": "정점식 \"예산 최대한 합의처리 하겠지만 엉터리 예산 삭감\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "엉터리",
+    "예산",
+    "정점식",
+    "최대한",
+    "하겠지",
+    "합의처리"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "70162a39f7472fc5b120606629f111b13dfdc1d3",
+   "url": "https://www.aljazeera.com/news/2026/12/1/palestine-weekly-israel-kills-gaza-officials-settlers-run-amok?traffic_source=rss",
+   "simhash": "b132f4913c818008",
+   "event_key": "a5557282f76778f2175cacef94220102556f1bc5",
+   "title": "Palestine weekly: Israel kills Gaza officials; settlers run amok",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "israel",
+    "kills",
+    "officials",
+    "palestine",
+    "settlers",
+    "weekly"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b7ea8ccfd1a6608a483971f645083c8db9199357",
+   "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
+   "simhash": "0689f032850f3a58",
+   "event_key": "b140a4ab7913ebf02d61941e4d2e99d48963667c",
+   "title": "UN investigation says Israel committed war crimes in Lebanon",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "committed",
+    "crimes",
+    "investigation",
+    "israel",
+    "lebanon",
+    "war"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dbc47b18b2d9e0a7f2ac65c30334bfd903b96db1",
+   "url": "https://www.npr.org/2026/12/01/nx-s1-6053792/ukrainians-adapt-to-russian-attacks-on-railway-system",
+   "simhash": "043ca5b3b15abe18",
+   "event_key": "7c7f9912d8c38763c23927ade8b08251dc62db4f",
+   "title": "Ukrainians adapt to Russian attacks on railway system",
+   "source": "NPR",
+   "category": "world",
+   "tokens": [
+    "adapt",
+    "attacks",
+    "railway",
+    "russian",
+    "system",
+    "ukrainians"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8a101888c991a6dd3ee81cadb5f99770bf8526e6",
+   "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+   "simhash": "33a5509a5d0b7ff0",
+   "event_key": "5340897b56fdbaad26a2072a43da85dda8177fa1",
+   "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "alleged",
+    "congress",
+    "national",
+    "nvidia",
+    "questions",
+    "security"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b3c0df384466d2aa24a89491c5fffaf5826d4223",
+   "url": "https://www.yna.co.kr/view/AKR20261201167200079",
+   "simhash": "30808af801dc5601",
+   "event_key": "0206c084c07d86d8929443b1ded3aa1515a14115",
+   "title": "이스라엘 총리 후보 아이젠코트, 트럼프와 첫 통화",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "아이젠코트",
+    "이스라엘",
+    "총리",
+    "통화",
+    "트럼프",
+    "후보"
+   ],
+   "sent_at": "2026-12-01T20:21:42+09:00",
    "followup_count": 0
   }
  ]
