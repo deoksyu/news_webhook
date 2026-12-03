@@ -1,384 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-03T02:57:03+09:00",
+ "updated_at": "2026-12-04T06:55:13+09:00",
  "entries": [
-  {
-   "url_hash": "ea370fdd96af02d90278d483b9b98b9904d3162f",
-   "url": "https://techcrunch.com/2026/10/28/anthropic-just-launched-tools-to-show-companies-what-their-ai-spending-is-buying/",
-   "simhash": "28da582041b6ad00",
-   "event_key": "7ddef9121c98eff046214f08b45fb0aa4e639512",
-   "title": "Anthropic just launched tools to show companies what their AI spending is buying",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "anthropic",
-    "buying",
-    "companies",
-    "launched",
-    "spending",
-    "tools"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5ca8bf6a7f7b11cade65a73801e6775664021f63",
-   "url": "https://www.theverge.com/tech/1021339/google-gemini-4-carbon-cybersecurity-frontier",
-   "simhash": "6dfe1e2639095514",
-   "event_key": "2eaebcca7a3b639fba729f8a3896a0170c732066",
-   "title": "Google launches Gemini 4 Carbon with a ‘significant leap’ in cybersecurity",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "carbon",
-    "cybersecurity",
-    "gemini",
-    "google",
-    "launches",
-    "significant"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f9d1493b929c42b62c5f7df2f4487f2d5b7dfbe6",
-   "url": "https://techcrunch.com/2026/10/28/microsoft-recorded-10-billion-in-revenue-from-openai/",
-   "simhash": "2b6399133d5fa4e0",
-   "event_key": "359ce248c46c68f268bc4424e06de1eb9427f498",
-   "title": "Microsoft recorded $10 billion in revenue from OpenAI",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "billion",
-    "microsoft",
-    "openai",
-    "recorded",
-    "revenue"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a80dade743815596860a852e79f00d28854f1af7",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhWC1JZHA1ekFHc2tLRWl2Q3dGQUkxYzd4eUtTQkZFbWpmYkpFaGZ4ak1ucEUzVVo5cFBKcm1RMFU3eHdNS3hCRWJveC1sVTYzc2FoSWxVcVhLcElKLXZnZHdKNHM5QnM?oc=5",
-   "simhash": "558594bcb2ab438b",
-   "event_key": "3b737da62826c7c15c63cb019c8b6f2d721fe577",
-   "title": "[속보] 삼성전자 \"AI 에이전트 도입 가속…반도체 전반 강한 수요 지속\"",
-   "source": "연합뉴스TV",
-   "category": "ai",
-   "tokens": [
-    "가속",
-    "강한",
-    "도입",
-    "수요",
-    "에이전트",
-    "전반"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "308f2699037817366938db7c045b1a437814ee85",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56VHI4QkIwZFJ5MnBVRS1VWDlrYmwzbnVFaGp0Tm03cUROMUZmQ3Y2YUpnc0tibEJ5bEdvNWx2SzlrZlFDQURLR2gzNzd0NHZvUW83MGxjOUplTGx6MkVBNzN1WVVMTVU?oc=5",
-   "simhash": "2d212215a41eab1c",
-   "event_key": "0869c3b5deac97ef47da9b7e98e57d639f00cbc4",
-   "title": "“말로 지시하면 로봇이 움직인다”…휴리엇로보틱스·다이퀘스트, 음성 AI 결합한 제조 현장 구축",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "결합한",
-    "다이퀘스트",
-    "말로",
-    "움직인다",
-    "지시하면",
-    "휴리엇로보틱스"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "fb44a468eb8944b07c1558e891a3c69f95932b7b",
-   "url": "https://platum.kr/archives/297203?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%259d%25a9%25ec%2596%25b4%25ec%25a7%2584-%25ec%25a7%2580%25eb%25b6%2595-2600%25ec%2597%25ac-%25ea%25b3%25b3%25ec%259d%2584-%25ed%2595%2598%25eb%2582%2598%25ec%259d%2598-%25eb%25b0%259c%25ec%25a0%2584%25ec%2586%258c%25ec%25b2%2598%25eb%259f%25bc-%25ec%259e%25ac%25ec%2583%259d%25ec%2597%2590%25eb%2584%2588",
-   "simhash": "0e7202e29abaa8c6",
-   "event_key": "2622a9e2ef46d1846f9f4cdf6fb014e46ff42e13",
-   "title": "흩어진 지붕 2,600여 곳을 하나의 발전소처럼, 재생에너지 투자 플랫폼 모햇 누적 매출 1천억 원 넘어",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "곳을",
-    "발전소처럼",
-    "재생에너지",
-    "지붕",
-    "플랫폼",
-    "흩어진"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "400840acd9b4e5ca63548b0579e108edc5bbdb93",
-   "url": "https://www.venturesquare.net/1123770/",
-   "simhash": "0b7fb4de11caf162",
-   "event_key": "b73d4a4d9697fca2bccc2c0622e5b12c5b07a430",
-   "title": "MYSC, 녹색 스타트업 9개사 투자유치 지원…한국환경산업기술원과 ‘Green IR Day’ 개최",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "day",
-    "green",
-    "mysc",
-    "녹색",
-    "투자유치",
-    "한국환경산업기술"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "823f1d2d8a8d212f73f4d2026318bf5a9637d4ff",
-   "url": "https://techcrunch.com/2026/10/28/upwind-raises-400m-after-walking-away-from-datadog-acquisition-offer/",
-   "simhash": "9b25f703327f0e3b",
-   "event_key": "7fdbd9a505ba265ca1a23625022efe06f307c02a",
-   "title": "Upwind raises $400M after walking away from Datadog acquisition offer",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "acquisition",
-    "datadog",
-    "offer",
-    "raises",
-    "upwind",
-    "walking"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4764b647033ed306c07a6b8b1979a24b994cba0f",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55RTF6dUp5OHlRZzhocXpPUXBuN3JQb1dvcmRVdjViZklfVzB6NDE0VHRfc1BIaDlxRGNBWmtpMVlHVkZVOWh6d2RQd3B6TE4wNXJZUFVTc01mYndyWE0tQUxmdHhFbDNuLTdGMm9BbzLSAXBBVV95cUxOeUUxenVKeTh5UWc4aHF6T1FwbjdyUG9Xb3JkVXY1YmZJX1cwejQxNFR0X3NQSGg5cURjQVpraTFZR1ZGVTloendkUHdwekxOMDVyWVBVU3NNZmJ3clhNLUFMZnR4RWwzbi03RjJvQW8y?oc=5",
-   "simhash": "84610c49035e03a7",
-   "event_key": "d0cea1bad7d9e898c3c4b8783199619ccef7bb24",
-   "title": "로컬창업 소상공인 투자유치 1227억원 달성…10개사, 중기업으로 성장 - 머니투데이",
-   "source": "머니투데이",
-   "category": "biz",
-   "tokens": [
-    "1227",
-    "로컬창업",
-    "머니투데",
-    "억원",
-    "중기업",
-    "투자유치"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "9ef5b42966f1d9f74b53dab26cb99d93758fcc01",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzeXBSUExDdDlGRDBTLWEwemkyWjlydTdLSjFuVUZjUnl5Q0ZWbk9tWDhidk5iWnVwTV9Pczl6MUpTQkFOZ2Zqb3UtaWl3Vy1XVktoa1ZB?oc=5",
-   "simhash": "2068c6e940ad57ad",
-   "event_key": "a6984c5977235b9ce0744720b4f5b0ac7e52e7a3",
-   "title": "29일 청소년창업대회 최종 결선…1인 가구, 친환경 아이템에 눈길",
-   "source": "중앙일보",
-   "category": "biz",
-   "tokens": [
-    "가구",
-    "결선",
-    "아이템",
-    "청소년창업대회",
-    "최종",
-    "친환경"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f783953c96fce0a350082e1974816e383ad6cab3",
-   "url": "https://www.yna.co.kr/view/AKR20261029078300001",
-   "simhash": "596879fba21845cf",
-   "event_key": "42c5ae977164f7a38e4bca3414aceb2961b38cde",
-   "title": "국회 환노위원장 \"부당노동행위·체불 반복 사업장 별도 청문회\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국회",
-    "부당노동행위",
-    "사업장",
-    "청문회",
-    "체불",
-    "환노위원장"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6a89e2d4b17b9cc79a4ae6b21a8775c5afda24b0",
-   "url": "https://www.yna.co.kr/view/AKR20261029075000001",
-   "simhash": "8ea693943f46e101",
-   "event_key": "d6b3e3b0e8761aeac95333b9551978760b1836cd",
-   "title": "국힘 \"曺국조, 헌정질서 도전…장외투쟁 포함 모든 수단 강구\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국조",
-    "국힘",
-    "도전",
-    "장외투쟁",
-    "포함",
-    "헌정질서"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "9098eb15077922f63b7075f2767d18b8c8d9b993",
-   "url": "https://www.khan.co.kr/article/202610290939001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "3ba11fc82aab7ac1",
-   "event_key": "9a01975aac364dafa59e474c63d7912fb54b5534",
-   "title": "당정 “2030년부터 전 사업장에 퇴직급여 사외적립 의무화…연내 법안 통과”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "2030",
-    "년부터",
-    "사업장",
-    "사외적립",
-    "의무화",
-    "퇴직급여"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 1
-  },
-  {
-   "url_hash": "9a2dccdfcd542436c03ff7615007de9939c12a04",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008820665",
-   "simhash": "80fe188000478b43",
-   "event_key": "565a0c41ad275246d42f3faa6c6d4750b847e0d3",
-   "title": "정점식 \"김현지 실장, 대법원장 위에 있나?\"…청와대 국감 앞두고 비판",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "김현지",
-    "대법원장",
-    "실장",
-    "앞두고",
-    "정점식",
-    "청와대"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2049eeb4065c839c0e3bd3fa94a3fae6e0af5fd4",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008820464",
-   "simhash": "11ec7815227c6406",
-   "event_key": "a101a7e0d93f255a4fc9647fc860d9e84754d67f",
-   "title": "[정치쇼] 김영진 \"유시민 이 정도면 막가자는 것…장동혁 올공 선동 멈춰야\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "김영진",
-    "막가자",
-    "멈춰야",
-    "유시민",
-    "장동혁",
-    "정도면"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "29c745ba83f98211de0504fd26b5e2c1c51faff6",
-   "url": "https://www.theguardian.com/us-news/live/2026/oct/28/trump-administration-bill-essayli-republicans-flavio-bolsonaro-us-news-latest",
-   "simhash": "ec2b70479c429ba0",
-   "event_key": "7b4f9702003ed9d13e25b393eccf25b5ae87a70f",
-   "title": "Obama mocks Trump’s response to Cheesecake Factory jibe. ‘They mobilized a whole of government response to that joke!’ – live",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "cheesecake",
-    "factory",
-    "government",
-    "mobilized",
-    "obama",
-    "response"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b35ca7a14f36f2c0a31a4bd952cc63d5dd48b9b2",
-   "url": "https://www.theguardian.com/world/live/2026/oct/28/israel-election-results-live-updates-exit-polls-netanyahu-likud-eisenkot-latest-news",
-   "simhash": "564288006440b98b",
-   "event_key": "a3b402d699e4978770ff0a77310e4ec67c00eb25",
-   "title": "Netanyahu bloc loses majority as most ballots counted – as it happened",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "ballots",
-    "counted",
-    "happened",
-    "loses",
-    "majority",
-    "netanyahu"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ef3dc628352adf82712abb26701e87184d33f869",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/10/29/israelis-rally-for-jewish-arab-government-after-election-gains?traffic_source=rss",
-   "simhash": "854df0ca805b11a9",
-   "event_key": "63359b2a6e2cd8f945f0c7747e740a194571bdb3",
-   "title": "Israelis rally for Jewish-Arab government after election gains",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "election",
-    "gains",
-    "government",
-    "israelis",
-    "jewish",
-    "rally"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0abb6e0c7768eda3575aba9f3e1103fc74859fe9",
-   "url": "https://www.bbc.co.uk/news/articles/cqz0ve94ygpjo?at_medium=RSS&at_campaign=rss",
-   "simhash": "e74fc613292b1ba2",
-   "event_key": "3903502cc42cd5098d5243357c4764898f042ca3",
-   "title": "Israel's election deadlock is a sign of the country's deep divisions",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "country",
-    "deadlock",
-    "divisions",
-    "election",
-    "israel",
-    "sign"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7319336d828ac4e00779382898a60a602ea2368f",
-   "url": "https://www.yna.co.kr/view/AKR20261029002452108",
-   "simhash": "20a1bdafcb904d12",
-   "event_key": "106d5c02232a8b25c71eee1131ea6ab904452574",
-   "title": "젤렌스키 \"3자회담, 내달 6∼10일 열자\"…러 \"4일 이후\"(종합2보)",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "내달",
-    "열자",
-    "자회담",
-    "젤렌스키"
-   ],
-   "sent_at": "2026-10-29T11:00:32+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "a6e2fad10a786f9125bd73acff2fb5e12d744970",
    "url": "https://www.etnews.com/20261030000043",
@@ -12008,6 +11631,385 @@
     "uses"
    ],
    "sent_at": "2026-12-03T02:57:03+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e4a60f5197688bd662e04e6a7e8b1a2918db7f5c",
+   "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+   "simhash": "236c5a584d0c162d",
+   "event_key": "dc8ea17b317cef606fd46d105240081230339771",
+   "title": "Google has a new game-making tool for ‘co-creation’ with AI",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "creation",
+    "game",
+    "google",
+    "making",
+    "tool"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e25249f4f97241b908ef34f79525c3078512f7eb",
+   "url": "https://www.theverge.com/tech/1049354/bitcoin-prices-sink-ai-cryptography-security",
+   "simhash": "2b3c85d37f40e931",
+   "event_key": "02f3734eab2250a6dbe69b2925f28671edb3b6af",
+   "title": "Bitcoin prices plunge after warnings of AI cryptography risks",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "bitcoin",
+    "cryptography",
+    "plunge",
+    "prices",
+    "risks",
+    "warnings"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "705fe42cbaad5c5589120e6505542dbc2b035725",
+   "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+   "simhash": "3c4fb92c19080eab",
+   "event_key": "9de218bebfa09b7967ddad0c983bb2ee230d672d",
+   "title": "The most important indicator in AI hasn’t turned red yet",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "hasn",
+    "important",
+    "indicator",
+    "most",
+    "red",
+    "turned"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ce707188aa07e8727519c07db79c9b6d232a9617",
+   "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+   "simhash": "673c1a333c1c1f1f",
+   "event_key": "52682b4073eaf6af4dc3eb268256dd993c88ad67",
+   "title": "Dew’s new web browser is an Arc alternative with AI agents",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "agents",
+    "alternative",
+    "arc",
+    "browser",
+    "dew",
+    "web"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "21a2cc9ca96b39237baabeb94600c6816a9f1e30",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tZ1RjT2p3R3p4UnA3QTV1WFYwT043Zmd6M0xEZ0VJd0VPMFhPMmpIc0ExNVhnbUxxLUExRGZma2dkaW0wVElnSGsyaDZFWkJSN0FyZUp3?oc=5",
+   "simhash": "11a6786b792ba8d0",
+   "event_key": "dff3e191db19e90fc6ca0a1a95f5a888794faa78",
+   "title": "로봇·자율주행 AI 모델 하나로…오디세이, '월드 모델' 공개",
+   "source": "지디넷코리아",
+   "category": "ai",
+   "tokens": [
+    "로봇",
+    "모델",
+    "오디세",
+    "월드",
+    "자율주행",
+    "하나"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a88f93d138ca58a30cd07810bd3af4b17f0ca65c",
+   "url": "https://www.venturesquare.net/1133922/",
+   "simhash": "7b4724c984804006",
+   "event_key": "fd792e98c0723a164c8f6889c193750877a3d63d",
+   "title": "중기부 18.3조원 예산에 담긴 2027년 창업·벤처 정책의 방향…창업에서 실증·투자·상장까지 성장 전주기 지원",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "2027",
+    "담긴",
+    "예산",
+    "전주기",
+    "조원",
+    "중기부"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "cfb190b1e35651b1d6b6c065850201ed4b0e0989",
+   "url": "https://www.venturesquare.net/1133781/",
+   "simhash": "fdb4e228b4fc7be7",
+   "event_key": "b75fc9f18c2d73a99df73d2f6d3a9bc8d4eb1e87",
+   "title": "채널코퍼레이션, ARR 500억원 돌파에 300억원 투자 유치…상담 AI에서 비즈니스 AI로",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "arr",
+    "돌파",
+    "비즈니스",
+    "상담",
+    "억원",
+    "채널코퍼레이션"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3008f3fd479d24e23a5a7f000be274a83170920d",
+   "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+   "simhash": "6bac1d11dfaba370",
+   "event_key": "d4123e89dc9c50811c4a63bae189b75b7c1959d7",
+   "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger rollup trend",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "bigger",
+    "boutique",
+    "launching",
+    "manifest",
+    "rollup",
+    "startup"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e7fb2b2e3102fcc03a857db72b22573d7a5d28f8",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1lOEc3YWZHakoydWNXaDFrM1h5U3UtX0c3VFB0ZHlDbEYtWVIzVGF5bFNCRmFZbFliaFRqVnRJQjRNZms3M1JJQWV4eG5HMm1GeUgtdWdRRFRUQdIBWEFVX3lxTE5LUFVRbllDSVdLZGJLZlpPZEF2RTlsM28tMXBkcnVoTTZ0WTZHdXkyRlVxOUc3ZVJvZDIyQlhCOS11b1VqOUFtOTJsMHpNbGJUcGk2VXlZM0c?oc=5",
+   "simhash": "252e0d0c05cabca7",
+   "event_key": "50e6a77f5330e40ad6931df759a9f8f4a5534f0b",
+   "title": "창업부터 전국 유통까지…서울신보, 소상공인 성장 사다리 놨다",
+   "source": "아주경제",
+   "category": "biz",
+   "tokens": [
+    "놨다",
+    "사다리",
+    "서울신보",
+    "성장",
+    "유통",
+    "전국"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "73a1ee8038b575921070b1485c396bbc812a7c67",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VVW8tUlRxM1J4VDlDWkJwdW5RSnJIZ2VqaUFxQWtlbFdTUmtSRWFFTmxSRFd6cW1PY3hZMGNmSHI1Rm5mSjJaRGdUYy1pMlBSdVlR0gFTQVVfeXFMT1VVby1SVHEzUnhUOUNaQnB1blFKckhnZWppQXFBa2VsV1NSa1JFYUVObFJEV3pxbU9jeFkwY2ZIcjVGbmZKMlpEZ1RjLWkyUFJ1WVE?oc=5",
+   "simhash": "1fb82adb466a0137",
+   "event_key": "36c6436f235aad1a84501a072dbfb26dfbed5a3e",
+   "title": "동서대, 일본 글로벌 창업 캠프서 최우수·우수상 휩쓸어",
+   "source": "서울경제",
+   "category": "biz",
+   "tokens": [
+    "글로벌",
+    "동서대",
+    "우수상",
+    "최우수",
+    "캠프서",
+    "휩쓸어"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "28edbc1b56b33678e75fe0f9e3406ff15e22fc8e",
+   "url": "https://www.khan.co.kr/article/202612040600071/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "5e0efc611d94fe78",
+   "event_key": "c53364028a193b4ec8d6fa1d015ddc1e98a9cbab",
+   "title": "아파트값 0.01% 상승, 0.01% 하락?…이걸 매주 발표해야 할까요",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "발표해야",
+    "상승",
+    "아파트값",
+    "이걸",
+    "하락",
+    "할까요"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "96d4bdaf81207fd91673e7e799053fd26ce3680d",
+   "url": "https://www.khan.co.kr/article/202612040600021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "1dfdf2d6a52edcad",
+   "event_key": "94052418c663dd5955f92dce28697f8bd3d45e70",
+   "title": "이 대통령, 김민석·정청래 한자리에 부른다…여당 내홍 수습 모멘텀 될까",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "김민석",
+    "대통령",
+    "모멘텀",
+    "부른다",
+    "정청래",
+    "한자리"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7ec303512541f28b275ac2f2a44f5015e7a3380d",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877124",
+   "simhash": "305f3f6a35bc2405",
+   "event_key": "ba2713fa2f2e1b373beda3e144ad737b4f704e70",
+   "title": "김대식 \"임웅순, 잠실 장모집 공짜 거주…고덕아파트는 임대\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "고덕아파트",
+    "공짜",
+    "김대식",
+    "임웅순",
+    "잠실",
+    "장모집"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "af25b0b3a328e7d12f600b771f3a57e4682b2883",
+   "url": "https://www.mk.co.kr/news/economy/12225739",
+   "simhash": "176d45c21d515058",
+   "event_key": "41925269af756ad9214b93618e9e2e1d4ad3044c",
+   "title": "與野 실세 지역구 예산 327억 늘어…69%가 정부안에 없던 사업",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "늘어",
+    "실세",
+    "없던",
+    "예산",
+    "정부안",
+    "지역구"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "34627486ef2ca49d8da6e5d7a535438555e6dd07",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877049",
+   "simhash": "c53b6193206feb81",
+   "event_key": "cf41e3707c240e9a591e3f9c55d21707124649a1",
+   "title": "국민주권의 날 기념식…\"사회 대개혁·내란 단죄\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "국민주권",
+    "기념식",
+    "내란",
+    "단죄",
+    "대개혁",
+    "사회"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b3f00c6ba0f6b9df13d6a6ca702240cd126aa6bb",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
+   "simhash": "e5814753228faaa8",
+   "event_key": "c24d9bf6e761e5fc73eb03ec9731ca164d1dec87",
+   "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "backs",
+    "become",
+    "ethiopia",
+    "minister",
+    "plans",
+    "president"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f77c97659fa84acabdc4e3bfbdfc40a60b0abba5",
+   "url": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
+   "simhash": "4817fd0a7fd613fc",
+   "event_key": "fe36278961a6ff4d030b04b97ee6e09367a33847",
+   "title": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "burnham",
+    "deal",
+    "fake",
+    "macron",
+    "making",
+    "russia"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ad15199705ba1d97039d39e3de9c61e89f32f877",
+   "url": "https://www.yna.co.kr/view/AKR20261204005800071",
+   "simhash": "38938a3783661138",
+   "event_key": "06745424c98e267ad48b9cfbc47c93e2ed9966be",
+   "title": "\"美국무 '러, 평화 협상에 진지하지 않아'…트럼프와 엇박자\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "국무",
+    "엇박자",
+    "진지하지",
+    "트럼프",
+    "평화",
+    "협상"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3df734e75211eb4452c4a1e4b183cc93097b0432",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/eisenkots-push-to-form-israel-government-leaves-bennett-isolated?traffic_source=rss",
+   "simhash": "b50e58cab8d93361",
+   "event_key": "1b06b4c97459a60191cd4a5d8f3188401bb01ba3",
+   "title": "Eisenkot’s push to form Israel government leaves Bennett isolated",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "bennett",
+    "eisenkot",
+    "government",
+    "isolated",
+    "israel",
+    "leaves"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "77008ced135cb61f1d1c7ef684c28433f693830d",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/isf-commander-troops-ready-to-quarterback-gazas?traffic_source=rss",
+   "simhash": "e70d939f9d3d5322",
+   "event_key": "13b45f82d5c59af7964851991cfeac65632b4fca",
+   "title": "ISF commander: Troops ready to ‘quarterback’ Gaza’s ‘demilitarisation’",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "commander",
+    "demilitarisation",
+    "gaza",
+    "quarterback",
+    "ready",
+    "troops"
+   ],
+   "sent_at": "2026-12-04T06:55:13+09:00",
    "followup_count": 0
   }
  ]
