@@ -1,382 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-04T20:22:00+09:00",
+ "updated_at": "2026-12-05T12:58:51+09:00",
  "entries": [
-  {
-   "url_hash": "57488ae3a38a1c2b340d04024a30eff3b8ac9728",
-   "url": "https://www.etnews.com/20261031000012",
-   "simhash": "df46296bcf8cf766",
-   "event_key": "40c2fe23b983a4325053ccbaff4dc0bca4539f2b",
-   "title": "“AI 때문에 인류 멸종할 수도”… 퇴직연금 저축 멈췄다는 구글 출신 연구자",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "때문",
-    "멈췄다",
-    "멸종할",
-    "연구자",
-    "인류",
-    "퇴직연금"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "205a002f8608f13bc7017dff08753bbbc8e26460",
-   "url": "https://www.theverge.com/tech/1023763/openai-google-microsoft-ai-scraping-standard-opt-out",
-   "simhash": "693024a59392ce37",
-   "event_key": "b0b52e1c4e931e76715da3a52e56c317fac0a260",
-   "title": "The biggest names in AI are backing a new way to opt out of scraping",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "backing",
-    "biggest",
-    "names",
-    "opt",
-    "scraping",
-    "way"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1ad66cf690a946d3eeb6b2a9dbb080898748aa47",
-   "url": "https://techcrunch.com/2026/10/30/anthropic-expected-to-receive-high-junk-rating-from-credit-agencies-following-ipo-report-says/",
-   "simhash": "0ffc4b6aed0a2d21",
-   "event_key": "2983cee96a9d4f5923585554aa826410f052949b",
-   "title": "Anthropic expected to receive high ‘junk’ rating from credit agencies following IPO, FT report says",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "agencies",
-    "anthropic",
-    "expected",
-    "following",
-    "rating",
-    "receive"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ade2d7581a3b8c2ef2d32e5fc0701e05be7717aa",
-   "url": "https://techcrunch.com/2026/10/30/last-minute-halloween-costumes-for-tech-nerds/",
-   "simhash": "05f8fb938db32075",
-   "event_key": "a645642a2a463163493c2d035ee676e76c8af2d1",
-   "title": "Last-minute Halloween costumes for tech nerds",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "costumes",
-    "halloween",
-    "last",
-    "minute",
-    "nerds",
-    "tech"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5a1dea183cd6869991962e0cc82ded86db2c8210",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers",
-   "simhash": "4503f3ba34a7263b",
-   "event_key": "3476ca864f9e8a4e4a8a334cd673791c58f92fe0",
-   "title": "Sam Altman says it’s better for RAM to be in a data center than on your desk",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "altman",
-    "better",
-    "center",
-    "data",
-    "desk",
-    "your"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "e2e9253209c283906853e03cb1870f9b702d02f8",
-   "url": "https://platum.kr/archives/297465?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2588%2598%25ec%2582%25b0-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ed%2588%25ac%25ec%259e%2590-%25ed%258e%2580%25eb%2593%259c-%25eb%2582%2598%25ec%2599%2594%25eb%258b%25a4-%25ec%25a0%25a0%25ec%2597%2591%25ec%258b%259c%25ec%258a%25a4%25c2%25b7%25ec%2594%25a8%25ec%2597%2594%25ed%258b%25b0",
-   "simhash": "100128288320a4a9",
-   "event_key": "84b73894be32c703b466a05aadf1059fcb26d525",
-   "title": "수산 스타트업 투자 펀드 나왔다, 젠엑시스·씨엔티테크 미래청년 수산 투자조합 결성",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "나왔다",
-    "미래청년",
-    "수산",
-    "씨엔티테크",
-    "젠엑시스",
-    "투자조합"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "739c00e73e97050761dc98d319c599d66db3bcaf",
-   "url": "https://www.venturesquare.net/1124462/",
-   "simhash": "d950fa17042cea27",
-   "event_key": "2f5d605f7b0956f555a5a440c8903741ff37e41b",
-   "title": "대전창조경제혁신센터, 스타트업파크 입주기업 성장 지원…선배 창업가 투자·사업화 경험 공유",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "대전창조경제혁신",
-    "사업화",
-    "성장",
-    "센터",
-    "스타트업파크",
-    "입주기업"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "08a6fc069d4adf4f5abf43d91cf32393fabd60f6",
-   "url": "https://techcrunch.com/2026/10/30/salesforces-ma-spree-continues-with-a-reported-375m-deal-for-defense-tech-startup-rune/",
-   "simhash": "aeee2f83c5c483b9",
-   "event_key": "2cfc99655b452c254eaa2fbd1d7c2377b4a7cb19",
-   "title": "Salesforce’s M&A spree continues with a reported $375M deal for defense tech startup Rune",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "continues",
-    "defense",
-    "reported",
-    "salesforce",
-    "spree",
-    "startup"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "eb5b172e5b8de6f31f88511a2b0f257f5a74be53",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1LZ0Zjbzc1TE80eEw4cDcwTzNlcjI0TWVmVjRkdVlYd2ZlUmcxNVJzQVQwUzJ3dXp0T0ZCSzJtMU93MHB1YU5FUjRybmpJWVdQRUVmcE5Qc3l2YmFzWjhlWTNhOGUxcnhCV2c?oc=5",
-   "simhash": "a4270448060811a6",
-   "event_key": "4133e68d56ebb99cd52494f2cc8cdf1d5fef3fc9",
-   "title": "로컬창업 소상공인 투자유치 1,227억원 달성",
-   "source": "도민연합뉴스",
-   "category": "biz",
-   "tokens": [
-    "달성",
-    "로컬창업"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2cc95af0ed02891b9901e1fafcdda431639347d8",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzS0xGSTlqdXdnRkFnb1U5WmRkX0NLY1RJUUNUNUllOFptVzM5NnBid2Vvd2FPTTJ6ckxLcHQ0dlNkQWE2Wmo1aEtvS01LRUVxZnhj?oc=5",
-   "simhash": "ce96834e4a022f19",
-   "event_key": "c0de91b8c0c992bd367aa84c59c033fa7a082d17",
-   "title": "박경진 변호사 AI 창업특강 강사섭외·강연문의, 스타트업 창업부터 기업 신사업 발굴 및 해외 진출까지",
-   "source": "유스연합",
-   "category": "biz",
-   "tokens": [
-    "강사섭외",
-    "강연문",
-    "박경진",
-    "변호사",
-    "신사업",
-    "창업특강"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b97b31ec35d790c5d3d82c767172fcbe492b626a",
-   "url": "https://www.khan.co.kr/article/202610310903001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "e3341f953545970b",
-   "event_key": "b5a921ea2c6b88243099a8d2324c6e7e8df5d275",
-   "title": "한미일 외교장관 “북 완전한 비핵화 의지 재확인”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "비핵화",
-    "완전한",
-    "외교장관",
-    "의지",
-    "재확인",
-    "한미일"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "fba3ea37087c09f7feafaa8f110472826b962b53",
-   "url": "https://www.khan.co.kr/article/202610310732001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "b3b474c6aef9b35a",
-   "event_key": "1f759660ed07cc3737175808f1cb7c85bdcd16bd",
-   "title": "교황 레오도 미 중간선거 투표 참여…미 사전투표 열기 고조",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "교황",
-    "레오",
-    "사전투표",
-    "중간선거",
-    "참여",
-    "투표"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8300046a2e16a3f54ba7e2655be9b4246ae13361",
-   "url": "https://www.yna.co.kr/view/AKR20261031019800001",
-   "simhash": "89db87608beaa368",
-   "event_key": "024c59925669723d3faf07ca0e96210a3e8e7811",
-   "title": "'한때 거부' 與진성준, 美비자 결국 받아…예정대로 내일 美방문",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "거부",
-    "결국",
-    "비자",
-    "예정대",
-    "진성준",
-    "한때"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "29397b8d08e1c667f48e4007f51208dd6238419c",
-   "url": "https://www.yna.co.kr/view/AKR20261030182252504",
-   "simhash": "232ac45146aa9187",
-   "event_key": "90a0966315068d33bb96d227f18c0e53c4822af0",
-   "title": "北조용원·최선희 만난 스위스외무, 韓정부에 방북결과 설명(종합2보)",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "만난",
-    "방북결",
-    "스위스외무",
-    "정부",
-    "조용원",
-    "최선희"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "00efb144bcd34fbb0791d6addc5d18e33e61f4e5",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008824173",
-   "simhash": "bc66ef7da1268125",
-   "event_key": "1f2fc35da3c3d8731bd7dc9f455bfbc124d00e0d",
-   "title": "북한, 스위스 외무장관 방북결과 보도…\"국제정세 의견 교환\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "국제정세",
-    "방북결",
-    "북한",
-    "스위스",
-    "외무장관",
-    "의견"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "954524ded688df66c8d5d93e21262eb8f719f40f",
-   "url": "https://www.bbc.co.uk/news/articles/cmd6dp2y576do?at_medium=RSS&at_campaign=rss",
-   "simhash": "c7b18bd7369ef349",
-   "event_key": "215815264002ac452814071d81b44ba66f017ea2",
-   "title": "G20 'family photo' cancelled after protests over presence of Russian minister",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "cancelled",
-    "family",
-    "minister",
-    "presence",
-    "protests",
-    "russian"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "43019c37d3853c433e6ff3217e05b4491ff0ec05",
-   "url": "https://www.theguardian.com/us-news/2026/oct/30/retired-michigan-teacher-released-russian-prison",
-   "simhash": "39f4908301982ed6",
-   "event_key": "d9c3de4d64f6b0aa0100cf249c5f97df8755ff55",
-   "title": "Retired Michigan teacher released from Russian prison believed he would never be freed",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "believed",
-    "michigan",
-    "released",
-    "retired",
-    "russian",
-    "teacher"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "61f7a4ecb81190657c5602883533eb9fb6abb53b",
-   "url": "https://www.bbc.co.uk/news/articles/c3vgxznlx7jzo?at_medium=RSS&at_campaign=rss",
-   "simhash": "45fa4e9ab596b3ab",
-   "event_key": "e007c1d73c7ab6f6b91782ce690fca653518f337",
-   "title": "US approves sale of 500 Patriot missiles to Ukraine",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "approves",
-    "missiles",
-    "patriot",
-    "sale",
-    "ukraine"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d2375a6680bee1b39e6b74b0db7aaa68b89ed139",
-   "url": "https://www.aljazeera.com/news/2026/10/30/g20-drops-group-photo-as-europeans-refuse-to-stand-with-lavrov?traffic_source=rss",
-   "simhash": "b6201c1211fca9cd",
-   "event_key": "8619beb4953ae207029e3875be0efd6b666a1136",
-   "title": "G20 drops group photo as Europeans refuse to stand with Lavrov",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "drops",
-    "europeans",
-    "group",
-    "lavrov",
-    "photo",
-    "refuse"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b0dfe0e5a02cb443e4f495c47511ea4ffcaa6ae6",
-   "url": "https://www.aljazeera.com/news/2026/10/30/eu-and-canada-seek-deeper-ties-amid-worsening-global-uncertainty?traffic_source=rss",
-   "simhash": "8f585851b3706d63",
-   "event_key": "948670ed48a483f56332baf97f0581edbfc3c8f3",
-   "title": "EU and Canada seek deeper ties amid worsening global uncertainty",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "canada",
-    "deeper",
-    "global",
-    "seek",
-    "uncertainty",
-    "worsening"
-   ],
-   "sent_at": "2026-10-31T10:56:02+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "0ed73e8b7e30b5d3bdbf27a269925c253f69cf50",
    "url": "https://www.etnews.com/20261029000445",
@@ -12010,6 +11635,385 @@
     "second"
    ],
    "sent_at": "2026-12-04T20:22:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c41741ad761b766226e2e10c837c132faa09ba13",
+   "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+   "simhash": "1c405bd1983baca9",
+   "event_key": "873c6a364354efc271fbad015fa52d09dabc2b8d",
+   "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "annualized",
+    "hovers",
+    "openai",
+    "reportedly",
+    "revenue"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "35f1759f095694ef1b1ba64bd308be3daa947eeb",
+   "url": "https://www.etnews.com/20261204000248",
+   "simhash": "c8acb5002110c968",
+   "event_key": "a41e4ed61ff52280343d25716126a710b71f868d",
+   "title": "마켓플레이스에 국민 서비스까지…'AI 에이전트' 생태계 구현 본격화",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "국민",
+    "마켓플레이스",
+    "본격화",
+    "생태계",
+    "서비스",
+    "에이전트"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "144541e98eb8e215620b8c51e5fc4a170e13c2d3",
+   "url": "https://www.etnews.com/20261205000042",
+   "simhash": "3a5d5897c99c89fb",
+   "event_key": "4cc848ff16fde976a0e2120491bb4e594b455f3e",
+   "title": "아침에 3% 오르던 코스피, 오후엔 5% 폭락…어떤 기사 쏟아졌길래 맥 못췄나",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "못췄나",
+    "쏟아졌길래",
+    "아침",
+    "오르던",
+    "오후엔",
+    "코스피"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c8ca7f182e757b029296b198e626aa5280c094a7",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ReExXNVd3WFVaRE5ObllJSlNHcFNLbTQ1RUdtUURPRGlyby14aEdwSVpkVG5URXVyclp0bEllaWFQR2l4WnRORnJNTzRvSzdIemJZZDRxTlJpa05iTjRKY0NxX2JjRE0?oc=5",
+   "simhash": "858e555855c8d862",
+   "event_key": "29ae30c8cb8b650931bf8d356cee03700386ee89",
+   "title": "개인 AI 에이전트 ‘뮤즈’의 진화…메타, 스마트폰 넘어 독립형 AI 디바이스 시대 연다",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "개인",
+    "독립형",
+    "디바이스",
+    "뮤즈",
+    "스마트폰",
+    "에이전트"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9b8747d89024290a9984e790c199b9b8c5444bfc",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qMnAtcU13RHF3TVBnNWpKd1oxQ3A2elZvMHMxSW1GZVROSGlLM01jMG9UbTdiaFYxN1ZKS2JtZWpUMFpKaTdMX3dKTlBQS0lDMDZyYzZPZ0x3VUFUWWptUGpvYVNzOG8?oc=5",
+   "simhash": "e70e16ae2ca7e3f6",
+   "event_key": "64ec58c4cc6cd1c9cb933c1e11b8c95a234ccd34",
+   "title": "KB금융, AI·로봇 등 혁신 스타트업 11개사 선정…투자·기술 실증 연계해 사업화 지원",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "금융",
+    "로봇",
+    "사업화",
+    "스타트업",
+    "연계해",
+    "혁신"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "518e1a7bf72b75ff616194759c0ece6927a45256",
+   "url": "https://www.venturesquare.net/1134210/",
+   "simhash": "981f1432237b0627",
+   "event_key": "15dad64da7187720830c7d2704b3a049fd68be85",
+   "title": "[김지현의 Scale-Up Note] 오마하의 현인 버핏이 스타트업에 남긴 세 가지 기준",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "note",
+    "scale",
+    "김지현",
+    "버핏",
+    "오마하",
+    "현인"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ecf77848e0c4d9a4545e7641edf4ce455659eded",
+   "url": "https://platum.kr/archives/300273?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b0%25bd%25ec%2597%2585%25ea%25b8%25b0%25ed%259a%258d%25ec%259e%2590-%25ec%25a0%259c%25eb%258f%2584-10%25eb%2585%2584-%25eb%258b%25a4%25ec%259d%258c-%25ea%25b3%25bc%25ec%25a0%259c%25eb%25a1%259c-%25eb%25b2%25a4%25ec%25b2%2598%25ec%258a%25a4%25ed%258a%259c%25eb%2594%2594%25ec%2598%25a4-%25ec%25a0%259c%25ec%258b%259c",
+   "simhash": "742c9d165e1ddf7e",
+   "event_key": "b3f65713f84d5ca17e284175df5e0f5d3f874379",
+   "title": "창업기획자 제도 10년, 다음 과제로 벤처스튜디오 제시",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "과제",
+    "다음",
+    "벤처스튜디오",
+    "제도",
+    "제시",
+    "창업기획자"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2a1a500dda5f1789f3d9d75032109edf34eb1892",
+   "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+   "simhash": "c407bc16fe53ae68",
+   "event_key": "a9746a9910d7e5c83883b85da9101f26c8ce1bd7",
+   "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "clearer",
+    "global",
+    "investors",
+    "playbook",
+    "setback",
+    "startup"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4408a432247068c8f57ce2b1e7ccdb2359fad840",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mQi1DT2F6MVVLTW5HU2sxQTdubU4wQjB4SXRNbG92THdiYU5ScURBb1ozUlZodXlVdzNnQ2xZUENRcDB3dHBRc2pMZGdMVzlEb3JLc0FDdS14cVBhMy1N?oc=5",
+   "simhash": "3d4df407620f1991",
+   "event_key": "f1446519d416308f339982d42db0671e22308927",
+   "title": "인천TP, 기술창업·소상공인 맞춤형 투자유치 지원…TIPS·LIPS 운영사와 창업기업 연결",
+   "source": "자치의정브리핑",
+   "category": "biz",
+   "tokens": [
+    "lips",
+    "tips",
+    "기술창업",
+    "맞춤형",
+    "운영사",
+    "창업기업"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "977b13d55e777f24e5394d98e5deac3b7b438630",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "simhash": "3af97f3a1b1d9670",
+   "event_key": "fc91ca71236c500fbfada2cbaa2ebaa9767913ca",
+   "title": "Claude still falls for old jailbreak exploits",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "claude",
+    "exploits",
+    "falls",
+    "jailbreak",
+    "old",
+    "still"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8a3eda35731ada87e7ca067980d68cfcf649cdf0",
+   "url": "https://www.yna.co.kr/view/AKR20261205027500001",
+   "simhash": "a84bb879dfc63646",
+   "event_key": "9470061895d1995a90caac420d31b26b8ea41cf8",
+   "title": "국힘 \"與, 曺탄핵 기각시 전원 의원직 사퇴·당해산 약속해야\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국힘",
+    "기각시",
+    "당해산",
+    "약속해야",
+    "의원직",
+    "탄핵"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d58726caa16b2a8173424ee7ac0bfb7d4edf6356",
+   "url": "https://www.mk.co.kr/news/politics/12226815",
+   "simhash": "2260ba1eb55863cc",
+   "event_key": "2a063b7849ccb5a7bc3d3811e64bd96cd7001716",
+   "title": "“린다 김·미스터 리플리 떠올라”…국힘, 강금실·한준호 사퇴 공세",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "강금실",
+    "떠올라",
+    "리플리",
+    "린다",
+    "미스터",
+    "한준호"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "efafb9b6a161f463806b6517527fedfce60f8595",
+   "url": "https://www.yna.co.kr/view/AKR20261205027700001",
+   "simhash": "5431c2886149aa11",
+   "event_key": "43f524293e963b0617065ad7c1741296f774cec6",
+   "title": "與, 전국법원장회의 성명에 \"사법 독립 명분으로 조희대 비호\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "독립",
+    "명분",
+    "사법",
+    "성명",
+    "전국법원장회",
+    "조희대"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "eece386ed2f9b9d5f51947166dc0904439e47cfc",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878900",
+   "simhash": "067e513be4d03eda",
+   "event_key": "25787e6cafe26f75708d9b79f38769bb94be5d47",
+   "title": "방미통위, 유진이엔티 청문주재자 기피신청 논의…3 : 2로 부결",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "기피신청",
+    "논의",
+    "방미통위",
+    "부결",
+    "유진이엔티",
+    "청문주재자"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d1b09655e37b96ce91b6a5a4602a64bdadc6744d",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878443",
+   "simhash": "31c8503d96f6c59b",
+   "event_key": "0eda19a373db121158262f89a0a7f66cdc92cb12",
+   "title": "전문대 이력 빠뜨리고…연세대 입학 연도 달랐다",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "달랐다",
+    "빠뜨리고",
+    "연세대",
+    "이력",
+    "입학",
+    "전문대"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b79cba108f6ddc4e42f14eb8d5f9118dfbb0fd72",
+   "url": "https://www.aljazeera.com/news/2026/12/5/rights-group-urges-probe-into-suspected-israeli-looting-of-property-in-gaza?traffic_source=rss",
+   "simhash": "cfcc523ad98f7965",
+   "event_key": "46a6a8b0871b9d8a236bcfce4ed763745fc4ca6e",
+   "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "group",
+    "israeli",
+    "looting",
+    "property",
+    "rights",
+    "suspected"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a199f0be46f021d1629b79c8b3f437ff746ad475",
+   "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+   "simhash": "1db530b25567ad21",
+   "event_key": "05760c2190e344272253226d5f8bb7f53b7b6176",
+   "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "congress",
+    "defends",
+    "grilling",
+    "jensen",
+    "nvidia",
+    "trump"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "da853a482228e2447b928f23505dbb362ecc1663",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+   "simhash": "c4cdf0e49f2cdf1b",
+   "event_key": "2bce6f4b7fa1ba82ee1700122612274bc3b3e2e5",
+   "title": "ICC hears testimony linking ex-Philippines president to death squads",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "hears",
+    "linking",
+    "philippines",
+    "president",
+    "squads",
+    "testimony"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "51d399f9c880f76f84d4ed7eeec7315d36390732",
+   "url": "https://www.yna.co.kr/view/AKR20261205028100089",
+   "simhash": "07f40e163259bb9e",
+   "event_key": "0b09da5e30edecc9f65319fd08b41c401e55a717",
+   "title": "테슬라, 中서 주행보조 업그레이드…\"여전히 운전자 감독 필요\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "감독",
+    "업그레이드",
+    "여전히",
+    "운전자",
+    "주행보조",
+    "테슬라"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7de0ff039b62595425403a7591d59deeb7c42c20",
+   "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+   "simhash": "24f50a6b51fa1415",
+   "event_key": "74cf76dab644f757f07fa7c26ed39c7ed03d2a8a",
+   "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "adviser",
+    "bolton",
+    "classified",
+    "jailed",
+    "material",
+    "mishandling"
+   ],
+   "sent_at": "2026-12-05T12:58:51+09:00",
    "followup_count": 0
   }
  ]
