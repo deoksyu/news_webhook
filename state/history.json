@@ -1,381 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-05T12:58:51+09:00",
+ "updated_at": "2026-12-06T12:37:19+09:00",
  "entries": [
-  {
-   "url_hash": "0ed73e8b7e30b5d3bdbf27a269925c253f69cf50",
-   "url": "https://www.etnews.com/20261029000445",
-   "simhash": "3975049e4ee2578c",
-   "event_key": "1e8e88a017f8cec0ba59b45d23c99003e9809c17",
-   "title": "'2026 국제광융합엑스포' 성황리 폐막…광융합산업 미래 성장 가능성 확인",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "2026",
-    "가능성",
-    "광융합산업",
-    "국제광융합엑스포",
-    "성황리",
-    "폐막"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2806e252a77a59c01ee1a7196d10366a27c98e2b",
-   "url": "https://www.etnews.com/20261031000056",
-   "simhash": "14b4a5a3f771ba21",
-   "event_key": "f9cca979ee501ad3c2e2c6ab5069eedc06e6d95a",
-   "title": "샘 올트먼 오픈AI CEO, 삼성·SK 회동…AI·반도체 협력 강화",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "ceo",
-    "강화",
-    "회동"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "87c4ff42e68ce98eaa292a402d429108540138a9",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5DaDhlZGptU3cwRWNKTkthX1F5cmJTd1hJRGpUc1RWSkhUS25leDRPVkd4ZkQ2Z2JKNkJlMndid091Y2I2ZmEzbHNJVkp1LTBkNEZ0aQ?oc=5",
-   "simhash": "65cbc4a2a9cf1689",
-   "event_key": "91fb9d1e5b66668000c76d9caf93b206ff195b1e",
-   "title": "美 연준 \"고금리, AI 투자에도 영향\"…반도체 기댄 韓경제 '시험대'",
-   "source": "뉴스1",
-   "category": "ai",
-   "tokens": [
-    "고금리",
-    "기댄",
-    "시험대",
-    "연준",
-    "영향",
-    "투자에"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c10fef6ec8169f8257315dbfd15371a70ecfbb0c",
-   "url": "https://techcrunch.com/2026/10/31/openai-reportedly-lowers-funding-target-for-new-round/",
-   "simhash": "6d6cdb119ca0cc2f",
-   "event_key": "3edc8d305a9f55cf656ecf91acf0417bb47cc2a4",
-   "title": "OpenAI reportedly lowers funding target for new round",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "funding",
-    "lowers",
-    "openai",
-    "reportedly",
-    "round",
-    "target"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "9f56e268b05ea69134d92ef78e09b3b78f4b6f63",
-   "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
-   "simhash": "3b11a359e18e0022",
-   "event_key": "991a90247b7562661e269705c9544f198a54c0b0",
-   "title": "Apple CEO says the company doesn’t ‘want to ship AI for AI’s sake’",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "apple",
-    "company",
-    "doesn",
-    "sake",
-    "ship",
-    "want"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8d6fe16a073f99aa5030c00959515b7bff090976",
-   "url": "https://www.venturesquare.net/1121115/",
-   "simhash": "29073e94258865fc",
-   "event_key": "00242a9337570b25e9570b520db87ff5e3077308",
-   "title": "[최앤리의 스타트업 법률 가이드] 벤처투자 계약의 기준이 바뀐다…RCPS·상장 의무·창업자 책임까지",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "rcps",
-    "가이드",
-    "바뀐다",
-    "벤처투자",
-    "창업자",
-    "최앤리"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7c0d4e6496126274c087b9eb8baeb98ef4912f7e",
-   "url": "https://www.venturesquare.net/1124197/",
-   "simhash": "71ca16277dbd410b",
-   "event_key": "9e57dfb78da7dad9f8e9a3efacf17d3658d3e6f1",
-   "title": "[VS 현장] 인천 스타트업의 다음 과제는 판로와 투자…‘붐업페스티벌 2026’ 가능성을 보여주다",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "가능성",
-    "과제",
-    "다음",
-    "보여주다",
-    "붐업페스티벌",
-    "인천"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5d6f84404e1c71413fed3b8994ceaa927431a0c7",
-   "url": "https://techcrunch.com/2026/10/30/ollie-a-privacy-focused-ai-assistant-is-shutting-down/",
-   "simhash": "a4bbd271f499c52b",
-   "event_key": "69c2371e3e5e2872173c5ef27180c007ad89779c",
-   "title": "Ollie, a privacy-focused AI assistant, is shutting down",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "assistant",
-    "down",
-    "focused",
-    "ollie",
-    "privacy",
-    "shutting"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "892b456182089636c875f142c8d6481d6ae3efff",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4aGNobHJSQ1RHbEdhTWFhMVpMM0dhMHRyM1hieTRvcWl2dWt2M2pBbHdHdkNIZFRUM0JOMTdMMlRERWlhbXRoaXFUZV9WZnZ5dkJyTEc2Zmx3SGM4YWMtb9IBeEFVX3lxTE13SlNJakctbk4zWTJPNV85a1ZjTHhQc0E2ajB5OWpqRUNUZmp4dU9jODEtQlhObTBMNjBjZmktclJTZTJiZlhodFpnb29pRVZCa0dkVjJTWTRLUjN2NkowRVNCMV9QR0xxQkpzYzVCR0dWem83UnZiTQ?oc=5",
-   "simhash": "0601640c462e3081",
-   "event_key": "609c01510f56b7944c8c1885caf1e6f3e7065d15",
-   "title": "\"1227억원 투자 유치\"…'로컬 소상공인' 성과보니",
-   "source": "뉴시스",
-   "category": "biz",
-   "tokens": [
-    "1227",
-    "로컬",
-    "성과보니"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c5e900d326b4e43e28a9c28b09269cde562874da",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zU21qMXBoaExqOUJEZlN0TVpSOF9PdHMyTXhiMVBJXzhzQUVFbkNqWllDbzFDanlNdE1KNUlPcGphYklfVTUwTU1IdmU4UE1aOEpvaUQzbUtnQi1YZWJmZlA1ZktzX2c2X2M5ZTdiUmtpbmxHQmtOVFlEQdIBe0FVX3lxTE5zU21qMXBoaExqOUJEZlN0TVpSOF9PdHMyTXhiMVBJXzhzQUVFbkNqWllDbzFDanlNdE1KNUlPcGphYklfVTUwTU1IdmU4UE1aOEpvaUQzbUtnQi1YZWJmZlA1ZktzX2c2X2M5ZTdiUmtpbmxHQmtOVFlEQQ?oc=5",
-   "simhash": "031344c9e9e60da9",
-   "event_key": "1cde240f8130883ac0d4127d4bc44865f45b97d7",
-   "title": "\"AI·SNS 시대 청년 창업, 핵심 무기는 지식재산\"…SBA, 'IP창업존 청년특화과정' 성료",
-   "source": "디지틀조선일보",
-   "category": "biz",
-   "tokens": [
-    "sba",
-    "sns",
-    "시대",
-    "지식재산",
-    "창업존",
-    "청년특화과정"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4517af11f83ecada91b6e7018f8966a82e0b2de4",
-   "url": "https://www.yna.co.kr/view/AKR20261031043800001",
-   "simhash": "d6099bdf4edab37c",
-   "event_key": "5f3c15fcbb08d0436771ce249b45edc94a882583",
-   "title": "與, 曺국조 임박 속 '계엄동조 의혹' 정조준…\"헌정문란 시작점\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "계엄동조",
-    "국조",
-    "시작점",
-    "임박",
-    "정조준",
-    "헌정문란"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "81160a142652d9526c52df0e053f17c6eeba3f7c",
-   "url": "https://www.yna.co.kr/view/AKR20261101016700504",
-   "simhash": "4029b6ad5004a82e",
-   "event_key": "135568345e3b7c597427c38497049abac58ab444",
-   "title": "김여정, 10월중 확성기 가동 예고했지만…軍 \"확인된 바 없어\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "가동",
-    "김여정",
-    "예고했지",
-    "월중",
-    "확성기",
-    "확인된"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3236df4432abdedf6f1c330ba79d273499c12bb9",
-   "url": "https://www.khan.co.kr/article/202611010643001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "ee88155c27f3fc63",
-   "event_key": "22a6b5b340e71543e31c311264772dc4003a361c",
-   "title": "루비오 “한국 의원 비자 지연은 20여 년 전 행적 때문, 양자 해결할 것···북·미 대화 일정 없어”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "루비오",
-    "비자",
-    "의원",
-    "지연",
-    "한국",
-    "해결할"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c552642369c6cfa61f760408c45c2bda5ea177ac",
-   "url": "https://www.khan.co.kr/article/202611011023001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "495832ca1b0e05e8",
-   "event_key": "c40cbb6feca87720b54934ff0711a290e1ed2511",
-   "title": "“월 15만원 기본소득 잡아라”···충남 5개 군, ‘농어촌 기본소득’ 사업 유치 나선다",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "기본소득",
-    "나선다",
-    "농어촌",
-    "만원",
-    "잡아라",
-    "충남"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c4ee691bafbe4a9c6f9ef2261c9d234b9ac36ee7",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008824897",
-   "simhash": "020dd0a001704c20",
-   "event_key": "5b9205878c47b7f8b140715f3860e6299733de32",
-   "title": "국감 끝낸 여야, 820조 예산 정국 돌입…'미래기금' 최대 격전",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "국감",
-    "끝낸",
-    "미래기금",
-    "여야",
-    "예산",
-    "정국"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "523ba2b22a4fd8c8825f200b0944eb549b6045c6",
-   "url": "https://www.bbc.co.uk/news/articles/c60qk92dvlwgo?at_medium=RSS&at_campaign=rss",
-   "simhash": "030b74abce356bd9",
-   "event_key": "0d5d380d2f12a634d720103fb5442216ebfc759e",
-   "title": "India's opposition set to hold mega rally seeking election chief's resignation",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "election",
-    "india",
-    "opposition",
-    "rally",
-    "resignation",
-    "seeking"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "347f50bc8a597305f9fcd2517b5f5fb30131aaae",
-   "url": "https://www.theguardian.com/world/2026/oct/31/oleshky-evacuees-reunite-with-families-after-truce-allows-crossing-into-ukraine",
-   "simhash": "2ef1c64cdf3f5ffd",
-   "event_key": "400e1b8554d71feebf4ca6ff852a5bbdb3922f29",
-   "title": "Oleshky evacuees reunite with families after truce allows crossing back into Ukraine",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "crossing",
-    "evacuees",
-    "families",
-    "oleshky",
-    "reunite",
-    "ukraine"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6b413be70d09fd898c2644b583badcdc77aade58",
-   "url": "https://www.theguardian.com/world/2026/oct/31/donald-tusk-defends-overhaul-poland-constitutional-court-despite-protests",
-   "simhash": "58232117cc370fa1",
-   "event_key": "e91b1f63687d46027d0179007a18c36d3cb6ed7d",
-   "title": "Tusk defends overhaul of Poland’s constitutional court despite protests",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "constitutional",
-    "defends",
-    "despite",
-    "overhaul",
-    "poland",
-    "protests"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1521a2e9ede762cfb010f58bca65e32c9159d311",
-   "url": "https://www.aljazeera.com/news/2026/10/31/turkiyes-erdogan-urges-russia-and-ukraine-to-stop-black-sea-attacks?traffic_source=rss",
-   "simhash": "ac36c41aebfaa612",
-   "event_key": "aea542173b3161639a5f4de558c1dcf7299261df",
-   "title": "Turkiye’s Erdogan urges Russia and Ukraine to stop Black Sea attacks",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "attacks",
-    "erdogan",
-    "russia",
-    "turkiye",
-    "ukraine",
-    "urges"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b51416c832845a4301e6623be40ba194f886c02f",
-   "url": "https://www.bbc.co.uk/news/videos/ck0j0y87j303o?at_medium=RSS&at_campaign=rss",
-   "simhash": "87f7190e3845271b",
-   "event_key": "67f6e634c29d0d208627cb371696e7d2fb99137d",
-   "title": "Thousands demonstrate in Paris as protests spread across Europe",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "across",
-    "demonstrate",
-    "europe",
-    "protests",
-    "spread",
-    "thousands"
-   ],
-   "sent_at": "2026-11-01T10:40:34+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "78bf083210af807ec94f99f40f41df38bb347e16",
    "url": "https://www.etnews.com/20261102000003",
@@ -12014,6 +11640,382 @@
     "mishandling"
    ],
    "sent_at": "2026-12-05T12:58:51+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7110d5f80961edc52fae3c5c58a4e7c86c74f6ff",
+   "url": "https://www.etnews.com/20261206000051",
+   "simhash": "94a802157287586a",
+   "event_key": "ddfae487ddd5250975d5cb1fbd78fcbd6fa91277",
+   "title": "[AIx소프트웨이브 2026] 이태국 이원정보기술 대표 “데이터·모델 주권”…'아르쿠스 AI' 첫 공개",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "대표",
+    "데이터",
+    "모델",
+    "아르쿠스",
+    "이원정보기술",
+    "이태국"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4523c01991f1730e6e6461ab0e4bb8a8a8b80bcd",
+   "url": "https://www.etnews.com/20261206000053",
+   "simhash": "80819f5a22f0127b",
+   "event_key": "e0bbf7549ad3e45c536f603257080b98f3279b20",
+   "title": "AI에 13만원 쥐어주고 “사업해봐” 시켰더니…10개월 만에 4억 벌어왔다",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "개월",
+    "만원",
+    "벌어왔다",
+    "사업해봐",
+    "시켰더니",
+    "쥐어주고"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4e3a8ed43e49733cbe3160d4831fcab2b74726ca",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "simhash": "f59158c8899c54a0",
+   "event_key": "00ea650a307f614e2d8904e9b205b5535a236575",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "anthropic",
+    "cryptography",
+    "immediate",
+    "newfound",
+    "openai",
+    "vulnerabilities"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f0205f1dc0246407f0a74e6f4e535476077c617c",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OTjNxTTlrR3pKN3VpT09KSUxwX2diamR6MlNVV1RjaC1GV3U3bE82ZlRCMWJVY1g1UmdLRG8tTEp3c1VGNmhHZWFsWVg4ZHRhZFpGN0ZkQUM1WUtSSHZGYlFLODlXREE?oc=5",
+   "simhash": "981e4dc5218d2ba4",
+   "event_key": "ec58a7cfa037f8ded49991616eac29777d7e5220",
+   "title": "대학생, 내년 3월부터 구독료 부담 없이 생성형 AI 쓴다…교육부, 공동구독 사업에 200억원 투입",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "공동구독",
+    "교육부",
+    "구독료",
+    "대학생",
+    "생성형",
+    "월부터"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "27b999efe308f9a25845ba64734aa4d7769b9a73",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsMVpYWE43WXFya3ozM1hiNlJLZG1fU1hsQjBQakFraDY5Y2dRN2Z3LWdFTFFpeGU2UkQ2NllQd3dlMVN0Rno3QkxwMlp0MXA3UnBTT0tkc3JxOXR0alJMM3hpYkx5WGs?oc=5",
+   "simhash": "914abdc827318d86",
+   "event_key": "0389bac4aace32d78d80a203df13ec75512f257d",
+   "title": "\"AI, 실제 암 검진에서 확인된 신장암 모두 찾아냈다\"…케임브리지대, 의료 AI 임상 활용 가능성 확대",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "가능성",
+    "신장암",
+    "실제",
+    "찾아냈다",
+    "케임브리지대",
+    "확인된"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "aa9a8a61ab8a42d719a5cba3b325bc65a872f8e1",
+   "url": "https://www.venturesquare.net/1134276/",
+   "simhash": "2937aca0f005cd74",
+   "event_key": "3f4550b71e831ee2a71fcee6c243f43e58bdb61d",
+   "title": "K-바이오랩허브, 멤버십 기업 81개사로 늘어…2028년 본 사업 앞두고 바이오 창업 생태계 구축한다",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "2028",
+    "멤버십",
+    "바이오",
+    "바이오랩허브",
+    "생태계",
+    "앞두고"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f043af4586927b9820504e49c922f367db3b46f1",
+   "url": "https://www.venturesquare.net/1134262/",
+   "simhash": "d563f8860f8d9500",
+   "event_key": "a5af07fe6e937fff9cac7ebc5a7a6845a9a6e983",
+   "title": "모닥불에너지, 히트펌프 구독으로 소상공인 난방비 부담 낮춘다…전국 13개 사업장 설치",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "구독",
+    "난방비",
+    "낮춘다",
+    "모닥불에너지",
+    "사업장",
+    "히트펌프"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b75540e1ccf4cfe61dd80dd72f5c57941a2c2815",
+   "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+   "simhash": "c01dc24395de9668",
+   "event_key": "58dfee10f7a5812c439bbb63dd1c6b122550daac",
+   "title": "T. Rowe Price raises $880M for late-stage startups",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "late",
+    "price",
+    "raises",
+    "rowe",
+    "stage",
+    "startups"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "78a311856bad0c860577ba2a1f5523ac7ccdbca3",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5XXzZuWGlfZ0FzQlk5MV9tZ0luaUJOekVlY3V6SHdOWDdFMXM2Z2dCVmlyc1JHUHM5WlliZjI1YU5UQW5YSDBoMk9VUENMQVR5QTdjN0ZQWTJVUlF1bjBTWktKTkc?oc=5",
+   "simhash": "2b47cd21c188918d",
+   "event_key": "482126f51ea675b206ca9de75a5df59c27f636f2",
+   "title": "농협금융, 올해 소상공인 보증부 대출 2.4조 공급",
+   "source": "디지털데일리",
+   "category": "biz",
+   "tokens": [
+    "공급",
+    "농협금융",
+    "대출",
+    "보증부"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "25ccf90f4c6eb2a61b857016f3bc5a9e1519f26d",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "simhash": "38ee904885d61819",
+   "event_key": "69a6a11c55b0b7a7073920a1b4cd69a7b6a46f7f",
+   "title": "The bitter lesson for agent memory",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "agent",
+    "bitter",
+    "lesson",
+    "memory"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dc7964f7d8dc7ee976a981701cec9670d06ccbf1",
+   "url": "https://www.yna.co.kr/view/AKR20261206024900001",
+   "simhash": "2a124cd01bdfa7ae",
+   "event_key": "2e701a7b639071a73cdabadca40b08d390c95125",
+   "title": "혁신당 \"임시회서 법원행정처 폐지 위한 법원조직법 개정하자\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "개정하자",
+    "법원조직법",
+    "법원행정처",
+    "임시회서",
+    "폐지",
+    "혁신당"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ae8a15c9eefe866c9f0cad82ee77b7bd03a31e25",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879617",
+   "simhash": "40dec109a9d44885",
+   "event_key": "26b40f7b93a7f2a8e876513236457b90a90ab70d",
+   "title": "'조희대 탄핵 반대' 이기인 단식 7일째…\"정부·여당 응답하라\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "단식",
+    "반대",
+    "응답하라",
+    "이기인",
+    "조희대",
+    "탄핵"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "18af053864b77fb5e8c2d6218543630759c2645b",
+   "url": "https://www.yna.co.kr/view/AKR20261205045900001",
+   "simhash": "076122a38106464e",
+   "event_key": "f238c0ddddeefe725853ec99d203efe4e3babfb5",
+   "title": "9일 의총 보고뒤 15일 국회 처리?…與, '曺탄핵 열차' 시동 임박",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국회",
+    "보고뒤",
+    "열차",
+    "의총",
+    "처리",
+    "탄핵"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "206c81b3c9fde3b7a1ed210acf5927d0011e1e20",
+   "url": "https://www.mk.co.kr/news/politics/12226997",
+   "simhash": "3e4608f44360c303",
+   "event_key": "4eb83ffe583a0a0eeb0699a395f690be7ddc1070",
+   "title": "‘원광보건대 졸업이력 왜 뺐나’ ‘세금 체납은?’…국힘이 벼르는 청문회 쟁점",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "뺐나",
+    "세금",
+    "원광보건대",
+    "졸업이력",
+    "청문회",
+    "체납"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f1682a46090c58234f35c7e08bb9f054b8afb327",
+   "url": "https://www.khan.co.kr/article/202612061128001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "18ac5a04046ac011",
+   "event_key": "f6aa532900cbb62836362cd6e59d20217c703e27",
+   "title": "김민석 겨눈 정청래 “당대표 1인 정당 안돼···음모·모략 정치공작 반대, 당 쇄신 앞장 설 것”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "겨눈",
+    "김민석",
+    "당대표",
+    "정당",
+    "정청래",
+    "정치공작"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c85ce7c96c1bfefb476476af28a87a5f239f8932",
+   "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
+   "simhash": "0797d103cfac5e1c",
+   "event_key": "a9f95637c0e70becb1f2cf6b88766b613171be2f",
+   "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "coalition",
+    "eisenkot",
+    "israeli",
+    "leaders",
+    "orthodox",
+    "proposal"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8c6e1498355505946c6633fd226bec10edc45cc2",
+   "url": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+   "simhash": "6deb481ea2d69030",
+   "event_key": "0dea8d0d2f3673caf865f9fd9787960bf461e53a",
+   "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "exports",
+    "israel",
+    "movement",
+    "next",
+    "serbia",
+    "student"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f1ac2fcd85a98ae4c41bc3210cd1f509a644367b",
+   "url": "https://www.yna.co.kr/view/AKR20261206022200009",
+   "simhash": "73a378a9a37f483b",
+   "event_key": "c0c749d550f4ad855aff0fbd315aeb7d8c67fab1",
+   "title": "뉴욕서 10대들 집단폭행으로 숨진 중국인 요리사 추모행진",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "뉴욕서",
+    "대들",
+    "요리사",
+    "중국인",
+    "집단폭행",
+    "추모행진"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b476b13a31fbdb2993ff2255b5bdb35c9c1dfb07",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+   "simhash": "6ed0813b0ff1e61c",
+   "event_key": "3f499e085acfc019f31e5c8b7cd2951a3973311a",
+   "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
+   "source": "Reuters",
+   "category": "world",
+   "tokens": [
+    "chief",
+    "conflict",
+    "inexorable",
+    "peril",
+    "russia",
+    "warns"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bad7ecf393a7a08786601b59d17c17920c145af3",
+   "url": "https://www.yna.co.kr/view/AKR20261206006600071",
+   "simhash": "8c520a2d14963c8a",
+   "event_key": "a2ea2a33e682038d4d78a2b07ed2fd58db525b69",
+   "title": "트럼프 '입'으로 백악관 돌아오는 왈츠…정책조언 역할도 할듯",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "돌아오",
+    "백악관",
+    "역할",
+    "왈츠",
+    "정책조언",
+    "트럼프"
+   ],
+   "sent_at": "2026-12-06T12:37:19+09:00",
    "followup_count": 0
   }
  ]
