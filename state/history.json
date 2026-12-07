@@ -1,379 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T12:37:19+09:00",
+ "updated_at": "2026-12-07T12:53:59+09:00",
  "entries": [
-  {
-   "url_hash": "78bf083210af807ec94f99f40f41df38bb347e16",
-   "url": "https://www.etnews.com/20261102000003",
-   "simhash": "d499c6448708e1b9",
-   "event_key": "0c56f626938c1fc63fa51e76aa750c8c4362bb25",
-   "title": "AI 투자 수익성 의구심 확산…월가, 풋옵션·CDS로 위험 헤지",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "cds",
-    "수익성",
-    "의구심",
-    "투자",
-    "풋옵션",
-    "확산"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0dbf0226aa90a12c5a2161ad1c244a578bd24b7d",
-   "url": "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
-   "simhash": "bc0b71da9ec5a5e9",
-   "event_key": "8e8d043b368b96df9a3e6b95e36b2c9e58f5a49e",
-   "title": "OpenAI might rebrand its data centers as ‘AI compute campuses’",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "campuses",
-    "centers",
-    "compute",
-    "might",
-    "openai",
-    "rebrand"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f4c396dd011aab3b0c0f6d17e3e573116d0c57c1",
-   "url": "https://www.etnews.com/20261102000033",
-   "simhash": "32a2942c175f6293",
-   "event_key": "68a89786358b2ae88e631b7eeb1c464b8127dc82",
-   "title": "'침묵의 암' 췌장암 진단 3년 전부터…전문가가 주목한 내 몸이 보내는 이상신호",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "이상신호",
-    "전문가",
-    "전부터",
-    "주목한",
-    "췌장암",
-    "침묵"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5c4cc32f2947c19a8c816c231ac5fa168503b646",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1uQUtNWnFRNzF1cGlJR3Mzb3F4LWJ2dnQ4ZjVmSERsUjFRanhlUmRtTzN5SlVXRG1KR1ZkVnIwSUp0amFuUVVOWmpmMl9qaTBzV2NmMVhJS1M0SnU5V29PeFBPc092SFE?oc=5",
-   "simhash": "fe6e43b4a483e79d",
-   "event_key": "b58d5e7a20d14f4b2b407827959ca6ddb4dd7c50",
-   "title": "“자동차가 운전자와 대화한다”…중국 체리, LLM 기반 AI 비서·46.3인치 디지털 콕핏 공개",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "llm",
-    "대화",
-    "디지털",
-    "운전자",
-    "자동차",
-    "중국"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5df4f16e7b693ce3e94c0a3ce4886ea7b8f0ed2c",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TYjVnZURhMGFtTEgxTDZLMEpwbkJqYW50T21QdVRGbUU4bU4zdEM1R0tfXzBGZkVQaWRCeXRZb1JhUGktamtYdlk4VnFUXzhETXNoNmRqb3VjNzVJOTF5eXptcHFtbVk?oc=5",
-   "simhash": "69ccb196ef5fa7dd",
-   "event_key": "1fb681cae2661b3a07a893ef4801af4922494184",
-   "title": "이재용 회장, 일본 첨단 패키징 연구거점 직접 챙겼다…AI 반도체 기술 경쟁력 강화",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "경쟁력",
-    "연구거점",
-    "일본",
-    "직접",
-    "챙겼다",
-    "첨단"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "81a2f2f0cced9c9430a25b10b52312842535245e",
-   "url": "https://www.venturesquare.net/1124624/",
-   "simhash": "fca1e007ce2161fe",
-   "event_key": "51af98cc59a202ae929ca9854112616f44d27ee4",
-   "title": "탈모로 고생하던 창업자가 100억 브랜드를 만들기까지…리필드 정근식 대표",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "고생하던",
-    "리필드",
-    "만들기",
-    "브랜드",
-    "정근식",
-    "창업자"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a451c23a4c685447f798f2c78ea4dc7749282756",
-   "url": "https://www.venturesquare.net/1124616/",
-   "simhash": "62813ba6180ee238",
-   "event_key": "6abdefa89dbdf89a88f8dd7bc58ba509ad42672a",
-   "title": "[컬처슬로건 탐방기] 팀스파르타, ‘빠우성’",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "빠우성",
-    "팀스파르타"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3e4e3eed2bbff167eabf45e306d9f9773b92dbb1",
-   "url": "https://techcrunch.com/2026/10/30/can-ai-data-centers-be-mass-produced-like-cars-and-online-in-48-hours-this-startup-aims-to-find-out/",
-   "simhash": "b53a53fa1a462518",
-   "event_key": "347123e3badb12c065cad4fffe72ab0b2ed15104",
-   "title": "Can AI data centers be mass-produced like cars? This startup aims to find out",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "centers",
-    "data",
-    "like",
-    "mass",
-    "produced",
-    "startup"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5b263ffd33d87c199ff69b9bcd3c421b70a9aa07",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmSE56RmZYa20yN0l1ZXZVakRtU2NFVEppVEQ5amhMMlppQ1hfUzFGZ29IVkhPSlZFbE1yVTV4RFFNMEVUS3BLN2o1VFFhTWdYeXfSAVNBVV95cUxPSkZPVVZ3ZlRPWXBuS2l3YmVJNXl0OG5zaVlJeGhyQkdvcm03X0lpaUJTTG1HdFdfdW1vNlpueDNncmtpY2hqVnQzckIyM1R4bFpxYw?oc=5",
-   "simhash": "862f5cc44201293e",
-   "event_key": "814638660f349ad437336f4e4da77f0f27304dcc",
-   "title": "로컬창업 소상공인 3년간 1227억 유치…매출 43% 증가",
-   "source": "서울경제",
-   "category": "biz",
-   "tokens": [
-    "1227",
-    "년간",
-    "매출",
-    "증가"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b23877b88e691b4d2863ccf743aa1c192e2503c7",
-   "url": "https://techcrunch.com/2026/10/25/ai-delivers-zero-financial-payoff-to-most-companies-according-to-apollo-economist/",
-   "simhash": "719ceb5fa8dcff63",
-   "event_key": "c499d9e271c9b75f641141e6eb2c436d372b983d",
-   "title": "AI delivers 'zero financial payoff' to most companies, Apollo economist says",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "apollo",
-    "companies",
-    "delivers",
-    "economist",
-    "financial",
-    "payoff"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7ba1b89d85d2eaa2120f13f3dd373db9f89b282c",
-   "url": "https://www.yna.co.kr/view/AKR20261102047800001",
-   "simhash": "ba4df01940503762",
-   "event_key": "a51940a56e0153989fa6414c84ccd521d9927924",
-   "title": "국힘, 대통령 시정연설 전 피켓시위…\"공소취소는 헌법쿠데타\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "공소취소",
-    "국힘",
-    "피켓시위",
-    "헌법쿠데타"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "58c672bc0a9ba89c269ca07ead86a1ca4e756581",
-   "url": "https://www.yna.co.kr/view/AKR20261102032400001",
-   "simhash": "63f61700855e0579",
-   "event_key": "9d77f5823ed893a7fb8264b8c4f4bb0ac7eb7cae",
-   "title": "국힘 \"미래대응기금, 히틀러식 재정수권법…재정건전성 지켜야\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국힘",
-    "미래대응기금",
-    "재정건전성",
-    "재정수권법",
-    "지켜야",
-    "히틀러식"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "26b2b5c1c51227ef272c14759d32750809737186",
-   "url": "https://www.khan.co.kr/article/202611021050001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "f2ada622589b656f",
-   "event_key": "85ad52f86392af636d2dc5d71b6cbb43115f909e",
-   "title": "박지원 “대통령 너무 많이 나오면 안돼…빅3, 내각이 일할 수 있는 시스템으로 가야”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "나오면",
-    "너무",
-    "많이",
-    "박지원",
-    "시스템",
-    "안돼"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8e028d98cffb298a4843cc57f5d67f434a319133",
-   "url": "https://www.khan.co.kr/article/202611021017001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "2102c87ce48129f1",
-   "event_key": "7f0df4862bdcff84fcd1ffac60d7f87198fcdec8",
-   "title": "[속보] 이 대통령 “IMF, 30년 만에 졸업···K자 성장 극복은 새 성장 공식으로”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "imf",
-    "공식",
-    "극복",
-    "만에",
-    "성장",
-    "졸업"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "788ac747385947b002f8331b89bf9a4c1f414224",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008825977",
-   "simhash": "92ca04a0094be7a4",
-   "event_key": "fac5aecd1dc9a6fa27497e1a900ed0bb9235f178",
-   "title": "이 대통령 \"불평등 양극화 그늘 여전 …'모두의 성장' 대전환해야\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "그늘",
-    "대전환해야",
-    "불평등",
-    "성장",
-    "양극화",
-    "여전"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5996328894239aa7ef29d986fa2b5e03902f771c",
-   "url": "https://www.bbc.co.uk/news/articles/c51kdy1ew7zvo?at_medium=RSS&at_campaign=rss",
-   "simhash": "cd749e5abe5c2093",
-   "event_key": "82434fc71b3623deafdbb3c8d94fab160c990379",
-   "title": "Ukraine air raid app apparently hacked as users receive false radiation threat, Air Force says",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "apparently",
-    "hacked",
-    "radiation",
-    "receive",
-    "threat",
-    "ukraine"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ee53adcab60012cfdbed5f9a6e96aa9bdb2e07d5",
-   "url": "https://www.theguardian.com/world/2026/nov/01/uk-was-vehement-slavery-reparations-should-not-be-on-commonwealth-summit-agenda",
-   "simhash": "bf6c259220984f11",
-   "event_key": "27c57d6e878a6c1ddbdb4437a390a16ca70aeb7b",
-   "title": "UK was ‘vehement’ slavery reparations should not be on Commonwealth summit agenda",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "agenda",
-    "commonwealth",
-    "reparations",
-    "slavery",
-    "summit",
-    "vehement"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f36a535883e3631405052e050303ce19e974dc58",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/2/iran-war-live-tankers-hit-in-hormuz-trump-again-says-conflict-to-end-soon?traffic_source=rss",
-   "simhash": "62d2e07f5a18866b",
-   "event_key": "9eeea148b1812a509110bc1d29d39e40b4c028e0",
-   "title": "Iran war live: Tankers hit in Hormuz; Trump again says conflict to end soon",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "again",
-    "conflict",
-    "hormuz",
-    "iran",
-    "tankers",
-    "trump"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "488e2a034f4af91b4436822f5915db37fe253800",
-   "url": "https://www.aljazeera.com/news/2026/11/1/high-ranking-us-democratic-senator-suffers-stroke?traffic_source=rss",
-   "simhash": "8dc9f98bd6b72bb8",
-   "event_key": "32cf80e5d7b6f71b8a8a4939f40d2ecc3350cf6d",
-   "title": "High-ranking US Democratic senator suffers stroke",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "democratic",
-    "high",
-    "ranking",
-    "senator",
-    "stroke",
-    "suffers"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b5abf5ee68adb6a7677fac161e28417138cba424",
-   "url": "https://www.bbc.co.uk/news/articles/cmqln14rrzxvo?at_medium=RSS&at_campaign=rss",
-   "simhash": "8978f75c8dd840e9",
-   "event_key": "53a87498fe4c3d3bebd9a0e3a9ff43a181a4fd71",
-   "title": "Israeli strikes in Gaza kill eight including child, hospitals say",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "child",
-    "eight",
-    "hospitals",
-    "including",
-    "israeli",
-    "strikes"
-   ],
-   "sent_at": "2026-11-02T10:58:34+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "793a736581dc167fc1337ccbebcb688ca6a56f9f",
    "url": "https://techcrunch.com/2026/11/02/y-combinators-garry-tan-uses-ai-agents-so-much-he-spends-up-to-200k-a-year-on-tokens/",
@@ -12016,6 +11644,385 @@
     "트럼프"
    ],
    "sent_at": "2026-12-06T12:37:19+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b4203e5b1b932d8c10624796caa8d77016d2cf3c",
+   "url": "https://www.etnews.com/20261207000218",
+   "simhash": "eb218bc70e9782f5",
+   "event_key": "38e23c4c0e74f23c5e67f59e9d540e91e4fd9ef1",
+   "title": "AI 금융비서 시대, 마이데이터 손봐야…위임·데이터 결합 기준 논의",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "금융비서",
+    "데이터",
+    "마이데이터",
+    "손봐야",
+    "시대",
+    "위임"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e784c498dab3566976ee74ce427ac14de72025fe",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90M0JvaW5hSjFscVFnVGNRYVJiTlpzU0Vfc1Rxc0hCYkt4bnBiOXBsUVlESWlRZUs3dnAxWGZURXE3VHVLQkFuQjcweWpPeERudldFNXlrYlg4VjhOZnpxU9IBYEFVX3lxTE90M0JvaW5hSjFscVFnVGNRYVJiTlpzU0Vfc1Rxc0hCYkt4bnBiOXBsUVlESWlRZUs3dnAxWGZURXE3VHVLQkFuQjcweWpPeERudldFNXlrYlg4VjhOZnpxUw?oc=5",
+   "simhash": "cab9f794c7b0b730",
+   "event_key": "d97314baeb00d25d664f7b0012beef908a5162de",
+   "title": "中, AI반도체 독자 생태계 구축 가속…화웨이 칩으로 모델 훈련",
+   "source": "연합뉴스",
+   "category": "ai",
+   "tokens": [
+    "가속",
+    "구축",
+    "독자",
+    "생태계",
+    "칩으로",
+    "화웨"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "94a1c1bbc4bab9a814eb8c0ee44241fb60d1f682",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZQWFkWjF5TFAxc2kweTljQ0x4MldQQVpZbDE2YklYc3RDcFdhV3U0YlVIU0kzRDVrLVh1Wlh3SURiTl83NUNfbXNNZ0V3bXZ0MDRKZDgtX2N1N19pX0t0Q3lqczhXX1RhYUhDOU5n0gFzQVVfeXFMTWl3TDMxUGZTV3FiaVNfLWhDQmxMbUhrTzhrSE1sVlJubm5WZXNzM1hQTnBFTDh4Y253VWpVSUptN0Fxd0lEN2Y1VElkbWtxYURSM0tXaHNIend6cTZMemhkYUFBQU9EQV9RdUtmSlV6VTRhYw?oc=5",
+   "simhash": "e91ab781b88ba539",
+   "event_key": "11677ba5c995296a2e7f65b18f38a9fd47295660",
+   "title": "美 제재 받은 中 AI 즈푸, 엔비디아 반도체로 모델 키웠나",
+   "source": "한국일보",
+   "category": "ai",
+   "tokens": [
+    "모델",
+    "받은",
+    "엔비디아",
+    "제재",
+    "즈푸",
+    "키웠나"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "fadeba46b4405f2574bd1db65ebab54a48289d60",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HQVRRWXRFTGRTMnpmQXlzNF9OME5sN3duUl9IQzk0bWZXN0RSNFlZWHlSMVNvMzA0STg5d3R5bGpUOUdqZU56d293SzhSSEtQVXVUQjNYd2NvTFlzYVBBVTRHeUlOZFU?oc=5",
+   "simhash": "8b5b42dc268df69a",
+   "event_key": "607b511d7c14eddff557ca0974ec11eae9c0ca1d",
+   "title": "진화하는 딥페이크 잡는다…딥브레인AI, 국제공인시험서 합성 얼굴 판별 정확도 96% 달성",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "국제공인시험서",
+    "딥브레인",
+    "딥페이크",
+    "잡는다",
+    "진화하",
+    "합성"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "886b540da340551240f52f8fa2781c82649f8b3a",
+   "url": "https://www.etnews.com/20261207000009",
+   "simhash": "ad5db13fe1ecd9fa",
+   "event_key": "0815e0b4b510bd5fbadec611bba00e0f70c25a05",
+   "title": "美안보국, 中 탈취 이유로 AI기업에 '암호해독' 연구 중단 요청",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "기업",
+    "안보국",
+    "암호해독",
+    "연구",
+    "이유",
+    "탈취"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "44f06c54d6cc528403043785ac703116da6da884",
+   "url": "https://www.venturesquare.net/1134418/",
+   "simhash": "e6cfe14ca442441d",
+   "event_key": "b339892ba962f19c2f228c88ce324b7f10d55806",
+   "title": "스타트업얼라이언스, 액셀러레이터 지원 실효성 분석…창업자 59.4% “기존 투자사 후속 투자 희망”",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "분석",
+    "스타트업얼라이언",
+    "실효성",
+    "액셀러레이터",
+    "창업자",
+    "투자사"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e71bd444cad9feeb9d688acb4fd9ed4d0c34d31e",
+   "url": "https://platum.kr/archives/300310?utm_source=rss&utm_medium=rss&utm_campaign=55%25ea%25b0%259c%25ea%25b5%25ad-463%25ea%25b0%259c-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25eb%25aa%25a8%25ec%259d%25b4%25eb%258a%2594-%25ec%25bb%25b4%25ec%2597%2585-2026-ai-%25ec%258b%259c%25eb%258c%2580-%25ec%25b0%25bd%25ec%2597%2585%25ea%25b3%25bc-%25ed%2595%25b4%25ec%2599%25b8",
+   "simhash": "6a5504662d91f00e",
+   "event_key": "202d9e0b37d98bc56be2ddfe3528ed1e6e64259f",
+   "title": "55개국 463개 스타트업 모이는 컴업 2026, AI 시대 창업과 해외 진출 다룬다",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "2026",
+    "개국",
+    "다룬다",
+    "모이",
+    "시대",
+    "컴업"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9f49eb815d720e495368139d01ad58256dfd9c7f",
+   "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+   "simhash": "90a384333967be1a",
+   "event_key": "b1b506503a7c0e1f61cde18d750af08ad6e94f76",
+   "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "become",
+    "factory",
+    "former",
+    "largest",
+    "lithuania",
+    "textile"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3053307db6fe804aa8878262310456696362cfb6",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wZjVTNEVqV3g0aXRtU25XN2ZtZTZWV19fZ29mSjdPTDV4Q1czQmNLOUZqaXFGNURsdDd6TElGOHVBSzhwbk1UbVVFQjJmdnJ1LTluZ0l2eUlMckozTG9YNE0tTWY?oc=5",
+   "simhash": "adb1bd34d3280920",
+   "event_key": "f8487461dc6a49043d2a8726e71b6b2eb64df669",
+   "title": "NH농협금융, 소상공인 보증부 대출 2조3725억 공급…창업부터 폐업·재기까지 지원",
+   "source": "https://www.ppss.kr/",
+   "category": "biz",
+   "tokens": [
+    "3725",
+    "공급",
+    "농협금융",
+    "대출",
+    "보증부",
+    "폐업"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 1
+  },
+  {
+   "url_hash": "597141b7e5cc75ae790c0ee9e88888429201968a",
+   "url": "https://twitter.com/game00dev/status/2129709935953076495",
+   "simhash": "2dfd7aa605040722",
+   "event_key": "180e989914022a664342e445f0a530aee0ea183f",
+   "title": "Claude now burns your own tokens preparing bug reports for Anthropic",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "anthropic",
+    "burns",
+    "claude",
+    "preparing",
+    "reports",
+    "tokens"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a4a261a8b45c81bb40ae1673c80d0088f865e81a",
+   "url": "https://www.yna.co.kr/view/AKR20261207056400001",
+   "simhash": "9c916b202d17934d",
+   "event_key": "7107a3bcedf82ea54251a6b2a71c52e369203d8c",
+   "title": "국힘 \"줄고발 한준호, 내려오라\"…과거 '파묘'하며 낙마 공세",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "과거",
+    "국힘",
+    "내려오라",
+    "줄고발",
+    "파묘",
+    "하며"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c84013376fb657c7aecc19104b71cd3df3b77320",
+   "url": "https://www.yna.co.kr/view/AKR20261207054800001",
+   "simhash": "381a4581ae6ad046",
+   "event_key": "516abb3b93de7bb73465a38edd86ed5e2a208941",
+   "title": "한병도 \"국힘 있을 곳은 길바닥 아닌 국회…12월 임시회 요청\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "곳은",
+    "국힘",
+    "길바닥",
+    "임시회",
+    "있을",
+    "한병"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7d7b8f10aec6187dd8e408c33a39545ff2870fe1",
+   "url": "https://www.khan.co.kr/article/202612071241001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "888082132e84a39e",
+   "event_key": "ed16bae9a429d0b818b09978e5b9a83818251602",
+   "title": "미 연방정부 셧다운 D-5···의회, ‘방어용’ 한정해 이란전쟁 추가예산 절충안 논의 중",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "방어용",
+    "셧다운",
+    "연방정부",
+    "이란전쟁",
+    "추가예산",
+    "한정해"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dcd120898ded593ba055f9afb3c2dc948f31e1cc",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880761",
+   "simhash": "53c593828150de48",
+   "event_key": "adca962ced598b2a640fa57d30e7857bd4c6ca7e",
+   "title": "김민석, '법원 시련' 언급 조희대 대법원장에 \"희대의 유체이탈 화법\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "김민석",
+    "대법원장",
+    "법원",
+    "시련",
+    "유체이탈",
+    "조희대"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bea33abb0e3114f3e4f0c0e5ba28ec8eff7d9649",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880719",
+   "simhash": "97e4a500cb8a2a85",
+   "event_key": "12acc79b6bf2c7937d0aba211b78d677bdb3044b",
+   "title": "국민의힘, 한준호 과거 발언 잇따라 소환하며 낙마 공세",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "과거",
+    "국민의힘",
+    "낙마",
+    "발언",
+    "소환",
+    "잇따라"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "046e729816c463b2a72f693b1ff545c4ff312c74",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+   "simhash": "d527d1da988212e1",
+   "event_key": "268bffcf47d69103d8108265600d402c10521494",
+   "title": "Context as Eisenkot says he has formed a new government in Israel",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "context",
+    "eisenkot",
+    "formed",
+    "government",
+    "israel"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "de0859c27f45f6bf16c785aca231dff8c5ae9ddb",
+   "url": "https://www.yna.co.kr/view/AKR20261207022400009",
+   "simhash": "e1c995e28ac0eff1",
+   "event_key": "354400292e371849df5243b9a375dc2bed76ce66",
+   "title": "美CIA국장 \"푸틴, 낙관적 전황 보고받아…러군 70만명 사망\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "cia",
+    "국장",
+    "낙관적",
+    "보고받아",
+    "전황",
+    "푸틴"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8910ead19268762f76f136faa1cfdf0f3e70c522",
+   "url": "https://www.yna.co.kr/view/AKR20261207006600071",
+   "simhash": "ffa395e76d151961",
+   "event_key": "f4c8be422fb733ed71489024c89abe2eb891168d",
+   "title": "\"美민주, 이란戰 예산에 '러 제재·우크라 무기지원' 포함 추진\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "무기지원",
+    "민주",
+    "예산",
+    "우크라",
+    "이란",
+    "제재"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "206527ad6057728032fca045029d1813b10d6ff7",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss",
+   "simhash": "27eed55ba1269e39",
+   "event_key": "985a6bfb60c277853f6fdd8da781c41501ade474",
+   "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "adversaries",
+    "engage",
+    "praises",
+    "qatar",
+    "trump",
+    "willingness"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9933db9b16e2e0c63b0685943d49ad02e6d871ba",
+   "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "simhash": "3dd2b75a08096d9f",
+   "event_key": "acf013577aa9225aa91cc1ace7f41f37b7842661",
+   "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "hour",
+    "kicks",
+    "share",
+    "street",
+    "trading",
+    "wall"
+   ],
+   "sent_at": "2026-12-07T12:53:59+09:00",
    "followup_count": 0
   }
  ]
