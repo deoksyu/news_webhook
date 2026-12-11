@@ -1,379 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-10T19:58:06+09:00",
+ "updated_at": "2026-12-11T20:52:17+09:00",
  "entries": [
-  {
-   "url_hash": "b9afbb2661b640b57d4e60312399981e75f0e5c7",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1028302/perplexity-teammates-ai-agents-work",
-   "simhash": "cdea7bf8d194d4b5",
-   "event_key": "772ef11d25faf58b7073e2c91ce9a5cf66ba6f2a",
-   "title": "Perplexity launches its own take on AI agents for work",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "agents",
-    "launches",
-    "own",
-    "perplexity",
-    "take",
-    "work"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b885cfb61c38a76298a477f246f248f13cb2c495",
-   "url": "https://www.etnews.com/20261105000498",
-   "simhash": "d3a4f973a293c1bc",
-   "event_key": "8e37512697f59139c8250543c0ccc3e916adf144",
-   "title": "그림 그리면 3D로 변한다…중국의 'AI 칠판'",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "그리면",
-    "그림",
-    "변한다",
-    "중국",
-    "칠판"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ec73671ce52f6e9d29c52ce9c4022f44ad13f0d2",
-   "url": "https://techcrunch.com/2026/11/05/openai-released-a-new-cybersecurity-model-is-that-enough/",
-   "simhash": "2d8f19c75519c115",
-   "event_key": "cd26fb2c31edaa6655231b9d71bd079411a75b5b",
-   "title": "OpenAI released a new cybersecurity model. Is that enough?",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "cybersecurity",
-    "enough",
-    "model",
-    "openai",
-    "released"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "cfd1704d56b5f495a85a08d1ec5674488ba3382c",
-   "url": "https://techcrunch.com/2026/11/05/openai-president-greg-brockman-says-company-could-be-ipo-ready-in-2027/",
-   "simhash": "ecab57b1748d80c1",
-   "event_key": "32648d993bf598e7f8642cef98ec9a88bd660f8b",
-   "title": "OpenAI president Greg Brockman says company could be IPO ready in 2027",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "brockman",
-    "company",
-    "greg",
-    "openai",
-    "president",
-    "ready"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4b216c6625249c325d02606a1bae96dce2cb3473",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1027652/anthropic-claude-plaid-personal-finance",
-   "simhash": "35dd228819acfeca",
-   "event_key": "8c3c3a789c30a3d6670105ffed795dc48199c542",
-   "title": "Claude AI can plug directly into your bank account",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "account",
-    "bank",
-    "claude",
-    "directly",
-    "plug",
-    "your"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ba569086f62d141cb2de0e0479bcae0a7470acf8",
-   "url": "https://platum.kr/archives/297904?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585%25eb%25b6%2580%25ed%2584%25b0-%25ed%2598%2581%25ec%258b%25a0-%25ec%2586%258c%25ec%2583%2581%25ea%25b3%25b5%25ec%259d%25b8%25ea%25b9%258c%25ec%25a7%2580-%25ea%25b0%2595%25ec%259b%2590-%25ec%25a7%2580%25ec%2597%25ad%25ea%25b8%25b0%25ec%2597%2585-%25ec%259d%25bc",
-   "simhash": "ce872f460a4cc11a",
-   "event_key": "bbfdd874626e366e4badb1ad54781c26cbaf819a",
-   "title": "스타트업부터 혁신 소상공인까지, 강원 지역기업 일주일 새 네 차례 투자자 앞에",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "강원",
-    "일주일",
-    "지역기업",
-    "차례",
-    "투자자",
-    "혁신"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c3576f61a3fd5647f2f3883cfb3385237e71cd90",
-   "url": "https://platum.kr/archives/297901?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2597%2590%25eb%2584%2588%25ec%25a7%2580%25c2%25b7%25eb%25b0%25b0%25ed%2584%25b0%25eb%25a6%25ac-%25eb%258f%2584%25ec%258b%259c-%25ec%259a%25b8%25ec%2582%25b0-%25ec%25a3%25bc%25eb%25a0%25a5%25ec%2582%25b0%25ec%2597%2585%25ea%25b3%25bc-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ec%259e%2587",
-   "simhash": "d0a52e3f68be5638",
-   "event_key": "2dd58332cfa88f93b67b3658f2efb715a1bff021",
-   "title": "에너지·배터리 도시 울산, 주력산업과 스타트업 잇는 창업 축제 개막",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "도시",
-    "배터리",
-    "에너지",
-    "울산",
-    "잇는",
-    "주력산업"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f3a0f74ded4b4fa5d393375e84c62499a68f8131",
-   "url": "https://techcrunch.com/2026/11/05/harbinger-raises-240m-after-expanding-into-defense/",
-   "simhash": "0b57bc25d4e4c791",
-   "event_key": "f2362699f6a4a41b541d0b4443d12e497f2d5d99",
-   "title": "Harbinger raises $240M after expanding into defense",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "defense",
-    "expanding",
-    "harbinger",
-    "raises"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2ed9e3b5a317da2d27da7ea43b874987a8d209af",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pd041S3FPUUVaVEJVZ2ZrQTAyMXZXczgtcF9OaE41N2E3RjZqN0tuQVNTRU0ySjNjMTNTcG84OFZ4Y1BPOGZkUWZZdmplMkthRHpDSVJuWHhpLU9PVV9xNEcyWERVX012TzFPSjBoNFluSzFYY2dBNtIBeEFVX3lxTE9pd041S3FPUUVaVEJVZ2ZrQTAyMXZXczgtcF9OaE41N2E3RjZqN0tuQVNTRU0ySjNjMTNTcG84OFZ4Y1BPOGZkUWZZdmplMkthRHpDSVJuWHhpLU9PVV9xNEcyWERVX012TzFPSjBoNFluSzFYY2dBNg?oc=5",
-   "simhash": "984ba4416633180f",
-   "event_key": "24caf8111c66d1c16835b25df546740abae1fdcd",
-   "title": "중기부, 소상공인정책실장에 조경원 창업정책관 발탁",
-   "source": "뉴시스",
-   "category": "biz",
-   "tokens": [
-    "발탁",
-    "창업정책관"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5c666743565d3b40d82aac950f180acf9db3e582",
-   "url": "https://www.reddit.com/r/Entrepreneur/comments/1xo9sjv/most_startups_dont_fall_at_building_they/",
-   "simhash": "02c83f4e159df659",
-   "event_key": "1f306640b1f738576cacfd089e23a3e6f3df88fe",
-   "title": "Most startups don't fall at building, they generally fail at/after launching. Notes from a conversation with Google Product Launch specialist at their office in Singapore",
-   "source": "r/Entrepreneur",
-   "category": "biz",
-   "tokens": [
-    "conversation",
-    "generally",
-    "launching",
-    "singapore",
-    "specialist",
-    "startups"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b6587be4d49758e484bb8e218ccf4934f735a8a7",
-   "url": "https://www.yna.co.kr/view/AKR20261106071800004",
-   "simhash": "0813cd4b10d0f774",
-   "event_key": "cacda1121981d45bb2879832b8ddfa844af8153d",
-   "title": "이원석 전 검찰총장 \"조작기소 특검법 위헌…권력분립 무너뜨려\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "검찰총장",
-    "권력분립",
-    "무너뜨려",
-    "위헌",
-    "이원석",
-    "특검법"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d75b29ff6c3cc55d23950efa93d723e783111a1c",
-   "url": "https://www.yna.co.kr/view/AKR20261106062600001",
-   "simhash": "e0549c848dd27bbd",
-   "event_key": "75ca17fc3ad9a39226eaa330783e1091154f91be",
-   "title": "한병도 \"尹정권 조작기소 실체 단죄…국힘, 정치투쟁 중단해야\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "단죄",
-    "실체",
-    "정권",
-    "정치투쟁",
-    "중단해야",
-    "한병"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "cab67201b053b7533ccaafc6ebf6f1371fa9d6af",
-   "url": "https://www.khan.co.kr/article/202611061125001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "ffc04ad823acf812",
-   "event_key": "038d39aeb44ff3fdf445f108c6fde7fae4802faa",
-   "title": "‘냉면이 목구멍으로 넘어가냐’ 북한 리선권, 해임 가능성",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "가능성",
-    "냉면",
-    "넘어가냐",
-    "리선권",
-    "목구멍",
-    "북한"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "bf6fcb229a0315dd758722bb5de85588d7631649",
-   "url": "https://www.khan.co.kr/article/202611061123001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "cb71bbbed6d35216",
-   "event_key": "96ef6404a7aba7512a292e4e9cf4d07b2d62b27d",
-   "title": "정성호 “조작기소 특검법, 더 숙의 필요하지 않았나…무리한 수사와 조작 연결짓는 것 쉽지 않아”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "무리한",
-    "않았나",
-    "연결짓",
-    "정성호",
-    "특검법",
-    "필요하지"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7fbca82f123bf99331e6c1c25c80206fa6e1d4f4",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008833592",
-   "simhash": "63ace09efcf66b61",
-   "event_key": "3b0d0490c05f7ad51a1e28b2c947dcf0f9c74391",
-   "title": "정점식 \"이 대통령 정치적 고향은 성남 아닌 베네수엘라\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "고향",
-    "베네수엘라",
-    "성남",
-    "아닌",
-    "정점식",
-    "정치적"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "01dfdbcbbd6a156acf262ca160037ecda08f9c09",
-   "url": "https://www.aljazeera.com/news/2026/11/6/trump-met-russian-envoy-after-he-appeared-with-melania-trump-and-ukrainians?traffic_source=rss",
-   "simhash": "2c67056a7fcc0bb9",
-   "event_key": "ff5b9114df364c7d566ba898157cc54a8cfc3554",
-   "title": "Trump says Russia-Ukraine deal is near after meeting Putin’s envoy",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "envoy",
-    "meeting",
-    "putin",
-    "russia",
-    "trump",
-    "ukraine"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5c144b874e585a3eac7173abff87b20b88bd189a",
-   "url": "https://www.bbc.co.uk/news/articles/c9p8g085mz07o?at_medium=RSS&at_campaign=rss",
-   "simhash": "5e66f413c5caea9b",
-   "event_key": "ef84666f7c535253c545c6eaa653819d27b70cf6",
-   "title": "Melania Trump calls for lasting Ukraine truce as she hosts Russian and Ukrainian officials",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "lasting",
-    "melania",
-    "officials",
-    "russian",
-    "ukraine",
-    "ukrainian"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "631c6ea274d1fcd793f37fa431df416e25d4ca87",
-   "url": "https://www.yna.co.kr/view/AKR20261106015800071",
-   "simhash": "9c3731eab8c62468",
-   "event_key": "026f891a3a190229cd2cbe78a35d244b11509ef3",
-   "title": "트럼프 \"우크라戰 곧 끝날 것…유럽 포함 큰 합의 있을 수도\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "끝날",
-    "우크라",
-    "유럽",
-    "있을",
-    "포함",
-    "합의"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1cd5ac414511edbf45748e1434363823aa93fcf5",
-   "url": "https://www.bbc.co.uk/news/articles/cmy0eeg101djo?at_medium=RSS&at_campaign=rss",
-   "simhash": "afe7528677f612a3",
-   "event_key": "e8900dd82415a14f61dae998c744f9eb69a7ec84",
-   "title": "Trump signs order preventing future presidents from changing Oval Office",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "changing",
-    "future",
-    "office",
-    "presidents",
-    "preventing",
-    "trump"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6dfa1314c0b952b529c7756ba5d07cc8e1502404",
-   "url": "https://www.yna.co.kr/view/AKR20261106006900071",
-   "simhash": "3b9818dcc2821cbf",
-   "event_key": "3a54c830f3a75b3b52e8ff2c63bcde1adac4c76b",
-   "title": "멜라니아, 러·우크라 대표단 만나 \"지속적 평화의 길 밝히자\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "대표단",
-    "만나",
-    "멜라니아",
-    "밝히자",
-    "우크라",
-    "지속적"
-   ],
-   "sent_at": "2026-11-06T11:57:57+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "5287355c1060331ac5034cf43c5f24adbed5d6e0",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
@@ -11637,6 +11265,383 @@
     "지중해"
    ],
    "sent_at": "2026-12-10T19:58:06+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "508ecfdf3578acce82a87dc24a5d061ed244946a",
+   "url": "https://www.etnews.com/20261211000326",
+   "simhash": "4db8b541c1e8c091",
+   "event_key": "a3dbe8b4030e4f273c4a610df3a3502172d8a071",
+   "title": "네이버 AI 에이전트 이름은 '버드'…이르면 다음 주 출격",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "네이버",
+    "다음",
+    "버드",
+    "에이전트",
+    "이르면",
+    "이름"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f5ce7f711bc089bb5164d24b836ec49f63817e7a",
+   "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+   "simhash": "c464df9b7db53203",
+   "event_key": "815263dc5842eeb90423e1f37815b282a097890d",
+   "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "agent",
+    "ahead",
+    "instinct",
+    "removal",
+    "rolls",
+    "whatsapp"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a775dbab3834c5a6c489e337c39c15d00272660a",
+   "url": "https://www.etnews.com/20261211000135",
+   "simhash": "530e1518916eeb22",
+   "event_key": "d161c03675c47c204d8681a6cfd85d62e5e34c69",
+   "title": "앤트로픽, AI 에이전트 '클로드 듀엣' 한국 등 150개국 개시",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "개국",
+    "듀엣",
+    "앤트로픽",
+    "에이전트",
+    "클로드",
+    "한국"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d5c5a65998c4f7c2545724418a885fe72379fe9e",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE45dnoxYUFhRW5zS1hYdEQwLS1ST1I1TmxyN2xoU3UtelhSX2lKSC1nc0lJZFBhX3RVQnFfdVo5RmhBdkFnenVEVFFQbkxyZw?oc=5",
+   "simhash": "ef95573b2be26aa2",
+   "event_key": "ca4186bdc3ca0c221ced7d561f43cc152c1e36ea",
+   "title": "현장 누비는 피지컬 AI … 로봇 모델보다 우선 고민해야 할 것은",
+   "source": "매일경제",
+   "category": "ai",
+   "tokens": [
+    "고민해야",
+    "누비",
+    "로봇",
+    "모델보다",
+    "피지컬",
+    "현장"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4de50612ae85d3577e3df58c6b6e3f6236350c76",
+   "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+   "simhash": "a789907f14154519",
+   "event_key": "a1097b6be2313c36228def5b1b06f5c69a49b9fc",
+   "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "assistants",
+    "chatgpt",
+    "claude",
+    "first",
+    "homeview",
+    "update"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9b869aaf33c4c06cb9531546cfd3016be85fa631",
+   "url": "https://platum.kr/archives/300830?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2595%259c%25ea%25b5%25ad%25ec%2596%25b4-%25ec%259e%2590%25eb%25a3%258c%25ec%2597%2590-%25ea%25b0%2587%25ed%259e%258c-%25ec%2584%25b1%25ec%259e%25a5-%25ec%25a7%2580%25ed%2591%259c%25ed%2595%25b4%25ec%2599%25b8-%25ed%2588%25ac%25ec%259e%2590%25ec%259e%2590-%25eb%25a0%2588%25ec%259d%25b4%25eb%258d%2594",
+   "simhash": "5ca712f66017d7fb",
+   "event_key": "1f8e9899c612c23e47d8d855ff7734aa41022bea",
+   "title": "한국어 자료에 갇힌 성장 지표…해외 투자자 레이더에서 빠지는 한국 스타트업",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "갇힌",
+    "레이더",
+    "성장",
+    "자료",
+    "투자자",
+    "한국어"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "632dd49e588af968e73e9bb6dc499fdd9a2c014d",
+   "url": "https://platum.kr/archives/300825?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25b9%2585%25ed%2585%258c%25ed%2581%25ac%25eb%258a%2594-%25ec%259d%25bc%25eb%25b0%2598%25ec%259d%2598-%25ea%25b8%25b0%25ed%259a%258c%25eb%258a%2594-%25ec%25a0%2584%25eb%25ac%25b8%25ec%259d%2598%25ec%2597%2590%25ea%25b2%258c-ai-%25eb%25aa%25a8%25eb%258d%25b8-%25ec%2597%2586%25ec%259d%25b4-%25ed%2581%25b0",
+   "simhash": "adc774f2a0a4a0a9",
+   "event_key": "c3d882e13203c2aece578adf4f6c0456a5abcc67",
+   "title": "자체 모델 없이 연환산 매출 2조 원에 오른 AI 영상 스타트업, 초기 투자자가 밝힌 투자 이유",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "매출",
+    "모델",
+    "없이",
+    "연환산",
+    "자체",
+    "투자자"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "945a4ab452ed8e49140c3a97d320b4d5dd592cb1",
+   "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
+   "simhash": "bd4cb913775c4e11",
+   "event_key": "b7220b1938f0309c84485d6df466a9ac3b70bc9e",
+   "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "iconiq",
+    "mustafa",
+    "nadella",
+    "runlayer",
+    "satya",
+    "suleyman"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "92146fba885f8c7aff4dddd46709cebd876676fc",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9BSzFMU245M1BvekJrTWxlSDhOUFB0WHZpcEpINnI0UkNXbjRYb1ZseHdlT2RfcUtBSS1ady14Ykdqd2RFbWhVQjF3ZTBRdklXSVlhOW9odU9Gdw?oc=5",
+   "simhash": "178360189a63e285",
+   "event_key": "e26bd3f85761943996280115106a848de818c150",
+   "title": "“로컬·생활창업은 전문대학이 가장 강한 선수”",
+   "source": "브릿지경제",
+   "category": "biz",
+   "tokens": [
+    "강한",
+    "로컬",
+    "생활창업",
+    "선수",
+    "전문대학"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "abb26cd63179f9f930685525f3c27433add7301f",
+   "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
+   "simhash": "29c90c3a54141b24",
+   "event_key": "79bd933ae7bf5b00c730c7f36484ef3811a566a2",
+   "title": "How to Make Real Pixel Art Games with AI",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "art",
+    "games",
+    "make",
+    "pixel",
+    "real"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "701b5b2da158df452bdc2ab962624fb960548eb2",
+   "url": "https://www.yna.co.kr/view/AKR20261211163700001",
+   "simhash": "0cef65e7a5d60d17",
+   "event_key": "c1de3be6b1dd08e11fe009ce5664340cb180c28b",
+   "title": "국힘, 내주 曺탄핵반대 현장 의총 집중 추진…해외출장 전면금지",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국힘",
+    "내주",
+    "전면금지",
+    "탄핵반대",
+    "해외출장",
+    "현장"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dc52a551a865acfeb7da456768beb25045f252b8",
+   "url": "https://www.yna.co.kr/view/AKR20261211076452001",
+   "simhash": "e1a03c478dc00c2d",
+   "event_key": "b3aca305cc3e94e8bcb6f5c6d7f070aab430faae",
+   "title": "임웅순 청문보고서 채택 무산될 듯…野, 曺탄핵에 보이콧(종합2보)",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "무산될",
+    "보이콧",
+    "임웅순",
+    "채택",
+    "청문보고서"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "40400133cde0e3965e37debb1dea08a00f8221ad",
+   "url": "https://www.khan.co.kr/article/202612111827011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "06253c1105441524",
+   "event_key": "6a8d47fe57fd8c1d8ac982b8943c30fcd70c520f",
+   "title": "[사설]네이버도 뛰어드는 배송 속도 경쟁, 노동자 건강권 대책부터 마련하길",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "건강권",
+    "네이버",
+    "노동자",
+    "뛰어드",
+    "마련하길",
+    "배송"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4899cc03009d829611b3a77f85ff7e915c579894",
+   "url": "https://www.khan.co.kr/article/202612111827001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "9f7b9f765c42181c",
+   "event_key": "3102c0129b11263a0504a71b42f2d32801906dec",
+   "title": "[사설]최저 국정 지지율에도 민심에 귀 닫는 집권 여당",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "국정",
+    "닫는",
+    "민심",
+    "지지율에",
+    "집권",
+    "최저"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "25453a354e92f46b293d6b876046f67f53188bad",
+   "url": "https://www.mk.co.kr/news/world/12232298",
+   "simhash": "c7c7926cb1608842",
+   "event_key": "04ea4f67974aacc09d5db7e7fffebf6933c89fc0",
+   "title": "트럼프에 선 긋는 ‘트럼프의 남자’…연준 의장과 대통령의 충돌 본격화 될까 [BOK WATCHER]",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "긋는",
+    "남자",
+    "본격화",
+    "연준",
+    "의장",
+    "트럼프"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9fa6a81b38325a4e7579309a05025dc705981a37",
+   "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+   "simhash": "d9b6dd1f75eee51f",
+   "event_key": "add7c392561d6ef8ee1aba2e6a1d802ef6a8821a",
+   "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "across",
+    "infrastructure",
+    "russian",
+    "strikes",
+    "target",
+    "ukraine"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "257b91acc6495992c23711e2139dce19cf4acbfa",
+   "url": "https://www.yna.co.kr/view/AKR20261211175900009",
+   "simhash": "a78002442d9e9313",
+   "event_key": "069f7eed80bd25799f3e62da1ebe3e21c06aace8",
+   "title": "美무역대표, \"한국이 중국산 부품 세탁…미국에 해 끼쳐\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "무역대표",
+    "미국",
+    "부품",
+    "세탁",
+    "중국산",
+    "한국"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "60d969f362857819a25c7a6e5aaeda5401529603",
+   "url": "https://www.yna.co.kr/view/AKR20261211175200108",
+   "simhash": "e6e0bf4f8b4bb0f0",
+   "event_key": "25055b79df67187815981a81b4c20a4142a99ba5",
+   "title": "러, 푸틴 회견 직후 대규모 공습…우크라 전역서 사상자 속출",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "대규모",
+    "사상자",
+    "우크라",
+    "전역서",
+    "푸틴",
+    "회견"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "21612431c20622821da83f105fd5b14d5045666a",
+   "url": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+   "simhash": "b4acd0d32921edf4",
+   "event_key": "aea934764bf8a41307e073105bdf6b0853f5ee63",
+   "title": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "celebrities",
+    "condemn",
+    "cowardly",
+    "figures",
+    "killing",
+    "public"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5f9c9685d465269e890cb028b64ebd020b4e0470",
+   "url": "https://www.aljazeera.com/sports/2026/12/11/infantinos-presidency-rival-tashima-says-fifa-facing-final-crossroads?traffic_source=rss",
+   "simhash": "a5a2310c0f2707e3",
+   "event_key": "1988c7c7d5e4ac080b5cae641ded07602ae8bd8b",
+   "title": "Infantino’s presidency rival Tashima says FIFA faces ‘final crossroads’",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "crossroads",
+    "faces",
+    "infantino",
+    "presidency",
+    "rival",
+    "tashima"
+   ],
+   "sent_at": "2026-12-11T20:52:17+09:00",
    "followup_count": 0
   }
  ]
