@@ -1,380 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-11T20:52:17+09:00",
+ "updated_at": "2026-12-12T21:02:29+09:00",
  "entries": [
-  {
-   "url_hash": "5287355c1060331ac5034cf43c5f24adbed5d6e0",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1029380/openai-1-25-trillion-investment-valuation",
-   "simhash": "57f3d7115e208226",
-   "event_key": "577bf7d92f93e2bbd400ba9c038f7d28d78a0d2d",
-   "title": "OpenAI valued at $1.25 trillion, as rival Anthropic nears its IPO",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "anthropic",
-    "nears",
-    "openai",
-    "rival",
-    "trillion",
-    "valued"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6e30f316dca745f7a0f6f22cc507a82334afffd1",
-   "url": "https://www.etnews.com/20261106000102",
-   "simhash": "b218d181905085be",
-   "event_key": "badbda8455b344e17ae79c4b5170ce106dd84afd",
-   "title": "[미리보는 소부장 테크페어]〈1〉ST, SiC·GaN 차세대 전력 반도체로 성장 동력 강화",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "gan",
-    "sic",
-    "동력",
-    "성장",
-    "전력",
-    "차세대"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c2107a5a7cf60537f369c36d5ad304c77510a2f1",
-   "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
-   "simhash": "affc993a2af8d365",
-   "event_key": "8c8106079663ad9aa55fa5ea72a593ddc457b4df",
-   "title": "Crusoe sells troubled Wyoming data center project to Google",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "center",
-    "crusoe",
-    "google",
-    "project",
-    "troubled",
-    "wyoming"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "016e849ea3abf5a8afcf2007dd4ab37bfebf8b7e",
-   "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/",
-   "simhash": "e39058d4ac5ebe53",
-   "event_key": "16f7ff71084e12ab4f2681c0756e67e724d593ea",
-   "title": "Meta introduces Spaces, a new way to collaborate with your Muse agent",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "agent",
-    "collaborate",
-    "introduces",
-    "meta",
-    "spaces",
-    "your"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7ff4ba923ec062904f27e59e470cb05679376137",
-   "url": "https://arstechnica.com/security/2026/11/chainalysis-says-hackers-stole-credentials-and-tokens-for-all-of-its-customers/",
-   "simhash": "ccddffdacc179031",
-   "event_key": "0a00f90fad2a2d37f6fcd955c95b4e8291e6f7c9",
-   "title": "Chainalysis says hackers stole credentials and tokens for all of its customers",
-   "source": "Ars Technica",
-   "category": "ai",
-   "tokens": [
-    "chainalysis",
-    "credentials",
-    "customers",
-    "hackers",
-    "stole",
-    "tokens"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1df43586e408592cdfb34af95aa32085a56abd94",
-   "url": "https://platum.kr/archives/297964?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258b%25b1%25ea%25b0%2580%25ed%258f%25ac%25eb%25a5%25b4%25ec%2584%259c-%25eb%258f%2599%25eb%2582%25a8%25ec%2595%2584-%25ed%2588%25ac%25ec%259e%2590%25ec%259e%2590-%25eb%25a7%258c%25eb%2582%259c-k-%25ec%25bd%2598%25ed%2585%2590%25ec%25b8%25a0-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585%25eb%2593%25a4",
-   "simhash": "aa87482386c40d9b",
-   "event_key": "01df086abefa0e4d49a85f76843d84cec7e83c23",
-   "title": "싱가포르서 동남아 투자자 만난 K-콘텐츠 스타트업들, 전시부터 공동 IR까지 한 주에 몰아서",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "동남아",
-    "몰아서",
-    "스타트업들",
-    "싱가포르서",
-    "콘텐츠",
-    "투자자"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3f9244439ab774e68be691672660ed9d63986ed9",
-   "url": "https://www.venturesquare.net/1126470/",
-   "simhash": "9154f0db6cce2da3",
-   "event_key": "02e684db1c14a746a7ae5d871d8e3c12c2a99eaa",
-   "title": "경남창조경제혁신센터, 창업도약기업 IR 경진대회 개최…아라메소재 등 5개사 수상",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "개최",
-    "경남창조경제혁신",
-    "경진대회",
-    "센터",
-    "아라메소재",
-    "창업도약기업"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b3dde555b22f0fffe06b06e7432e670168210926",
-   "url": "https://techcrunch.com/2026/11/05/food-delivery-startup-wonder-files-for-ipo-as-it-explores-its-next-big-bite/",
-   "simhash": "c087e3437c8cd0f1",
-   "event_key": "d021dbfa70c43d5371d2ea120bd77549038c9ce9",
-   "title": "Food delivery startup Wonder files for IPO as it explores its next big bite",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "delivery",
-    "explores",
-    "files",
-    "food",
-    "startup",
-    "wonder"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b1e4cde67bedcfe1b022c142287c96d6d30dea4e",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zY2tPdWl6bTFNdVVuUlpuMHRIdDJCY2Y4bzJQa3dkbk01czBONFo2aTFRZUdPNWxScTE3eUJHSjR0OG5KbTRaOGRoVTM5U29SeEdFU0lpWXAtSUc4cHViWVMxdUVHdjVGdG0w0gFwQVVfeXFMTUJzLXpVM0hDUGItb3hwaThLUFlMd0UwRWItbGxEdjVHS1QyTWFEckZoN3NqTEZMSWE1RlNicWtnSUxaeVZrR2FEOTJONU0ydDF5alpQemtjN1dOajVZdjZmeXNvZUdpRE12VjNVUk9yWQ?oc=5",
-   "simhash": "944f20417a320085",
-   "event_key": "1143117a5b940a51c61a3824889a78c0da30ba0f",
-   "title": "중소벤처기업부, 신임 소상공인정책실장에 조경원 창업정책관 발탁 - 머니투데이",
-   "source": "머니투데이",
-   "category": "biz",
-   "tokens": [
-    "머니투데",
-    "발탁",
-    "신임",
-    "중소벤처기업부"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "68be897c8b54bcd75a9c92a21f06821a33e74f45",
-   "url": "https://mitchellh.com/writing/libghostty-1-0",
-   "simhash": "3c0764052883706e",
-   "event_key": "6f4f425ef328a42d6d3f1c19c912fc782a4ab81d",
-   "title": "Libghostty 1.0",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "libghostty"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "e0dcf13e8f5f83e2d085bd8f9b5a66fe650c45e0",
-   "url": "https://www.khan.co.kr/article/202611071036001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "858082c7bbaa7e0b",
-   "event_key": "84fbba8ebd05338b476fe2e678d614e36625dd4e",
-   "title": "머스크·저커버그 떨고 있나…미 민주당 “변호사부터 구하라”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "구하라",
-    "떨고",
-    "머스크",
-    "민주당",
-    "변호사",
-    "저커버그"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b79364fecc486b20f676aea29431dd7e6dc12a61",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008835110",
-   "simhash": "92e8ba3b8eed87a4",
-   "event_key": "99da65d41874e9ead7c1d031463c832065d88e3e",
-   "title": "국민의힘, 서울 도심서 '악법 강행 처리' 국민 규탄대회 개최",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "강행",
-    "국민의힘",
-    "규탄대회",
-    "도심서",
-    "서울",
-    "악법"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1381329718b74ab7b158eaea1583a7c1be748fa4",
-   "url": "https://www.mk.co.kr/news/politics/12201432",
-   "simhash": "e511712c5252c1d0",
-   "event_key": "cc7c2d828a3dad790c74fcb73d2bb96d0bb32eab",
-   "title": "한동훈 “특검법이 아니라 특권법…李 재판 무력화할 특권 주는 법”",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "무력화할",
-    "아니라",
-    "재판",
-    "특검법",
-    "특권법",
-    "한동훈"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0a8bc1f9b5dd75105bbc3970b8c4d345a468e851",
-   "url": "https://www.yna.co.kr/view/AKR20261107027800001",
-   "simhash": "c238ed1c522c5214",
-   "event_key": "fb47a89d578203cd674fe1e46c024829ca6f16be",
-   "title": "與 \"국민 호도 멈춰야\"…국힘 '조작기소특검 장외투쟁' 비판",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국민",
-    "국힘",
-    "멈춰야",
-    "장외투쟁",
-    "조작기소특검",
-    "호도"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b53be5eb577d8a0a8e9790317e3e587e9545b404",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008834639",
-   "simhash": "335484578353dd38",
-   "event_key": "f2950a849442f5bb51e80329a69c2054a8548051",
-   "title": "7번째 특검…여당서도 \"아무것도 안 나오면 어쩌나\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "나오면",
-    "번째",
-    "아무것",
-    "어쩌나",
-    "여당서",
-    "특검"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "e038a952ca73988c67e358a5d1f090c40c0a5d62",
-   "url": "https://www.theguardian.com/us-news/2026/nov/06/stephen-miller-chief-of-staff-trump",
-   "simhash": "adde6453b91f3494",
-   "event_key": "ef0c8f807e4d89f04c12e3ea995e0afb158c1c5c",
-   "title": "Stephen Miller, architect of Trump’s immigration crackdown, to become White House chief of staff",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "architect",
-    "become",
-    "crackdown",
-    "immigration",
-    "miller",
-    "stephen"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5a711dddc217573ed8b54dc657bfef6f7aa2f6dc",
-   "url": "https://www.theguardian.com/us-news/2026/nov/06/susie-wiles-white-house-resignation",
-   "simhash": "48ec0742f0965eb2",
-   "event_key": "073b4be3ab368ede5134faac312d4a7cc20d9ba0",
-   "title": "Susie Wiles exits White House as Trump ousts another woman from key role",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "another",
-    "exits",
-    "house",
-    "susie",
-    "white",
-    "wiles"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f9c8ef93951fb003fd756f9b13310125b50af9c6",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/7/aje-onl-nf_mtg-warns-white-house-shakeup-sink-republican-2028-061126?traffic_source=rss",
-   "simhash": "c2f6a5db01d55042",
-   "event_key": "6393f553322c27340d3e5f47784b78f5f34ca259",
-   "title": "MTG warns Miller-Wiles shakeup will sink Republican chances in 2028",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "chances",
-    "miller",
-    "republican",
-    "shakeup",
-    "warns",
-    "wiles"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "98ab8b32fa0586def1e8f95416d0cf6d00094959",
-   "url": "https://www.aljazeera.com/economy/2026/11/6/us-urges-china-to-honour-busan-trade-deal-commitments?traffic_source=rss",
-   "simhash": "2c9f759b95ef8aad",
-   "event_key": "16837aaf51a6ebb55db6c03d3c6dd5b974879b32",
-   "title": "US urges China to honour Busan trade deal commitments",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "busan",
-    "china",
-    "commitments",
-    "honour",
-    "trade",
-    "urges"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "978fab70c21d2dc964b1b602cfa4a553ebbb7ffc",
-   "url": "https://www.yna.co.kr/view/AKR20261107004100071",
-   "simhash": "0eb5c8ec825275c6",
-   "event_key": "c6aec80dd0b03b4a3b217d8d6f09a6a8e38d4760",
-   "title": "美베선트, 中허리펑에 \"부산합의 즉각 이행\"…희토류등 불만표출",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "베선트",
-    "부산합",
-    "불만표출",
-    "즉각",
-    "허리펑",
-    "희토류등"
-   ],
-   "sent_at": "2026-11-07T11:27:41+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "1de98537a9e614419bcb5a868e02a3ba5caa86f9",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
@@ -11642,6 +11269,386 @@
     "tashima"
    ],
    "sent_at": "2026-12-11T20:52:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3c321b8dbba62f1b08e9850e02d68d32ac3b8044",
+   "url": "https://www.etnews.com/20261211000284",
+   "simhash": "232febba2260e8fe",
+   "event_key": "07483278c0cbf5ccb52db0ae15a88245a2cbc543",
+   "title": "“입만 뻐끔거려 문자 보낸다”…삼성·아마존도 투자한 '무음 발화 헤드폰'",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "보낸다",
+    "뻐끔거려",
+    "아마존",
+    "입만",
+    "투자한",
+    "헤드폰"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "cf6089e9d48bd5bd4705092c7826e185514a0e48",
+   "url": "https://www.etnews.com/20261212000014",
+   "simhash": "0e96b5d0fb444c80",
+   "event_key": "819d453c1bc6c1d18026b60332e9d4f0e1769e52",
+   "title": "오픈AI, 24시간 작업·영상 이해하는 'GPT-6.3 아스트라' 공개",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "gpt",
+    "시간",
+    "아스트라",
+    "오픈",
+    "이해하",
+    "작업"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5381b93a84d9ef77cec8ffb72469228ffceb0a33",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "simhash": "41fc28bf1746732a",
+   "event_key": "50437a2d0acf3443b947e4a1906d504453b6ec8a",
+   "title": "AI fan films have none of their low-budget predecessors’ human charm",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "budget",
+    "charm",
+    "films",
+    "human",
+    "none",
+    "predecessors"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b38dd6483ed8f93e2bd5fea9e04dad5c10db11ce",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+   "simhash": "2c1dfa3cd81d456a",
+   "event_key": "0b052e4caa17e0c316a8e7b72a7b8793ff32586d",
+   "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "astra",
+    "audio",
+    "natively",
+    "openai",
+    "understands",
+    "video"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "016257b9a4ee1b576a14e1b02ab9f683cbcdfc35",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtWTlVdDYwd0M5OTB3MTFPMS1jSXA2Y2ZhM2h0c1FBQmFjU09tRXN2STR4NGVqVlJCTnVPSkFUQ3h5QkFBb0FHMXVTejlLYjFwQlBOQk1Rd3cyY25wR1I2NjVJQ0I0MnM?oc=5",
+   "simhash": "dcc77200e8d5056e",
+   "event_key": "2623dc50caf51faf923c55abcd8770b61a7a2c00",
+   "title": "AI 통제권, 모델에서 컴퓨팅 인프라로…美 스팬버거 버지니아주 주지사, 위험 AI 연산 제한 입법 추진",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "버지니아주",
+    "스팬버거",
+    "인프라",
+    "주지사",
+    "컴퓨팅",
+    "통제권"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "68d8a3164f6ad8c040643d1a9b1e16a499d73f4f",
+   "url": "https://www.venturesquare.net/1136722/",
+   "simhash": "2d3334ee6781f03b",
+   "event_key": "f4748a69beb86e17abb3ae0fb817143fbee5f4b0",
+   "title": "[리포트+] AI는 일하는 방식을 바꿨지만 창업자의 낙관론은 줄었다…데이터로 돌아본 2026년 스타트업 생태계 결산",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "2026",
+    "낙관론",
+    "데이터",
+    "바꿨지",
+    "줄었다",
+    "창업자"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "108cc47071aca36782b584137c078bee35a9d689",
+   "url": "https://platum.kr/archives/300880?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2597%2594%25eb%25b9%2584%25eb%2594%2594%25ec%2595%2584%25c2%25b7jj-%25ed%2588%25ac%25ec%259e%2590-%25eb%25b0%259b%25ec%259d%2580-%25ec%2584%259c%25ec%259a%25b8-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-4%25ea%25b3%25b3-%25ed%2595%25b4%25ec%2599%25b8-%25ec%259e%2590%25eb%25b3%25b8-%25ec%259c%25a0",
+   "simhash": "c6000bc6a25caec7",
+   "event_key": "0b8ec01d239e758f12b50da11f11b153b590caf2",
+   "title": "엔비디아·J&J 투자 받은 서울 스타트업 4곳, 해외 자본 유치 우수기업 선정",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "받은",
+    "서울",
+    "엔비디아",
+    "우수기업",
+    "자본",
+    "해외"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a4bc69d452224f9a51781ceed8a9986f64039906",
+   "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
+   "simhash": "ea227600a82d5837",
+   "event_key": "601d9dd2e7f89fbff218a02c750544c68e1392d9",
+   "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "disasters",
+    "forces",
+    "founders",
+    "military",
+    "special",
+    "tactics"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1989e91a6d01ecc8ad445056b9b200d38f238c31",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yTnB5aXBxQTdsMFo3VWMtTGY5XzJ5YXdUQzk1TEZPcTJaeUw3R2pnOUEyQnRmQmJyNEVLMjA0SUdxOVFPanZJekxDYUVSWmJ3eURv?oc=5",
+   "simhash": "a963b8f463925e92",
+   "event_key": "ee92d96af612244946b5bc001ef0801fbcd19cf0",
+   "title": "소진공, 홈플러스 폐업 입점 소상공인 재창업 지원…23일 오후 5시 마감",
+   "source": "유스연합",
+   "category": "biz",
+   "tokens": [
+    "소진공",
+    "오후",
+    "입점",
+    "재창업",
+    "폐업",
+    "홈플러스"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e1872195c96ce0e44db36bcc57291f30a2dc0c86",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "simhash": "e589b64e9e8a3dc6",
+   "event_key": "1f8a80a6e5a746b25b34f4e03704a6c213d04357",
+   "title": "Search smuggling: AI rigs its research to prove its point",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "point",
+    "prove",
+    "research",
+    "rigs",
+    "search",
+    "smuggling"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dd9a1ec28e75dbe35ab0f8e2b4681e5783426f2b",
+   "url": "https://www.yna.co.kr/view/AKR20261212042400001",
+   "simhash": "a13480acc2202812",
+   "event_key": "4a2f2da991140d63766423985471434a6277a318",
+   "title": "국힘 \"與의원인 형이 보낸 曺탄핵안, 동생인 헌재소장이 판결\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국힘",
+    "동생인",
+    "의원인",
+    "탄핵안",
+    "헌재소장",
+    "형이"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "281944fc7f10f60c40eef4533a8bdec9012bee30",
+   "url": "https://www.khan.co.kr/article/202612121943001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "55e5838387f24fc1",
+   "event_key": "7dce3a552d9613a91f2e5da7ebc78f2b269d3127",
+   "title": "민주당, 대학가 조희대 탄핵 반대 시국선언에 “취지 부합 안 해···정당한 견제 장치”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "대학",
+    "민주당",
+    "반대",
+    "시국선언",
+    "정당한",
+    "취지"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2986d77ad1acf688fc95a2e5f0902dfaeee7c01d",
+   "url": "https://www.khan.co.kr/article/202612121937001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "52a84881a6d0264d",
+   "event_key": "ce324f844ad3e3036b105d7f901ae5aa383adfe2",
+   "title": "이 대통령 향해 “깡패 두목”···장동혁 “대법원장 탄핵은 독재 광란극, 내일이라도 기각해야”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "광란극",
+    "기각해야",
+    "내일이라",
+    "대법원장",
+    "대통령",
+    "장동혁"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ce6bf0f770a95b6df4f81097a4872ba45655ec35",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890043",
+   "simhash": "34a093ab4a805633",
+   "event_key": "5a1a55bfba948c889894ac0967854d6b1d7f8b6e",
+   "title": "장동혁 \"헌재소장의 형은 민주당 의원…형은 탄핵 찬성하고 동생은 판결\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "민주당",
+    "의원",
+    "장동혁",
+    "찬성하고",
+    "헌재소장",
+    "형은"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4e938a1dacb898ed2980a52263f5f9755d241ca4",
+   "url": "https://www.yna.co.kr/view/AKR20261212032851001",
+   "simhash": "0dbd26d3ea4059e1",
+   "event_key": "e2a8f42cf8113a234c90ccefb85492c8da4e05bf",
+   "title": "\"韓 '성과 거론' 中합작사 모회사, 보안우려\"…韓측 \"논리 비약\"(종합)",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "거론",
+    "논리",
+    "모회사",
+    "보안우려",
+    "성과",
+    "합작사"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5e28920bc756650ce6ec7409cb7ab2ede888a45d",
+   "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+   "simhash": "d54cf17371fa9038",
+   "event_key": "82780a8ab9f681d2aa1b42902158a49f0262d82c",
+   "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "delivered",
+    "doctors",
+    "israeli",
+    "killed",
+    "mother",
+    "strike"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8405e907d5241bcb19624f19707466a739048142",
+   "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+   "simhash": "22759012dd0a963d",
+   "event_key": "02268ff19af992638936ce5ff235ae6c5ba20225",
+   "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "ceasefires",
+    "christmas",
+    "russia",
+    "signal",
+    "support",
+    "ukraine"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "cb35fd9dbd15f7d2510d46974afd98e904187b3d",
+   "url": "https://www.yna.co.kr/view/AKR20261212043000109",
+   "simhash": "a0922c783057346a",
+   "event_key": "7ab342b336be7bd9de21bf84be79162c6f016514",
+   "title": "러·우크라, 서로 다른 성탄일에 휴전 주장…분쟁 불씨",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "다른",
+    "서로",
+    "성탄일",
+    "우크라",
+    "주장",
+    "휴전"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a304f02e0fb28820fecf88acd4a8cd86a82d1f10",
+   "url": "https://www.yna.co.kr/view/AKR20261212033900083",
+   "simhash": "37540a40cb45c26c",
+   "event_key": "f64a4b9365adc298e1dfd4329e6153dc6cda23fb",
+   "title": "中, 미중 정상회담 앞두고 미국산 수수 구매재개…11개월來 최대",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "구매재개",
+    "미국산",
+    "미중",
+    "수수",
+    "앞두고",
+    "정상회담"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "550ec2e91065ed49ced9d267e2b0b2d906ea7602",
+   "url": "https://www.aljazeera.com/news/2026/12/12/hezbollah-supporters-close-beirut-roads-overnight-before-planned-march?traffic_source=rss",
+   "simhash": "3c8d1be29413f3ad",
+   "event_key": "7f42ce9099f4d8c4c55b513b25222ddef6d66bbe",
+   "title": "Hezbollah supporters close Beirut roads overnight before planned march",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "before",
+    "beirut",
+    "hezbollah",
+    "overnight",
+    "planned",
+    "supporters"
+   ],
+   "sent_at": "2026-12-12T21:02:29+09:00",
    "followup_count": 0
   }
  ]
