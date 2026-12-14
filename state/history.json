@@ -1,763 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-12T21:02:29+09:00",
+ "updated_at": "2026-12-14T19:21:11+09:00",
  "entries": [
-  {
-   "url_hash": "1de98537a9e614419bcb5a868e02a3ba5caa86f9",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development",
-   "simhash": "ea7d56a30f08872a",
-   "event_key": "bc5db1189c3d53e871425605be1f7b6a7adac028",
-   "title": "Why a new report on Anthropic automating AI development is alarming researchers",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "alarming",
-    "anthropic",
-    "automating",
-    "development",
-    "report",
-    "researchers"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "834a3db122eea9411fbbd91bdbd6d24859e00522",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEWF9RY0k5OERveXVuZW52cUVlRVRLc1A1Yjdwa0FpOGM4RWJwSGpuUTl3LXFTUFpmQUxiVzVCRGJRMEVJcFlwYjN5TjFhS3hCbUNYNl9UcjY1QQ?oc=5",
-   "simhash": "2dde1f2202b77957",
-   "event_key": "3c3cac9a1c311a101c43bf63b184f500ef9b1ac0",
-   "title": "토스, ‘가디언즈 26’ 개최…AI 시대 금융보안 해법 모색",
-   "source": "브릿지경제",
-   "category": "ai",
-   "tokens": [
-    "가디언즈",
-    "개최",
-    "금융보안",
-    "시대",
-    "토스",
-    "해법"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2c93e9013ac15b4c158d5aa95ac7df4346244366",
-   "url": "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/",
-   "simhash": "2982ab089536caa0",
-   "event_key": "a0220f0c2426fe01069e4f83b94745ab04b460ce",
-   "title": "Megaspeed exec was recruited to spy on Nvidia CEO, according to US intelligence memo",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "according",
-    "exec",
-    "intelligence",
-    "megaspeed",
-    "nvidia",
-    "recruited"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3ec5ccceccb4d790847f85ce1cade7593555d936",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kd2Ewd3VBLWpZcWE2OXhqcVpvNlYxajk4Nzk3b0dUeC1CdWVHTEdqaGgteE1TekdYdVZTWjdvblo0Tk9sVW95eFVJbnpZYUJ1cHVpS0M0YTVzZw?oc=5",
-   "simhash": "5041c6cd152c8f80",
-   "event_key": "258139c3ee26e256f40d6638aa5610b35c06e7f4",
-   "title": "LLM 추천 AI, 과거 오류까지 학습…특정 상품 쏠림 심해진다",
-   "source": "한국경제",
-   "category": "ai",
-   "tokens": [
-    "llm",
-    "과거",
-    "심해진다",
-    "오류",
-    "추천",
-    "학습"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "62b32909d0610ea3a59f135d9492cc9e12b7f047",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NWTJ6S1gyQXZ4bVAyRE55c3FaMUQ3ZWktRks5T3NpY1NRd1dYQ2tfQWNjMTRaaDFOTzdjR0ZvbVNLUkk3SVd6U1ZPRzlXMGhPOFl3cUZXUjV4eEJjcTBmWQ?oc=5",
-   "simhash": "814f059030ae64e8",
-   "event_key": "ac19adb8a61eeba34d22de72a120f4d64c920e0b",
-   "title": "강남구 중년, 생성형 AI 유튜브 제작법 무료로 배운다",
-   "source": "뉴시스",
-   "category": "ai",
-   "tokens": [
-    "강남구",
-    "배운다",
-    "생성형",
-    "유튜브",
-    "제작법",
-    "중년"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "cc8c096415db2c062d9dfd174ced04e4e6d7038a",
-   "url": "https://www.venturesquare.net/1126514/",
-   "simhash": "c420218fa10989ba",
-   "event_key": "72165b2949cbdb1259f4b6b63ff5bb0f188cfeb7",
-   "title": "“진료실에서 발견한 여성 건강의 정보 격차”…아르카디안 정선화 대표가 생리대를 만든 이유",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "발견한",
-    "생리대",
-    "아르카디안",
-    "여성",
-    "정선화",
-    "진료실"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "42c5438232668983a930cc31fd3d9432f3ba6900",
-   "url": "https://platum.kr/archives/297977?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a7%2588%25eb%258a%2598-%25ec%259c%25a0%25ed%2586%25b5%25eb%25b6%2580%25ed%2584%25b0-%25ea%25b3%25bc%25ec%25b1%2584-%25eb%25b6%2580%25ec%2582%25b0%25eb%25ac%25bc-%25ea%25b0%2580%25ec%25a3%25bd%25ea%25b9%258c%25ec%25a7%2580-%25eb%2586%258d%25ec%2582%25b0%25ec%2597%2585-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8",
-   "simhash": "a4692e459dd75005",
-   "event_key": "f0c5f711f2e5e7d1e035fdb51f92f901bf77de14",
-   "title": "씨이랩, 국민성장펀드 등에서 100억 원 조달…AI 데이터센터 사업 키운다",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "국민성장펀드",
-    "데이터센터",
-    "등에서",
-    "씨이랩",
-    "조달",
-    "키운다"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2846e03446f423d72ed7490c15d4ee7c761f97cc",
-   "url": "https://techcrunch.com/2026/11/05/axiom-math-wants-to-keep-ai-slop-out-of-mathematics/",
-   "simhash": "2235310d37f45c0a",
-   "event_key": "d9e87f6696845b8e40f281d03ee50c4b69547688",
-   "title": "Axiom Math wants to keep AI slop out of mathematics",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "axiom",
-    "keep",
-    "math",
-    "mathematics",
-    "slop",
-    "wants"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3822e19e57f981682b724cdd8da048caa9692c8b",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uX1VHaWNkWWl4b2s3U2d1eUVxdFdNOWVYRkhjWVFOdHFjcnAwY295QWpHN2hWRUpvb2hDSGxrekEzTDd2M0lJTWRLVTlEeVBFTWxxcTNpZzfSAVhBVV95cUxObl9VR2ljZFlpeG9rN1NndXlFcXRXTTllWEZIY1lRTnRxY3JwMGNveUFqRzdoVkVKb29oQ0hsa3pBM0w3djNJSU1kS1U5RHlQRU1scXEzaWc3?oc=5",
-   "simhash": "6341f075a20c591d",
-   "event_key": "4c5aa8ea002bb0c10b737985b02dfdfe5ef56b03",
-   "title": "범부처 민생안정지원단, 재창업 소상공인 애로 청취…재기 지원 개선 모색",
-   "source": "아주경제",
-   "category": "biz",
-   "tokens": [
-    "민생안정지원단",
-    "범부처",
-    "소상공인",
-    "애로",
-    "재창업",
-    "청취"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5186d80b7eef562645f5a129edb9b36422b5932f",
-   "url": "https://apiiro.com/blog/coding-agents-leaking-secrets-github-dont-ask-again",
-   "simhash": "19943c0f0000f4b0",
-   "event_key": "ab7bccde4cb81dc941a20b9470d9fd2a8a41e738",
-   "title": "Claude Code's \"Don't Ask Again\" exposes passwords in 1,122 public GitHub files",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "again",
-    "claude",
-    "exposes",
-    "github",
-    "passwords",
-    "public"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "03b84b205903af4ce22a1fbf902df620af77a6c6",
-   "url": "https://www.yna.co.kr/view/AKR20261108016700004",
-   "simhash": "aa42c5266014f584",
-   "event_key": "e4494451f62b024c1fcac00dca015e6e987c955c",
-   "title": "오세훈 \"국민연금으로 지방선거용 주식도박…李대통령 사과해야\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국민연금",
-    "대통령",
-    "사과해야",
-    "오세훈",
-    "주식도박",
-    "지방선거용"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "20d3f9a9bac3998d2b1942cb94b1ccae13c24747",
-   "url": "https://www.yna.co.kr/view/AKR20261107052400001",
-   "simhash": "c5608499223ad2eb",
-   "event_key": "1a0200d8d9d593564097ce59e90e8fb16caafee7",
-   "title": "민주당·정부, 오늘 고위 협의…내년도 예산안 논의 전망",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "고위",
-    "논의",
-    "민주당",
-    "예산안",
-    "정부",
-    "협의"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "9cbf4cc58d31eefd216f2de479bac232cd1ec666",
-   "url": "https://www.mk.co.kr/news/stock/12201573",
-   "simhash": "5af7166ab309c100",
-   "event_key": "0d123d7a25d167613562b4e6bcd0cba5aa1ebec4",
-   "title": "“미국 물가부터 옵션 만기까지”…다음 주 증시 변수, 미리 대비하려면",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "다음",
-    "대비하려면",
-    "만기",
-    "물가",
-    "미국",
-    "옵션"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ac05a48cb15d35c0e979ba426910e5fefc957b4a",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008835381",
-   "simhash": "5011892940757840",
-   "event_key": "94bb3784fd8535bc00cde6198dd5b00a429e03c2",
-   "title": "\"재판 취소 악법\" 거리 나선 국힘…민주 \"조작 기소 규명\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "거리",
-    "나선",
-    "민주",
-    "악법",
-    "재판",
-    "취소"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "e21f1219c1de7d11761d81f104d0308bc6092e36",
-   "url": "https://www.chosun.com/politics/2026/11/08/37P3APKPUFEPPKQLWBD5EPNSNI/",
-   "simhash": "aadd321caad1c4c9",
-   "event_key": "09d5bc00687e37c2815feac6ebf41ba9020589f0",
-   "title": "박수영 “미래대응기금 정권 ‘쌈짓돈’으로 만들려고 경제부총리도 경질”",
-   "source": "조선일보",
-   "category": "kr",
-   "tokens": [
-    "경제부총리",
-    "만들려고",
-    "미래대응기금",
-    "박수영",
-    "쌈짓돈",
-    "정권"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8a344a1b3fd41cd601ad493f03ad94ccc4bf3b87",
-   "url": "https://www.theguardian.com/world/2026/nov/07/new-zealand-election-too-close-to-call-vote-count",
-   "simhash": "67527818084d7110",
-   "event_key": "059cc4bfb9f7c59ae5c731db555936b27773c6e1",
-   "title": "NZ election 2026: New Zealand faces weeks of uncertainty with results ‘too close to call’",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "election",
-    "faces",
-    "results",
-    "uncertainty",
-    "weeks",
-    "zealand"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d20a9cc53ad39adf731e6b7cc4517c1fe7e78b59",
-   "url": "https://www.bbc.co.uk/news/articles/cmy8367lj5xlo?at_medium=RSS&at_campaign=rss",
-   "simhash": "87ec3e57ba1837a0",
-   "event_key": "da52301ee77e1ae75b626bd0c7f4a2f8e2b8dc11",
-   "title": "Israel's president tasks opposition leader Eisenkot with forming government",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "eisenkot",
-    "forming",
-    "government",
-    "israel",
-    "leader",
-    "opposition"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "de886ae817942f84179154ffa98c40851064cb08",
-   "url": "https://www.theguardian.com/environment/2026/nov/08/chris-bowen-cop31-experts-condemn-australia-coal-gas-approvals",
-   "simhash": "ee0975015505b529",
-   "event_key": "d225a45734217910a6de77ce119c9c7b8eb1b530",
-   "title": "How do you broker UN climate talks when your own country is a big coal and gas exporter? Chris Bowen is about to find out",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "broker",
-    "chris",
-    "climate",
-    "country",
-    "exporter",
-    "talks"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7aacc4faeee55da452356cda5f90fb0bc1981a83",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/7/abdul-el-sayed-slams-trumps-tariff-war-with-canada?traffic_source=rss",
-   "simhash": "3cec0d233256377c",
-   "event_key": "2f992a6e8ee960ff3945bc022e5e1ad9634ccb14",
-   "title": "Abdul El-Sayed slams Trump’s tariff war with Canada",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "abdul",
-    "canada",
-    "sayed",
-    "slams",
-    "tariff",
-    "trump"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5742743ee13280286a42b6738357576dcbb816c5",
-   "url": "https://www.aljazeera.com/news/2026/11/7/more-than-140000-rally-as-new-protests-against-rising-costs-sweep-france?traffic_source=rss",
-   "simhash": "e310d37f8b59d35a",
-   "event_key": "10ebfedba9a63bb86f1d6bd6af5c9d88a79015b8",
-   "title": "More than 140,000 rally as new protests against rising costs sweep France",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "against",
-    "costs",
-    "france",
-    "protests",
-    "rally",
-    "rising"
-   ],
-   "sent_at": "2026-11-08T10:56:43+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "97ed7920220059824145fa802f4cfac502433e86",
-   "url": "https://www.etnews.com/20261108000068",
-   "simhash": "3cac7af6ef9d1bc4",
-   "event_key": "799e48de84c027ce9d913a88658602e36eb76b27",
-   "title": "54세에 독학해 19억 대박난 남성…AI에 투자, 1년 만에 인생이 달라졌다",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "남성",
-    "달라졌다",
-    "대박난",
-    "독학해",
-    "세에",
-    "투자"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ce0a393f5bc7e60b54bcb9c5600668950cccd9e1",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1029552/apple-siri-ai-agentic",
-   "simhash": "d76b4ddb1c584128",
-   "event_key": "d46ca1cfd73752fc04bac60bd52895d0928d84ea",
-   "title": "Apple is racing to make Siri more agentic",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "agentic",
-    "apple",
-    "make",
-    "racing",
-    "siri"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0b3a357762c231aa2edd745e96ba2525c5b7bd27",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia",
-   "simhash": "5cbfa48435953903",
-   "event_key": "5850ee57eff436124d4305955e05b97478880777",
-   "title": "Here’s the full text of Jensen Huang’s memo to Nvidia",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "full",
-    "here",
-    "huang",
-    "jensen",
-    "nvidia",
-    "text"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "dd2305aef4020aded9473d8fa839309482f2bccd",
-   "url": "https://www.etnews.com/20261109000006",
-   "simhash": "21ab560b400290c7",
-   "event_key": "8fb67755c11a73b6f903d13cbd4f64f10d32beb1",
-   "title": "앤트로픽, 데이터센터 전력 직접 공급...가스 발전기 4.6조원에 확보",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "공급",
-    "데이터센터",
-    "발전기",
-    "앤트로픽",
-    "전력",
-    "직접"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3cc57e99d4db696e17fdefc487556de2c8be4769",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1pX05XVGZRY0lxTmFOUXRJaGxGSVRGRFdHRDhIN0ctUWNDb1NuaElDU21mTTFmRW92Mlp5cE9zMGQ0OWQwdjJsRmtPblZrcXdZMnZUT1RMWGJsdw?oc=5",
-   "simhash": "b01d189265ec0649",
-   "event_key": "7a81d340a678255ccf1db93112fc5e3a85dc5498",
-   "title": "플래티어, 하이트진로음료 자사몰에 생성형 AI 검색 최적화 적용",
-   "source": "브릿지경제",
-   "category": "ai",
-   "tokens": [
-    "검색",
-    "생성형",
-    "자사몰",
-    "최적화",
-    "플래티어",
-    "하이트진로음료"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0f4140fdd94b221cc561f089fa46cf1d19472094",
-   "url": "https://platum.kr/archives/297981?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a7%2588%25eb%258a%2598-%25ec%259c%25a0%25ed%2586%25b5%25eb%25b6%2580%25ed%2584%25b0-%25ea%25b3%25bc%25ec%25b1%2584-%25eb%25b6%2580%25ec%2582%25b0%25eb%25ac%25bc-%25ea%25b0%2580%25ec%25a3%25bd%25ea%25b9%258c%25ec%25a7%2580-%25eb%2586%258d%25ec%2582%25b0%25ec%2597%2585-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8-2",
-   "simhash": "032073a562810295",
-   "event_key": "dcaa30c9f334cd84fb40fb5e385751a9163d8aac",
-   "title": "마늘 유통부터 과채 부산물 가죽까지, 농산업 스타트업 10곳 전주서 IR",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "과채",
-    "농산업",
-    "마늘",
-    "부산물",
-    "유통",
-    "전주서"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8c0a682cd604d33d52ed754e420d5d23c547150f",
-   "url": "https://www.venturesquare.net/1126716/",
-   "simhash": "df294848ed6a2f17",
-   "event_key": "02cca9901b57910e2efdcf7d075d08d3abda2139",
-   "title": "경기창조경제혁신센터, 로보월드서 AI·로봇 스타트업 해외 투자 연결…미국 VC 5곳 참여",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "경기창조경제혁신",
-    "로보월드서",
-    "로봇",
-    "센터",
-    "투자",
-    "해외"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8f9edb697d23e20219f78d7a22d6e4ee6482f950",
-   "url": "https://techcrunch.com/2026/11/08/sequoia-partners-reportedly-blindsided-when-roelof-botha-joined-spacex-board/",
-   "simhash": "ed74d2c3b2110b31",
-   "event_key": "0de13da544d78ac6dfc3e5786262f4e2ba7d073a",
-   "title": "Sequoia partners reportedly blindsided when Roelof Botha joined SpaceX board",
-   "source": "TechCrunch Venture",
-   "category": "biz",
-   "tokens": [
-    "blindsided",
-    "joined",
-    "partners",
-    "reportedly",
-    "roelof",
-    "sequoia"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8e2fa9093815c53aff96643fcc875a588456ca8c",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1INkRzWVB1bXFoaEFBdXFKSk1mNnFyekVqa0NtZ2M1Q1NFUGRRLWV2RTAzYjFUS0RPSkZPbVVpdHA0d29POGl5TkhtSmVvVGxY?oc=5",
-   "simhash": "8e01308aafe26011",
-   "event_key": "349fe91272f387704dec8d2b4923668d59310c34",
-   "title": "노원구 “소상공인 상생장터부터 스타트업 창업박람회 잇달아 개최”…지역경제 활력 높인다!",
-   "source": "문화일보",
-   "category": "biz",
-   "tokens": [
-    "노원구",
-    "높인다",
-    "상생장터",
-    "잇달아",
-    "지역경제",
-    "창업박람회"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2fab79d06b7a4b4ba55c4a6019c9aa9cb4241e54",
-   "url": "https://ketchup3d.github.io/app/",
-   "simhash": "05749a4a1cfcc515",
-   "event_key": "5d506059eadc7fdbbdf49b75250f0719b49b5418",
-   "title": "KetchUp – Open-source SketchUp alternative built with Rust and WebGPU",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "alternative",
-    "built",
-    "ketchup",
-    "sketchup",
-    "source",
-    "webgpu"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "810e0b6b53a086c8a7338be5305c1ae9fcb33602",
-   "url": "https://www.yna.co.kr/view/AKR20261109058000001",
-   "simhash": "6528c8cb171deb24",
-   "event_key": "b76a80450e08e3eb3820d4b479a4ab547332df82",
-   "title": "이용철 엄호 나선 與 \"현장 역량 쌓은 실력자…흠집내기 멈춰야\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "나선",
-    "멈춰야",
-    "실력자",
-    "엄호",
-    "이용철",
-    "흠집내기"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "875ef16709f64762caf366e40be5289aa00f62d0",
-   "url": "https://www.yna.co.kr/view/AKR20261109058600001",
-   "simhash": "708c3af978c15bc4",
-   "event_key": "63e2d0719bc5fcdbfcf1c1bac3cd2cb587576d89",
-   "title": "국힘 법사위 \"예산소위 등 향후 일정 불참\" 예산심사 보이콧",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국힘",
-    "법사위",
-    "보이콧",
-    "예산소위",
-    "예산심사",
-    "향후"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "49645ae25cdbb0a9c882e92111bc0e0a88b65c1c",
-   "url": "https://www.mk.co.kr/news/politics/12202153",
-   "simhash": "327663e070822ce9",
-   "event_key": "91ea229b1ca8ec8bd37621df91f48dd73c967a03",
-   "title": "김의겸 “이용철, 李대통령과 인연 오래된 것 같지만 밀접한 것 같진 않아”",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "같지",
-    "김의겸",
-    "밀접한",
-    "오래된",
-    "이용철",
-    "인연"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "18c3dbf83082fa1c2fbb8e73dc043536085dbf13",
-   "url": "https://www.khan.co.kr/article/202611090822001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "51f2700aacbc97a0",
-   "event_key": "244f4f7aec1d3da5f21d85c7a0e93a447ee9e831",
-   "title": "이란 외교장관 “미 중간선거 여파로 휴전 중재국 활동 멈춰···재개까지 시간 걸려”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "여파",
-    "외교장관",
-    "이란",
-    "중간선거",
-    "중재국",
-    "휴전"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a769b831e3841b6f4f3e0e17eec79f0289ef01e9",
-   "url": "https://www.khan.co.kr/article/202611090819001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "c04ad92e21c1c784",
-   "event_key": "47248f37a4c7b01d932b2c701b925ee45befba70",
-   "title": "[리얼미터]이 대통령 지지율 35.9%…국민의힘 39.7%·민주당 36.5%",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "국민의힘",
-    "민주당",
-    "지지율"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "22c956df567cc747b321618d544c1da126ba7414",
-   "url": "https://www.theguardian.com/us-news/2026/nov/08/trump-dana-white-press-secretary",
-   "simhash": "3126d988bc0d9ab1",
-   "event_key": "8770f143bedf7218de66300097ac4aafeaeec71a",
-   "title": "Trump says he was ‘only kidding’ about making UFC’s Dana White next press secretary",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "kidding",
-    "making",
-    "press",
-    "secretary",
-    "trump",
-    "white"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "27f2b3c98b0a8e35b422b9c77bed5b86ff3c84b5",
-   "url": "https://www.aljazeera.com/news/2026/11/8/iran-threatens-to-rain-down-hell-if-us-escalates-war?traffic_source=rss",
-   "simhash": "c5bfcc8e5c9e9f6a",
-   "event_key": "2f34158045d5315a38654d93805eb78f4a36dd92",
-   "title": "Iran threatens to ‘rain down hell’ if US escalates war",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "down",
-    "escalates",
-    "hell",
-    "iran",
-    "rain",
-    "threatens"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d8eb8d0f27dc27b8226a305a584a7b0d3021d278",
-   "url": "https://www.theguardian.com/politics/2026/nov/08/lisa-nandy-wary-of-circular-arguments-about-rejoining-eu",
-   "simhash": "2569d055717b5339",
-   "event_key": "696d8065ce43140f73ecfa6e8f7050b3d5775c28",
-   "title": "Lisa Nandy wary of ‘circular arguments’ about rejoining EU",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "arguments",
-    "circular",
-    "lisa",
-    "nandy",
-    "rejoining",
-    "wary"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "26c191fbd501f2738699ef8bb037fe1957f716eb",
-   "url": "https://www.yna.co.kr/view/AKR20261109067300009",
-   "simhash": "e210e6a7a9b4c081",
-   "event_key": "d787f70c8a07cb632c22900f5246460845f2241b",
-   "title": "몰도바, 루마니아와 전력망 연결…러시아 에너지 의존도 낮춘다",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "낮춘다",
-    "러시아",
-    "루마니아",
-    "몰도바",
-    "에너지",
-    "전력망"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "44277548db444952c64346ecf441fd4d23164541",
-   "url": "https://www.yna.co.kr/view/AKR20261109063400009",
-   "simhash": "72222b4af9489ac9",
-   "event_key": "0390aa3ec8ca9a038826ca6ba3254d5e340614b7",
-   "title": "前 주미中대사 \"美, 대통령 새로 뽑아도 과거로 돌아갈 순 없어\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "대사",
-    "대통령",
-    "돌아갈",
-    "뽑아",
-    "새로",
-    "주미"
-   ],
-   "sent_at": "2026-11-09T11:14:14+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "67fef51940a301310bbdfc1413cd142974265a59",
    "url": "https://www.etnews.com/20261110000163",
@@ -11649,6 +10893,382 @@
     "supporters"
    ],
    "sent_at": "2026-12-12T21:02:29+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "056ac44781bd2fc4ebde885854b2f706793367e8",
+   "url": "https://www.etnews.com/20261214000429",
+   "simhash": "80efca8d35474d03",
+   "event_key": "178d325adb97cb53cc266e50580ab5d88d4a59a3",
+   "title": "인스타그램·페이스북·뮤즈, 오류로 먹통…메타 “복구 위해 신속 대응”",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "먹통",
+    "메타",
+    "뮤즈",
+    "오류",
+    "인스타그램",
+    "페이스북"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4529f2208d7025b157be155642ee197243bde5a9",
+   "url": "https://www.etnews.com/20261214000393",
+   "simhash": "acfc53901a6a8100",
+   "event_key": "404ffc3069147c07e506ca693885e31d07d78d46",
+   "title": "SPRi “AI 활용 높지만 성과 전환 미흡…SW 생산·수익모델 바꿔야”",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "spri",
+    "높지",
+    "바꿔야",
+    "성과",
+    "수익모델",
+    "활용"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "839db4e47706d8be9d62b350b8bc3046ad7729b6",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96NUNjX09DX0hvTzRGM2xncW04YUluT3UzcDh6VjQ4S2VnYWpkcHQ1OGllUWlyU1dkQWNPbDEwMGJwaEhSeUNRUDRtR0VJTEwxajUzangySWNQM05xWFhTRUppNDF0Nzg?oc=5",
+   "simhash": "ce940d3c8c48d2e1",
+   "event_key": "c8c1b8eddd346bfb5f5b0b15cb42bf873ea4b824",
+   "title": "스마트폰 앱 직접 조작하는 AI 비서…메멘토AI, 모바일 AI 에이전트 ‘클릭’ 출시",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "메멘토",
+    "모바일",
+    "스마트폰",
+    "에이전트",
+    "조작하",
+    "직접"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9b26cb7d937f3a96849209fffe6ff728371eb1c8",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KeHB6NjlyOHU1Z1hhN21qeFI1TDJfdWFiUE1idTNzSk9jQ08wS3JDNzRMdWhyOGRDa1dVbWU4X1cyRV9fRGo2Wm1vd0xJbkxSUkZHTVUtZUxLeUUwZUQ3WDZuYk0weUExOUE?oc=5",
+   "simhash": "32b8685ab86c10cc",
+   "event_key": "8e5b6781cd9191a0ceaca9dde041a7df54711416",
+   "title": "“모두의 AI, 모델·반도체와 삼각편대...세계인 서비스로 육성”",
+   "source": "AI타임스",
+   "category": "ai",
+   "tokens": [
+    "모델",
+    "삼각편대",
+    "서비스",
+    "세계인",
+    "육성"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7efd36d351eb26e67600d3cadacf4ac6215daa25",
+   "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+   "simhash": "917854aa269cff6f",
+   "event_key": "605d99a391b32cdb9fd273638f1edee051750dc4",
+   "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "tokens": [
+    "clones",
+    "create",
+    "doctors",
+    "getting",
+    "paid",
+    "themselves"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f9abe5859ce4ff52d470f3faa26cb30ae1615b91",
+   "url": "https://www.venturesquare.net/1137108/",
+   "simhash": "810508ec244b2e2c",
+   "event_key": "c5f8c9e49996ea9d5c350b2a4bdf7a410599d1cc",
+   "title": "경남창조경제혁신센터, 양산 스타트업 10개사 성장 지원…기술 검증에서 민간 투자 연계까지 잇는다",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "개사",
+    "경남창조경제혁신",
+    "성장",
+    "센터",
+    "양산",
+    "잇는다"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "800345a4042054800882e6b33e49ed4ac8177b54",
+   "url": "https://www.venturesquare.net/1136957/",
+   "simhash": "34758430027e20e3",
+   "event_key": "6b0989848fd03ab3152b5726db8a00fd76111af4",
+   "title": "키노라이츠, 콘텐츠 검색에서 OTT 운영까지…시리즈B 투자 유치·왓챠 인수 마무리",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "ott",
+    "검색",
+    "마무리",
+    "시리즈",
+    "콘텐츠",
+    "키노라이츠"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8474899cf0fe0912e13919f6a6b0a9d22d3471a1",
+   "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+   "simhash": "0e9b69961d3c68a4",
+   "event_key": "b4805514b7bd3d9946613e5efc0f100f79888aa2",
+   "title": "Sunflower’s AI email app is designed to make your inbox a calmer place",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "calmer",
+    "designed",
+    "email",
+    "inbox",
+    "place",
+    "sunflower"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a5d6571cf581b2926ecc14dc0a843f36b8725d72",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5zajg2YlMzSEFfekh0T3FnSXExNjd2NnlMS1hZVkZ3Q1I4bzJyVTJwWFNsSFNHTHltSU1hNC16Ri1vSzhuRE5vOVNSaVpEMzNvQmJ0N3VpckFZcnh1SU94Q0tHMW5ERUJFaVZj?oc=5",
+   "simhash": "ee670052664b6d53",
+   "event_key": "3eefa5e7d84c980cb94b515998f28f4b7bdd58a2",
+   "title": "매출 11.9%·고용 42.6% 동반 성장… 전북경진원, 창업보육 입주기업과 간담회",
+   "source": "프레시안",
+   "category": "biz",
+   "tokens": [
+    "간담회",
+    "고용",
+    "매출",
+    "입주기업",
+    "전북경진원",
+    "창업보육"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9fc7dd53bac8cf0477de0e882ed85cf17cb313c7",
+   "url": "https://gravitylinux.org/blog/m4-release/",
+   "simhash": "2df478f92f3c95b1",
+   "event_key": "5ea11cde535a2a9746fec730cee12482ac7319dc",
+   "title": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "gravity",
+    "imminent",
+    "launch",
+    "linux",
+    "release",
+    "vulkan"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4a7fd1d0bb040aa7dbd9597441a85b6595db4e9b",
+   "url": "https://www.yna.co.kr/view/AKR20261214078751001",
+   "simhash": "82808a0458042389",
+   "event_key": "fea71f067d19725f3cbc7bd8be01634b400e4165",
+   "title": "여야 '한준호 임명'에 충돌…홍익표 청문회 3시간 질의끝 파행(종합)",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "여야",
+    "임명",
+    "질의끝",
+    "청문회",
+    "충돌",
+    "홍익표"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "18283dede7bf1a6f7234fc17ee58ce46d07a43ff",
+   "url": "https://www.yna.co.kr/view/AKR20261214129751053",
+   "simhash": "978c9931a0f3f69b",
+   "event_key": "d5949a9c2bcef6a24b899b7442c383f233b45366",
+   "title": "TK광역·기초의원들, 국회까지 탄핵 반대 360㎞ 도보행진(종합)",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "광역",
+    "국회",
+    "기초의원들",
+    "도보행진",
+    "반대"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dafffd1fe0fc7e8bafa439b99abb3cc8efa044de",
+   "url": "https://www.khan.co.kr/article/202612141844001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "814f2ce7ca8025ea",
+   "event_key": "0a938e565c444c22e8811be84501b14c750fa751",
+   "title": "[사설]순방 중 한준호 장관 임명한 이 대통령, ‘오기·불통 인사’ 아닌가",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "불통",
+    "순방",
+    "오기",
+    "인사",
+    "임명한",
+    "장관"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "61c1ac5b948c76d61c52acaa579ba9e8f66f28fc",
+   "url": "https://www.khan.co.kr/article/202612141842001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "3d80a0ab40552a26",
+   "event_key": "72601b4a98be3a39afbac1c84cae822a81dae7bb",
+   "title": "국민의힘, 의사일정 전면 보이콧·범국민 서명운동 돌입…여권 자충수에 결집",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "국민의힘",
+    "범국민",
+    "보이콧",
+    "서명운동",
+    "의사일정",
+    "자충수"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5797215fd234dbd6113e3f4aca3b167d0505b2bd",
+   "url": "https://www.mk.co.kr/news/politics/12233898",
+   "simhash": "d06f5317b88a0021",
+   "event_key": "accb1afe90b019c47bcfcd0bc952f57429c0568d",
+   "title": "청년 시국선언에 … 與 화들짝 놀라고  野는 기세등등",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "기세등등",
+    "놀라고",
+    "시국선언",
+    "청년",
+    "화들짝"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b8f277f1fa4653648b1ab67ef11ba8eca11183c6",
+   "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+   "simhash": "e774fc3f0f0bb5a8",
+   "event_key": "0ca4766f7338a1fc30f20e2d07e4366f3cb93628",
+   "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "conflict",
+    "deadliest",
+    "nation",
+    "nigeria",
+    "second",
+    "ukraine"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5bf384cbf3b567e7b8781af66ee07bdcb1900ac1",
+   "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "simhash": "8583fbcfc942048b",
+   "event_key": "4bfc14c48df06fd305de3f2ccc30526bb58cc205",
+   "title": "Burnham will call out Putin if he joins G20 via video",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "burnham",
+    "call",
+    "joins",
+    "putin",
+    "via",
+    "video"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "340c885b566dec8c55de5a77051eca61f3143ed5",
+   "url": "https://www.aljazeera.com/news/2026/12/14/israeli-arms-firms-expand-overseas-factories-to-skirt-boycotts-sanctions?traffic_source=rss",
+   "simhash": "b478481ac937f630",
+   "event_key": "8582b4a47e706f13b843ba75c27c85f9bc29198c",
+   "title": "Israeli arms firms expand overseas factories to skirt boycotts, sanctions",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "boycotts",
+    "expand",
+    "factories",
+    "israeli",
+    "overseas",
+    "sanctions"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5cf9daa658c86d40de28e0995c4170c2c273455a",
+   "url": "https://www.yna.co.kr/view/AKR20261214128900009",
+   "simhash": "c3117831306a7c24",
+   "event_key": "60991057ccca66b0a76d72997518669a22427dff",
+   "title": "EU 지도부, 시진핑에 우크라 평화 해법 지지 촉구",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "시진핑",
+    "우크라",
+    "지도부",
+    "지지",
+    "평화",
+    "해법"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "0e09f8e49a0bbc5f6a486c125fffe5b5cacdebd5",
+   "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss",
+   "simhash": "8c9f26973171c721",
+   "event_key": "bfa07da187df7f66a8b06f9089af42fe28fbd2f2",
+   "title": "UK accuses Russia of cyberattack on energy sector",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "accuses",
+    "cyberattack",
+    "energy",
+    "russia",
+    "sector"
+   ],
+   "sent_at": "2026-12-14T19:21:11+09:00",
    "followup_count": 0
   }
  ]
