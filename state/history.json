@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-16T19:00:50+09:00",
+ "updated_at": "2026-12-17T11:56:11+09:00",
  "entries": [
   {
    "url_hash": "4e629312efe09f0afb8eecb2e7f10af6b83b8b09",
@@ -10894,6 +10894,382 @@
     "ukraine"
    ],
    "sent_at": "2026-12-16T19:00:50+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "578819d0083c56ab916161237c9cc57d85ee9b3f",
+   "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+   "simhash": "1c18f81add96eee1",
+   "event_key": "3232150adcbc14a89c6c1998ef18aed6f4aed399",
+   "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "allege",
+    "anthropic",
+    "competitive",
+    "former",
+    "researchers",
+    "standards"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "421af4856b8ab78392fb0487236636499e789369",
+   "url": "https://www.etnews.com/20261217000160",
+   "simhash": "cca6a36c20114fc3",
+   "event_key": "22aa807b110ab598d5368f13874434774cbee606",
+   "title": "[단독] 카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "도전장",
+    "에이전트",
+    "출격",
+    "카카오",
+    "피클",
+    "하츠"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "cb8700e00bdb3aafaf149b4bf1305e5850b1cd06",
+   "url": "https://www.etnews.com/20261217000014",
+   "simhash": "bb840c9665bbaf50",
+   "event_key": "f082d0b7634911773eec24450c091a2351e7ceba",
+   "title": "구글, 보안 특화 AI '제미나이 티타늄' 공개…벤치마크 8개 부문 1위",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "구글",
+    "벤치마크",
+    "보안",
+    "제미나",
+    "특화",
+    "티타늄"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9c9a7a4a948b82139fbcc670f38526b8b7d26eea",
+   "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+   "simhash": "66dc5b4ff58077e2",
+   "event_key": "7fde668f5c65507538473879393fb8c57e13e1e4",
+   "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "brace",
+    "holiday",
+    "images",
+    "meta",
+    "muse",
+    "videos"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a5b91ebe8e1ea6a3839b3add1546fd7aedf9f38f",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4xSllBSDRnRzZETzVWNmFhcHdSc0p0VU1qTE9tUmNxZXpvY3lBX2VtNUxIS2JoR2JiSkhMSFJRcGZoME9YTzVvdGUyTDdxRzRmSUFLMQ?oc=5",
+   "simhash": "4282d7097478ab42",
+   "event_key": "41f900ac268c26eaff5b2aa4a20e115c10d52528",
+   "title": "“AI 에이전트 시대, 경영의 미래 설계” 매일경제-KAIST ‘인공지능 경영자 과정(AIB)’ 12기 수료식 성료",
+   "source": "매일경제",
+   "category": "ai",
+   "tokens": [
+    "kaist",
+    "경영자",
+    "매일경제",
+    "수료식",
+    "시대",
+    "에이전트"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e11ba2bcdb066d3c00a632fc5fe2a83412174577",
+   "url": "https://www.venturesquare.net/1138115/",
+   "simhash": "b42ddc0106af2306",
+   "event_key": "c33c13ec24b02e656722f74c6ef8648096461522",
+   "title": "디캠프, ‘배치’ 9기 스타트업 10개사 선정…투자 유치 이력 중심의 선발 기준도 바꾼다",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "개사",
+    "디캠프",
+    "바꾼다",
+    "배치",
+    "선정",
+    "이력"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "61a88d91ab3ae19ad1d647e3996fe676ac87ed59",
+   "url": "https://platum.kr/archives/301293?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b2%25bd%25ea%25b8%25b0%25ed%2598%2581%25ec%258b%25a0%25ec%2584%25bc%25ed%2584%25b0-%25ec%2598%25ac%25ed%2595%25b4-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-37%25ea%25b3%25b3-%25ec%258b%25a0%25ea%25b7%259c-%25ed%2588%25ac%25ec%259e%2590%25ed%2588%25ac%25ec%259e%2590%25ea%25b8%25b0",
+   "simhash": "0fdd065daad6d621",
+   "event_key": "6cdc3e4f9476718bc6c055f33f5a3817fcdd3327",
+   "title": "경기혁신센터, 올해 스타트업 37곳 신규 투자…투자기업 후속투자는 반도체·소부장이 최다",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "경기혁신센터",
+    "반도체",
+    "소부장",
+    "신규",
+    "투자기업",
+    "후속투자"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2451a939ecd75c64bd3c10efbf5c33cce8b62ca6",
+   "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "simhash": "dad38a1d907a4dbc",
+   "event_key": "44750e8ed8548d68b7091ebe11223c470926b3b2",
+   "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "ads",
+    "bets",
+    "free",
+    "freebuff",
+    "raises",
+    "tools"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1c3789ae92dcf6fc7e32ec2e2badbd7de7cf732c",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tblRSNDFsbWNKb3E0WGFsZ3MtWGE5NllkRXhaRzRBbzI0THFqSzhOOFY3MkZEaklUaWtEMEt0WnVqSjBBRDNDaUVPTk80dWI1YWZ1NGlGYzdYZWd6?oc=5",
+   "simhash": "bc05809c258c399b",
+   "event_key": "5e46ff0131e1b4f2d47ee6af2c07d46a1c8d9d90",
+   "title": "취임 100일 앞둔 이소영號…내년 키워드는 '창업·소상공인 자생력·규제 해소'",
+   "source": "뉴스1",
+   "category": "biz",
+   "tokens": [
+    "앞둔",
+    "이소영",
+    "자생력",
+    "창업",
+    "취임",
+    "키워드"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d0d89596d6aea8ed50725c39979152f26189dbf9",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4wZVUwQWdoUjRwS2YzTDZVSmJ6ZHpkVTVNV1hBUEk2el9WWmpkd0xBZnFuRGN1Wk40bldxd3pSV3c1WldndEdYUGhuVEhTRDJLSldqN3lOV1JNcjFHVmU5dTBxOUtEVVJoSmVDX2tn?oc=5",
+   "simhash": "0275d28c192844c4",
+   "event_key": "df1e80bded9da343f83adc3754112578c227c2fd",
+   "title": "NHN KCP, 비벗에 AI 창업 코칭 도입···맞춤형 사업 아이템 제안",
+   "source": "더리포트",
+   "category": "biz",
+   "tokens": [
+    "kcp",
+    "nhn",
+    "맞춤형",
+    "비벗",
+    "아이템",
+    "창업"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1a8071b44500fdbac305d3f7b453464f007e990f",
+   "url": "https://www.yna.co.kr/view/AKR20261217078300001",
+   "simhash": "ab6a0c42204e7415",
+   "event_key": "969b9dc9f70e9ae3c8554315c6a8a7957312ba4d",
+   "title": "국힘 \"정청래 '분위기 일신용 曺탄핵' 고백, 헌정질서 파괴 선언\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "고백",
+    "국힘",
+    "분위기",
+    "일신용",
+    "정청래",
+    "헌정질서"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "db4c0a6ffa9557751afef9a85e9839c44073809a",
+   "url": "https://www.yna.co.kr/view/AKR20261217060900001",
+   "simhash": "922e3d93ac03edb5",
+   "event_key": "754b8dd318bd08785ee61bc65221095d9ce376d4",
+   "title": "與김영진 \"한준호, 이해충돌 회피 필요…공수처 수사도 검토해야\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "검토해야",
+    "공수처",
+    "김영진",
+    "이해충돌",
+    "한준호",
+    "회피"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bb6abac85b72deba4ccd732735c5b36e8f5906ed",
+   "url": "https://www.khan.co.kr/article/202612171037001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "72e547a50668588d",
+   "event_key": "452585699ab1628759e12a0cd69fff9dff3b9404",
+   "title": "‘스몸비’ 막겠다며 확대한 바닥신호등, 곳곳이 고장···“수리예산도 제대로 편성해야”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "막겠다며",
+    "바닥신호등",
+    "수리예산",
+    "스몸비",
+    "편성해야",
+    "확대한"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1542f337d1fc91aa785ae81d076481ed129bd676",
+   "url": "https://www.khan.co.kr/article/202612171019001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "80a1145c21134b11",
+   "event_key": "66087a25a67f4e10ab78044042147e51b5d66d05",
+   "title": "[속보] ‘윤석열 체포방해’ 첫 공판, 출석한 나경원 “내란몰이 지긋지긋”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "나경원",
+    "내란몰",
+    "윤석열",
+    "지긋지긋",
+    "체포방해",
+    "출석한"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "39d3f47d335a92f23311f9ee88a8e6da78008146",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897026",
+   "simhash": "753892d303882896",
+   "event_key": "e51c277055a38a2ec9d001dc4f72a46353acd987",
+   "title": "[취재파일] 3년 전 노종면이 옳았다",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "노종면",
+    "옳았다"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "108416a2280e5150c46d63e890d2013db25c9cc7",
+   "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "simhash": "bd7ba5440b56fa72",
+   "event_key": "d965a6c3ff0aae203913f74397731df5e540d0e2",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "agency",
+    "artillery",
+    "israeli",
+    "killed",
+    "peacekeepers",
+    "southern"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "03b0b9e6ae3519858ee0e451cdef73ea7989a2b6",
+   "url": "https://www.yna.co.kr/view/AKR20261217057200083",
+   "simhash": "9da3c7f6b3bbd95e",
+   "event_key": "8efd758e802257cf405e450c1c6fcdf4e8da6cd8",
+   "title": "中전문가 \"내년 미중 고위급 교류 안정…개별 현안 마찰 늘 듯\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "개별",
+    "고위급",
+    "교류",
+    "미중",
+    "안정",
+    "전문"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "721e5d809aa274cf35d7106bef2fa8be320f31ba",
+   "url": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+   "simhash": "bda7f3d9137e5fcf",
+   "event_key": "44e9797a239e9bea0234a068c98c210cab0cd295",
+   "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+   "source": "NPR",
+   "category": "world",
+   "tokens": [
+    "cuba",
+    "frees",
+    "pressure",
+    "prisoners",
+    "trump",
+    "turns"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3404126e5dfa39cb4130bf56487b6e094bd757f0",
+   "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+   "simhash": "e90686938f742311",
+   "event_key": "74a832d58051837869e991124e36ba2bea2319ea",
+   "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "groomed",
+    "poison",
+    "russia",
+    "soldiers",
+    "ukraine",
+    "vulnerable"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "454c2b2f905fc96076c7a821887bcf31f242f954",
+   "url": "https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss",
+   "simhash": "d51afa16c9ba8105",
+   "event_key": "3781e656a433edf133b1118b2955df956d8e5fbb",
+   "title": "Pope Leo raises concern over Gaza, West Bank in call with Israeli president",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "concern",
+    "gaza",
+    "israeli",
+    "pope",
+    "president",
+    "raises"
+   ],
+   "sent_at": "2026-12-17T11:56:11+09:00",
    "followup_count": 0
   }
  ]
