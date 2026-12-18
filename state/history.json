@@ -1,386 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-17T11:56:11+09:00",
+ "updated_at": "2026-12-18T10:51:52+09:00",
  "entries": [
-  {
-   "url_hash": "4e629312efe09f0afb8eecb2e7f10af6b83b8b09",
-   "url": "https://www.etnews.com/20261112000021",
-   "simhash": "c61000a2cc56110e",
-   "event_key": "76cb2d30169eeac9808edb90cb264e5df3cf8db4",
-   "title": "삼성전기 유리기판 공급망 윤곽…레이저 LPKF, 식각 태성, 검사는 테크밸리·이노메트리",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "lpkf",
-    "공급망",
-    "삼성전기",
-    "유리기판",
-    "이노메트리",
-    "테크밸리"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ee74287dd1a05d06d7eb9030d40ae3dc326caee2",
-   "url": "https://www.etnews.com/20261112000009",
-   "simhash": "90a09f61250e9b21",
-   "event_key": "e57ac354f1eface3308e1e2e907fe3b81686d218",
-   "title": "WSJ “엔비디아 이사회, 젠슨 황 CEO 해임 추진”",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "ceo",
-    "wsj",
-    "이사회",
-    "추진",
-    "해임"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d8ef3fe6591f506ad313f2e5f97a57449f56558c",
-   "url": "https://techcrunch.com/2026/11/11/jensen-huang-accused-of-having-another-affair-with-a-nvidia-exec/",
-   "simhash": "0dbc768e75b53f17",
-   "event_key": "eeab13dd8f2af28031fb82ceaa246b6e325e0f6f",
-   "title": "Jensen Huang accused of having another affair — with an Nvidia exec",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "accused",
-    "affair",
-    "another",
-    "having",
-    "jensen",
-    "nvidia"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "91cac14281c6733b353e672b981aa604ae11f3d4",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5TSUFCTFUyQmFVNi1RSFdGSi1SUFU3UUJmSTZpNFlQOG5nV0lnOVFkclpPb1U1MTBObzBYVG1zbEs4WkhSTE10OG9vSEFicTl5NGVrX1dRVTFMTnB6?oc=5",
-   "simhash": "00d76ab579a34170",
-   "event_key": "77398267dfb09612495baddee2fb21edb12e60c7",
-   "title": "정부, 첨단 AI반도체 10종 로드맵 발표…로봇·드론·자율주행차 속도",
-   "source": "뉴스핌",
-   "category": "ai",
-   "tokens": [
-    "로드맵",
-    "로봇",
-    "발표",
-    "자율주행차",
-    "정부",
-    "첨단"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "15774d57286ae4f5e3a2b256b31f7a1788ccfa10",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42YndULVE0aGR3NThXQ2o3c0N6SV80cG40VDNJS1FxcE1LZ2hYRnl4SGQ4R0d6MmUwdVZhN0pyM3BDcFhNT212V1VnaGtOcWlCU08tQXFjdF9ON3JvdjE4OGlJOGRRY0FKUmRPeTJFXy1XeUtw0gF6QVVfeXFMTVBOVzd6U0JJeXRNdk5ZbDI2X3NBaEFSM0Y2dUduMWFTckhVMXdUUVctWVg1bHRMN3d1ZWpSaFExNUZyamtzN1k3NUdhOGpuU1FGVUhBWmFTZ01DMnBIZzN2bEFVd25SZDlMLVFnLWFfZllnOEFOQ21rWGc?oc=5",
-   "simhash": "b1471f18b0f51751",
-   "event_key": "2d2db5aae198c7afb7575884f314d53939310213",
-   "title": "과기정통부 \"국산 AI 반도체 양산·상용화 본격화…인텔과 협력 확대\" - 머니투데이",
-   "source": "머니투데이",
-   "category": "ai",
-   "tokens": [
-    "과기정통부",
-    "국산",
-    "머니투데",
-    "본격화",
-    "상용화",
-    "양산"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c7e508050a686aa6b4ba7d953f0b3c7e65adc969",
-   "url": "https://www.venturesquare.net/1127844/",
-   "simhash": "23a43fd01bf11b79",
-   "event_key": "c21ee5f68cf230bafb8ebccef1535aedbf306a30",
-   "title": "블루포인트, 양자 QX 스케일업 3년 성과 공개…5개국 고객 확보·후속투자 161억원",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "공개",
-    "블루포인트",
-    "성과",
-    "스케일업",
-    "양자",
-    "후속투자"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "43919f11c4cb89cd34dbbb2a6a2832f2e6a9abda",
-   "url": "https://www.venturesquare.net/1126076/",
-   "simhash": "038048b1a19abce8",
-   "event_key": "815a27199101d2100fa8e59491bd7cb525e73890",
-   "title": "“앱이 아니라 매출을 팝니다”…A to Z System, 미국 메디컬 스파의 ‘실장’을 디지털로",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "system",
-    "디지털",
-    "메디컬",
-    "아니라",
-    "앱이",
-    "팝니다"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "571fb0494bf3f24fb53a290f9b861603638a0e6a",
-   "url": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
-   "simhash": "d33779839a1d0282",
-   "event_key": "e8714543c18392cdfa900097c62d97b3208e6e85",
-   "title": "OpenAI acquires Odessia, travel startup created by Sonder founder",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "acquires",
-    "created",
-    "founder",
-    "odessia",
-    "openai",
-    "startup"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b453fb87f6c18cafd8356174df9bdba96a86ff21",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9iZHJkeHV4QklIMnhSMFhZQjR4RTRlOHhYLU1od212MkJRSjZvMWxxYlFEbGYwZHVCUWp3SE11VGd1aU9Cd0h2YnduRnFVeXNVZ21MNUliOGlsbmJxWTBJ?oc=5",
-   "simhash": "e0532a9684695e25",
-   "event_key": "3dd667734dc858d17556e50f8ef83dee6fe42486",
-   "title": "강동대, 지역 소상공인 경쟁력 강화 창업 멘토링 운영",
-   "source": "뉴스1",
-   "category": "biz",
-   "tokens": [
-    "강동대",
-    "강화",
-    "경쟁력",
-    "멘토링",
-    "운영",
-    "창업"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "57483bacacb06e5ebc016ec6aa03cd2bde9a04ea",
-   "url": "https://termsheetplease.com/",
-   "simhash": "5bf59f4afb0ffee3",
-   "event_key": "7fb7f62aae5459abede23237ce61595dbff8bf23",
-   "title": "Show HN: I recreated Papers Please but you're deciding which YC startups to fund",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "deciding",
-    "papers",
-    "please",
-    "recreated",
-    "show",
-    "startups"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "bce30072a638aee63cf7160be907b0db5d8d897e",
-   "url": "https://www.yna.co.kr/view/AKR20261112095000001",
-   "simhash": "c94cdde647580c1b",
-   "event_key": "4b147e6dd968c9dea7f33e5cb937fdf477251233",
-   "title": "與투톱 '부동산 엇박자 차단' 총력…당내서는 \"적절한 조정 필요\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "당내서",
-    "부동산",
-    "엇박자",
-    "적절한",
-    "차단",
-    "투톱"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d99538fbb730368b64f83784cf5a9236ae9b8250",
-   "url": "https://www.yna.co.kr/view/AKR20261112088600001",
-   "simhash": "7657f3db07250ccc",
-   "event_key": "c50a57985b4741dedc561df64685bd839b41c66b",
-   "title": "국힘, 이용철 '통진당 대관 논란' 십자포화…\"등골 오싹해\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국힘",
-    "대관",
-    "십자포화",
-    "오싹해",
-    "이용철",
-    "통진당"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a9e55812ce267265a0d12f7378ada51a270bd397",
-   "url": "https://www.khan.co.kr/article/202611120954001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "d0e6a7f78084d3b8",
-   "event_key": "1cfcff89e92cfc2f485dfd61669bd37a642334ab",
-   "title": "[속보] 청와대 “북한 APEC 참여 가능성 적어…북·미 접촉 개연성 단정 어려워”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "apec",
-    "가능성",
-    "개연성",
-    "북한",
-    "어려워",
-    "청와대"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3835e63f39ddbd015aefef1989be71ba4982ec18",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008842775",
-   "simhash": "56f35005c19c84f2",
-   "event_key": "f2aec60d7e3093c63e14ffd0967c975ca7296f3e",
-   "title": "민주 \"재판 지연, 한덕수 석방의 문…조희대, 내란 지우기 나섰나\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "나섰나",
-    "민주",
-    "재판",
-    "조희대",
-    "지우기",
-    "한덕수"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "29d25228d38f2e00e39ea78a8cb0b5b3cca780bb",
-   "url": "https://www.mk.co.kr/news/politics/12206206",
-   "simhash": "87c5d194a912e06c",
-   "event_key": "304e69c29bd452ee394ccc6d54ecb2f2145de613",
-   "title": "외통위 전체회의 나온 정동영 통일부 장관",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "나온",
-    "외통위",
-    "장관",
-    "전체회",
-    "정동영",
-    "통일부"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "bde5d271888d56d29e3844443042917e98c7411f",
-   "url": "https://www.aljazeera.com/news/2026/11/11/israeli-strikes-hit-tent-camp-as-five-killed-in-gaza?traffic_source=rss",
-   "simhash": "49daf154ac4b4075",
-   "event_key": "fb3f573f7e27b550f10dc29860bb5a5d427eb0fc",
-   "title": "Israeli strikes hit medical complex as nine killed across Gaza",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "across",
-    "complex",
-    "israeli",
-    "killed",
-    "medical",
-    "strikes"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "50c37507d805e6713e721cbdd75cabf51753a456",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/11/donald-trump-pete-hegseth-impeachment-democrats-republicans-arlington-latest-news-updates",
-   "simhash": "c85062b3dab98b59",
-   "event_key": "18feaf54b890f654ff786f3291e9652b0267b2fc",
-   "title": "Democrat Scott Colom to be first Black senator elected in Mississippi since 1874 after narrow win – US politics live",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "democrat",
-    "elected",
-    "mississippi",
-    "narrow",
-    "politics",
-    "senator"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "12466203a25a3a77509acd7119823979464a3988",
-   "url": "https://www.bbc.co.uk/news/articles/ck5ynyw527wdo?at_medium=RSS&at_campaign=rss",
-   "simhash": "8ffeb69389778119",
-   "event_key": "460d4a95f68164692f2413260e8a8db00cb1eb4e",
-   "title": "Nigeria's president launches re-election manifesto but can he regain voters' trust?",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "election",
-    "launches",
-    "manifesto",
-    "nigeria",
-    "president",
-    "regain"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ef93d2e33465090758d2a3b4bebeef78a8748f2a",
-   "url": "https://www.yna.co.kr/view/AKR20261112006600071",
-   "simhash": "06307708288c16e8",
-   "event_key": "339b4730d1f384e7600bf5cefe688c16e906804d",
-   "title": "美, 러 안보협정 숙원 길 터주나…\"우크라전 합의 일환 구상\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "숙원",
-    "안보협정",
-    "우크라전",
-    "일환",
-    "터주나",
-    "합의"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "99d2f3605bb591868893043b75b9f815cfb8467d",
-   "url": "https://www.theguardian.com/environment/2026/nov/11/the-world-we-know-is-over-marshall-islands-president-cop31",
-   "simhash": "24840892d418b412",
-   "event_key": "19f896f6098a5519f37eb56e046599b0f067f1a6",
-   "title": "‘The world we know is over’ without urgent climate action, leaders tell Cop31",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "action",
-    "climate",
-    "leaders",
-    "urgent",
-    "without",
-    "world"
-   ],
-   "sent_at": "2026-11-12T12:29:40+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "8af226d2b9f4a1155c6b9f0f3c6400abefc7038a",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
@@ -11270,6 +10891,380 @@
     "raises"
    ],
    "sent_at": "2026-12-17T11:56:11+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "34127d6aefbdcf025358523c1139dbb0ee710116",
+   "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+   "simhash": "4deddf56ba24cd90",
+   "event_key": "f44052e6ac764f2ef794d380c03a112cae617f0e",
+   "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "launches",
+    "limited",
+    "machines",
+    "preview",
+    "showing",
+    "thinking"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a4e1dcf22e4a372a2d6b930bcd2f5cdfcdf93485",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+   "simhash": "253ad9598600e5c2",
+   "event_key": "1fc68e29f2bceafea36bfc41dbe5e4de64dde5c9",
+   "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "going",
+    "machine",
+    "people",
+    "surveillance",
+    "turning",
+    "viral"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "6b53ca40d4a35832ecc20ba190b91dcedd3f8431",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSak15Rzg3Q09Db0E3b1AycDlFX3VYLUV6ZjBrUXppSlpWWUFKWUplTnJBMDNWOUttRTY4dTZ5NzVDdzhVbGJKamNJVVg0emJTYWlKNEZsZm4zLUxJN1plMVVtb3FNVXc?oc=5",
+   "simhash": "4856862be7280652",
+   "event_key": "9085ccf0013113ba79fa420133088d8d61a07704",
+   "title": "LG전자, 서울대와 피지컬 AI 공동연구센터 구축…로봇 원천기술 확보 나선다",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "공동연구센터",
+    "나선다",
+    "서울대",
+    "원천기술",
+    "전자",
+    "피지컬"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "460b149b75d27da14f141123b6badb428e75deba",
+   "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+   "simhash": "e5873f9b345cfd21",
+   "event_key": "1be54a52a32b5c9adcabb0875f6651b22dc67fa0",
+   "title": "Mistral takes aim at China’s open AI dominance with two new models",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "china",
+    "dominance",
+    "mistral",
+    "models",
+    "open",
+    "takes"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7379159793efdd5e636919084ef9743f2d8035a1",
+   "url": "https://openai.com/index/global-post-election-report",
+   "simhash": "2440587bd039aa81",
+   "event_key": "09504a089aab3dc0960aa6040832821939afa6e6",
+   "title": "Global post-election report",
+   "source": "OpenAI News",
+   "category": "ai",
+   "tokens": [
+    "election",
+    "global",
+    "post",
+    "report"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "628b317f255f80c6f14943e999b607801fb9bfb3",
+   "url": "https://platum.kr/archives/301452?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2595%259c%25ea%25b5%25ad%25c2%25b7%25ed%258e%2598%25eb%25a3%25a8-%25ec%25b0%25bd%25ec%2597%2585-%25ec%25a0%2595%25ec%25b1%2585-%25ea%25b5%2590%25eb%25a5%2598-%25ec%25b2%25ab%25eb%25b0%259c-%25eb%25a6%25ac%25eb%25a7%2588%25ec%2584%259c-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ec%25a0%2595",
+   "simhash": "ac8a44fa500b1202",
+   "event_key": "46b98414a944f98b030c081229c35123a8076c5c",
+   "title": "한국·페루 창업 정책 교류 첫발, 리마서 스타트업 정책교류회",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "리마서",
+    "정책",
+    "정책교류회",
+    "창업",
+    "페루",
+    "한국"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3757a2e5eca86cc7ba8ab6be3a5e75271a169a60",
+   "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+   "simhash": "d9be103be1e58aa9",
+   "event_key": "cdb2bc7113749e471fabde8b7ec93f157857b3a5",
+   "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "academics",
+    "berkeley",
+    "launches",
+    "platform",
+    "professor",
+    "protect"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "fb2bfaa38cf3fef34e3f27c58a02b1f8cf89759c",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UNlJ4V2Z0ZmpaUzI2dXE5ektFQ2Y3V2NsUWFGQTllX1pTYVZ4TVlxOXhpS2lvZmYtUGw1cE5MN0R0a2FSZ1V0cGtybzFCb09JQkRMb1ozVUVjb2NT?oc=5",
+   "simhash": "4109098a2824f589",
+   "event_key": "f7a95abb9ef8e473e17c3bb3869a0b3596f76b1d",
+   "title": "익산 '안녕상점' 400여명 방문…청년창업·대학로 상권 상생 모색",
+   "source": "뉴스핌",
+   "category": "biz",
+   "tokens": [
+    "대학",
+    "방문",
+    "안녕상점",
+    "여명",
+    "익산",
+    "청년창업"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1224b6dd420e92143470191ac6d47c443f9a822e",
+   "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+   "simhash": "f142a640886d7d81",
+   "event_key": "a19b34085f0da98fd6a6e9e8756c2dc11b12d87f",
+   "title": "Pangram Bounty Claimed",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "bounty",
+    "claimed",
+    "pangram"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3951a31fc1eca6310b6b64981ea39b840d0b449e",
+   "url": "https://www.venturesquare.net/1138317/",
+   "simhash": "bd9b0a7c96ed4339",
+   "event_key": "402ece11e4e4168714f449d0143b0fb5b46f1076",
+   "title": "씨엔티테크, 스포츠와 AI·웰니스의 결합에서 찾은 성장 기회…스타트업 15개사 육성 성과 공유",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "결합",
+    "성장",
+    "스포츠",
+    "씨엔티테크",
+    "웰니스",
+    "찾은"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d9f0d2a1183d8f4ea9b8def0d5f34e7157bd0a1d",
+   "url": "https://www.yna.co.kr/view/AKR20261218039000001",
+   "simhash": "d2aa73c85601f694",
+   "event_key": "ff2d7f520b6650eb0c92a325375a057bfe6ac193",
+   "title": "與일각, '국민배당'에 우려…김남국 \"돈으로 민심 얻으려는 정치\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국민배당",
+    "김남국",
+    "돈으로",
+    "얻으려",
+    "우려",
+    "일각"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4fbca0a3aa9ae73d7516b08649db78c5b71619b4",
+   "url": "https://www.khan.co.kr/article/202612181032001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "3161c02adb1d5dd3",
+   "event_key": "a7131e4753c176c5d7eb5433ba99976345a920d5",
+   "title": "이 대통령 지지율 31%, 취임 후 최저…\"총선 때 여당 많이 당선돼야\" 31% \"야당이 많이\" 54%[한국갤럽]",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "당선돼야",
+    "대통령",
+    "지지율",
+    "총선",
+    "최저",
+    "취임"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bb29fcc870e6e9a02983230bc994972265a75794",
+   "url": "https://www.khan.co.kr/article/202612180959011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "c9c519400058622b",
+   "event_key": "ca157516e0e9f739b1d3af37c821a72822750cd0",
+   "title": "“한준호, 직무수행 잘 못할 것” 68%···45%는 “신뢰 얻기 어려울 것”[리얼미터]",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "못할",
+    "신뢰",
+    "어려울",
+    "얻기",
+    "직무수행",
+    "한준호"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bd3f1af04a085f4eb17d1c045639c6ba53bffe35",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899155",
+   "simhash": "03601d1a0a5b9e06",
+   "event_key": "738f0d8bb5174ad2c993225ac15e6adbacbe59c5",
+   "title": "국민의힘 33%·민주당 32%…이재명 정부 출범 후 첫 역전",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "국민의힘",
+    "민주당",
+    "역전",
+    "이재명",
+    "정부",
+    "출범"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7ee3d2f20e11cb24ba30c0ed8dac7f46731190e2",
+   "url": "https://www.yna.co.kr/view/AKR20261217166600001",
+   "simhash": "9a90a95da9c74c47",
+   "event_key": "d1c0476d6a30b538565a77e65dc9107e39341227",
+   "title": "국힘, 서울역서 '曺탄핵 기각 촉구' 원내대책회의",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국힘",
+    "기각",
+    "서울역서",
+    "원내대책회",
+    "촉구"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d20a11af8a52f3b3d8783b3f2053592c0594ca8c",
+   "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+   "simhash": "e40f750e1150e62e",
+   "event_key": "b579ab788e0f56b9fbfc2a8b9a4432fcbe9582df",
+   "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "blame",
+    "commerce",
+    "hearing",
+    "nvidia",
+    "rejects",
+    "secretary"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4552ff23a473a0433d6c62457e84e4af06628894",
+   "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+   "simhash": "80cd52f62488f270",
+   "event_key": "260334c7a663351b53b5ea8175a7bd776d6cedc5",
+   "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "advancing",
+    "condemned",
+    "government",
+    "israel",
+    "plans",
+    "settler"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c960dc5122ce133f9510c052318ebc0737009df5",
+   "url": "https://www.yna.co.kr/view/AKR20261218051700009",
+   "simhash": "42ce0e8410c3a2fe",
+   "event_key": "89f886316ad60d9fd82c0d985ded977b94e49404",
+   "title": "대만 美대표부, '엔비디아 칩 대규모 중국 유입' 본국에 경고",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "대규모",
+    "대만",
+    "대표부",
+    "엔비디아",
+    "유입",
+    "중국"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "fdcaae904c9faabfbafef095f5308ba0713ebdc1",
+   "url": "https://www.yna.co.kr/view/AKR20261218047900083",
+   "simhash": "3791db70adc29711",
+   "event_key": "f46b34f9c7486a5041904cb3a6eccc4744621f7e",
+   "title": "中, EU기업 3곳 보조금 예비조사…무역갈등 속 공정경쟁 제기",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "공정경쟁",
+    "기업",
+    "무역갈등",
+    "보조금",
+    "예비조사",
+    "제기"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "198d87054fee185f52610820d246ecaa764d50da",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+   "simhash": "43f0ca469c8bcc70",
+   "event_key": "cf468a8ec4d38b81d363264fed114e6b19de39de",
+   "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "eight",
+    "hormuz",
+    "iran",
+    "record",
+    "single",
+    "tankers"
+   ],
+   "sent_at": "2026-12-18T10:51:52+09:00",
    "followup_count": 0
   }
  ]
