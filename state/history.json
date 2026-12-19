@@ -1,383 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-18T10:51:52+09:00",
+ "updated_at": "2026-12-19T10:47:52+09:00",
  "entries": [
-  {
-   "url_hash": "8af226d2b9f4a1155c6b9f0f3c6400abefc7038a",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1032505/google-search-ai-mode-gemini-4-hydrogen",
-   "simhash": "452edd399e8dd659",
-   "event_key": "4b207d91b24cbc3bd7b24972e6bd8eb20fa49aec",
-   "title": "Google’s new Gemini model is better at understanding complicated questions",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "better",
-    "complicated",
-    "gemini",
-    "google",
-    "questions",
-    "understanding"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ffe8fad2ae47bb8dd62c33fa3e392bd3db54e353",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlekItNE45ZDRaT0VsMU9RUUNobTh2bTRjQnU3Uk8wZWp3cDdrQVBBQk5xamtUbExoVDRzSlYxdGdwYy1BbktDOHU4NUI0VkhoX2Q0NHU5VWFOTVRBYzA1YW5QeEdRd3c?oc=5",
-   "simhash": "2db6c6b75db6e008",
-   "event_key": "426f12e49252df45e6951a6dcb45a5a681516176",
-   "title": "한일경제연대, AI·반도체 공동개발부터 경제공동체까지…2045년 목표 3단계 로드맵 제시",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "2045",
-    "경제공동체",
-    "공동개발",
-    "로드맵",
-    "목표",
-    "한일경제연대"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4ae3018d7917117088abf7a4ad0208d79ebb66a4",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations",
-   "simhash": "273b973edf451f24",
-   "event_key": "1ee669c5a65d5e17d15824fb26468bbd382ca34b",
-   "title": "AI chatbots are recommending fake retail websites, study finds",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "chatbots",
-    "finds",
-    "recommending",
-    "retail",
-    "study",
-    "websites"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "fd9b6d5ef91cdf937d994e35fa6caadf0cacffe1",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jdWU3YXN5MW52anJNUklKeVFaRHhsMHo5WXg4LVlsM1BGeFdVZTZGVDJTa3JUdklkRkdyYUg4ME0yeEtxcDhmMEVSdTV6ZFpYdElZWERraU9TSmtralZ5LUNubDRJbGptbHMzemdIbmJXU2NlaFhMT9IBeEFVX3lxTE5jdWU3YXN5MW52anJNUklKeVFaRHhsMHo5WXg4LVlsM1BGeFdVZTZGVDJTa3JUdklkRkdyYUg4ME0yeEtxcDhmMEVSdTV6ZFpYdElZWERraU9TSmtralZ5LUNubDRJbGptbHMzemdIbmJXU2NlaFhMTw?oc=5",
-   "simhash": "a4d8029801d87c36",
-   "event_key": "7af25d40174a59db45d8828c37ab1066a2eed5d5",
-   "title": "서울시 자체 생성형 인공지능 서비스, 이용률 19% 그쳐",
-   "source": "뉴시스",
-   "category": "ai",
-   "tokens": [
-    "생성형",
-    "서비스",
-    "서울시",
-    "이용률",
-    "인공지능",
-    "자체"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "fc0f425d4885ad33be2ec480d529b1ec2bbfb9ff",
-   "url": "https://techcrunch.com/2026/11/12/nebius-tests-the-neocloud-playbook-with-40-billion-in-planned-spending/",
-   "simhash": "6f059f38c0316423",
-   "event_key": "6411a55db947cdb123407d20cdc0df3dcc3b3f4d",
-   "title": "Nebius tests the neocloud playbook with $40 billion in planned spending",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "billion",
-    "nebius",
-    "neocloud",
-    "planned",
-    "playbook",
-    "spending"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "eaa3e79e2bc66aec08798107a19bb4ac9b7c0ff4",
-   "url": "https://www.venturesquare.net/1128397/",
-   "simhash": "aed57850ed960efa",
-   "event_key": "a37fa018bcbc65af449f372ed237d853c6c77659",
-   "title": "라이플렉스사이언스, 시리즈 A 70억원 유치…골관절염 RNA 치료제 임상 준비 가속",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "rna",
-    "골관절염",
-    "라이플렉스사이언",
-    "시리즈",
-    "억원",
-    "치료제"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "382b33b65409a20c4dc7d038c7bcfa00eebb3e12",
-   "url": "https://platum.kr/archives/298437?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a7%2580%25ec%2597%25ad%25ec%259c%25bc%25eb%25a1%259c-%25ea%25b0%2584-%25ec%25b0%25bd%25ec%2597%2585-%25ed%2588%25ac%25ec%259e%2590%25ea%25b8%2588%25ec%259d%2580-%25ec%25a7%2580%25ec%2597%25ad%25ec%2597%2590-%25eb%2582%25a8%25ec%259d%2584%25ea%25b9%258c-%25eb%25a7%25a4%25ec%25b6%259c-%25ec%2597%25b0%25ea%25b3%2584",
-   "simhash": "4014d8ae221ba0b8",
-   "event_key": "623d776ff820f59b698f323477c81f04d57e5d9f",
-   "title": "지역으로 간 창업 투자금은 지역에 남을까, 매출 연계·프로젝트 투자 제도화 과제",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "남을까",
-    "매출",
-    "연계",
-    "제도화",
-    "투자금",
-    "프로젝트"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c188bc0e22913fbf9e301dfe248fb241dcae9047",
-   "url": "https://techcrunch.com/2026/11/10/after-challenging-googles-android-with-cyanogen-its-co-founder-takes-aim-at-windows-for-ai-era/",
-   "simhash": "66a7fa96e21c7738",
-   "event_key": "9266d76b1a5105fb5ff259f82f4a2679b8896f7a",
-   "title": "After challenging Google’s Android with Cyanogen, its co-founder takes aim at Windows for AI era",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "android",
-    "challenging",
-    "cyanogen",
-    "founder",
-    "google",
-    "windows"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ff3849e441cd5f379b96cca91ccf09fe8986f1ea",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJZ2s2ZVlVUGFFVlR6LU1PbGFVS2dDLW83bjBNTXVqcDQ3M3ZCdkwxM1Q2bFdsT01YbXlCOGZtQ0pYNnM0Zjh6RE93cjZ6ZFRTTUQwY3pHVllJWk4xdndRYzIyQTB3dw?oc=5",
-   "simhash": "91a34c9c31ec21bb",
-   "event_key": "84614634c8fd433b73128fcdfb40df98ca42adbe",
-   "title": "강남구, 중장년 AI 전문가 양성…소상공인 매출 증대·창업 성과",
-   "source": "강남포스트",
-   "category": "biz",
-   "tokens": [
-    "강남구",
-    "매출",
-    "양성",
-    "전문",
-    "중장년",
-    "증대"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f101ffad2bb3a11309d8d81bf89cac5b5f4011f0",
-   "url": "https://ipo.anthropic.com/us/",
-   "simhash": "349457344060a080",
-   "event_key": "3e799552bb6e7c4a956540dd6b09e50b6f6c5afa",
-   "title": "Anthropic IPO",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "anthropic",
-    "ipo"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "193093b9f9807ed525128c33659aa5fdd49a90d6",
-   "url": "https://www.yna.co.kr/view/AKR20261113073900001",
-   "simhash": "37ea4e01de994714",
-   "event_key": "dcef7c0f9df46ba37a3f9e769afda6517251a02a",
-   "title": "與, 국힘 장외투쟁에 \"민생 배임\"…한병도 \"달나라 말고 국회로\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국힘",
-    "달나라",
-    "민생",
-    "배임",
-    "장외투쟁",
-    "한병"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4aba61de25e923ec8c8a1e63aeb8e7f85f2184f0",
-   "url": "https://www.yna.co.kr/view/AKR20261113043600001",
-   "simhash": "7fd4758bef7d993d",
-   "event_key": "fd61f525fd0277376a585682e92d5e076eaba22d",
-   "title": "정점식 \"與 종부세 반란쇼 4일 천하…'14억' 요구했다 꼬리내려\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "꼬리내려",
-    "반란쇼",
-    "요구",
-    "정점식",
-    "종부세",
-    "천하"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "cec3d2c28c759e538c5ba8c7598c0a99f76298b3",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008844641",
-   "simhash": "577d46e23ffb6be6",
-   "event_key": "b2e42d3e2c6840910ab415a18ebcb5625094397a",
-   "title": "국민의힘 \"이용철은 '탈옥 맞춤형', 절대 장관해선 안 돼\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "국민의힘",
-    "맞춤형",
-    "이용철",
-    "장관해선",
-    "절대",
-    "탈옥"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1a56cafeec4916b52af1195ba74fe8d06c71ee1f",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008844531",
-   "simhash": "e649860d0b4beeb7",
-   "event_key": "7c4f390f12dff6384d2db2bddc49dbe938329f16",
-   "title": "정점식 \"허수아비 '명픽' 김민석 대표 신세 처량\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "김민석",
-    "대표",
-    "명픽",
-    "신세",
-    "정점식",
-    "허수아비"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "28e7870de0a4065a46966ff7d6c2e27d992f71ff",
-   "url": "https://www.khan.co.kr/article/202611130844001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "14e5a50fcf1e0028",
-   "event_key": "47f8807ca61668ec1fef4608eac0c2f5480e23e1",
-   "title": "나경원 “김승원 법무부 장관 됐으면 사건 암장···이용철 철회하라”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "김승원",
-    "나경원",
-    "됐으면",
-    "법무부",
-    "이용철",
-    "철회하라"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c1a5614e92cdc98357685b2c2c3646f93144e09e",
-   "url": "https://www.bbc.co.uk/news/articles/ckn80j9jv3jxo?at_medium=RSS&at_campaign=rss",
-   "simhash": "3c3e501647e9a2b3",
-   "event_key": "9d34bc53fe2b9579b30943615bb30af566e2a517",
-   "title": "Zelensky welcomes US bringing Europe into Russia-Ukraine peace talks",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "bringing",
-    "europe",
-    "russia",
-    "ukraine",
-    "welcomes",
-    "zelensky"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "63a35e964e0e72fd02f0f586127e616b27dd0266",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/12/mississippi-scott-colom-ukraine-donald-trump",
-   "simhash": "06fdf183e69c963d",
-   "event_key": "ff6f56e6dd4cdd2db25fb595c1bb71cb47dfce11",
-   "title": "Chris Van Hollen says he will run for Senate majority leader, challenging fellow Democrat Chuck Schumer – live",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "challenging",
-    "democrat",
-    "hollen",
-    "majority",
-    "schumer",
-    "senate"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "64644a3809e9cce0947a0f509a9ae66a6c46b08c",
-   "url": "https://www.aljazeera.com/news/2026/11/13/albanias-pm-says-2027-nato-summit-will-not-be-held-in-tirana?traffic_source=rss",
-   "simhash": "6e8b0400a02acfc8",
-   "event_key": "87a968175278897040e3c3e82b0566fa418efa8a",
-   "title": "Albania’s PM says 2027 NATO summit will not be held in Tirana",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "2027",
-    "albania",
-    "held",
-    "nato",
-    "summit",
-    "tirana"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "60a0b3ceaed774f98b2e601629a5153f641b2380",
-   "url": "https://www.theguardian.com/world/2026/nov/12/vladimir-putin-russia-target-foreign-troops-ukraine-elon-musk-starlink",
-   "simhash": "e832c0d9bc3f66e8",
-   "event_key": "57248706ff9b8112118533a3fa2f4a282d123f43",
-   "title": "Putin takes hard line in US talks as Ukraine says Starlink disrupted again",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "disrupted",
-    "putin",
-    "starlink",
-    "takes",
-    "talks",
-    "ukraine"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4e0288e65d84ec6dc460a4b9f3ff468da468fcec",
-   "url": "https://www.bbc.co.uk/news/articles/ckzd9p7e4eqeo?at_medium=RSS&at_campaign=rss",
-   "simhash": "a4ecf1550ccbd26d",
-   "event_key": "6eda294478ccbec32358b52c8ad24e64fe862521",
-   "title": "Israeli strike on Gaza hospital kills six Palestinians, health ministry says",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "health",
-    "hospital",
-    "israeli",
-    "ministry",
-    "palestinians",
-    "strike"
-   ],
-   "sent_at": "2026-11-13T12:02:23+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "38741df50e34ad2460eb78bac0180c24c6f90114",
    "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
@@ -11265,6 +10889,383 @@
     "tankers"
    ],
    "sent_at": "2026-12-18T10:51:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9b06f1bdb3664adae3759e0115f8fe80d901e3cf",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+   "simhash": "4cb61d5058112535",
+   "event_key": "0013f1a0dc09b7eaca1cbdbc63c9eee7b00494ca",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "chatgpt",
+    "control",
+    "skydive",
+    "voice",
+    "windows"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3b7112032653616ada408d4c2275c2d81a27b56c",
+   "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+   "simhash": "b6785ddf432b4413",
+   "event_key": "27eba9924ac4e1380483f3c4be502802983fe29f",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "acceleration",
+    "anthropic",
+    "betting",
+    "development",
+    "street",
+    "wants"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ca7c1159371735220f9688db3884171cfcca6910",
+   "url": "https://www.etnews.com/20261219000005",
+   "simhash": "d8c2a8c3e75454d0",
+   "event_key": "122e9268e8ca98a4332a5078fd10b81266af1cc6",
+   "title": "AI 모델 개방성·시장 집중도 '역U자형 관계'…韓 AI 기업, 생태계 선점 경쟁",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "개방성",
+    "모델",
+    "생태계",
+    "시장",
+    "자형",
+    "집중"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "84bb7281ccb4df28ee2161ba7930f7b8fef687e5",
+   "url": "https://www.etnews.com/20261219000004",
+   "simhash": "6b514502fb09b24a",
+   "event_key": "3e8cbf651b199c92ece694b892263ffacfe6817a",
+   "title": "[무엇이든 리뷰] '갈아타영' 할 만해? 닷츠에 물어보니…올리브영 vs 무신사",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "갈아타영",
+    "닷츠",
+    "만해",
+    "무신사",
+    "물어보니",
+    "올리브영"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d714817ae2f94085971ba95ef7d49af2b4c27843",
+   "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+   "simhash": "a48818a054452445",
+   "event_key": "a70769c7662bdb18ec745cd7cf4a5d7d9d57676d",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "adds",
+    "chat",
+    "chatgpt",
+    "live",
+    "openai",
+    "video"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "47d42b23ee021ac03b07b9d33fa802bd8f696f5d",
+   "url": "https://platum.kr/archives/301568?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258a%25a4%25ed%258f%25ac%25ec%25b8%25a0-%25ec%2584%25a0%25ec%25bc%2580%25ec%2596%25b4-%25eb%25b8%258c%25eb%259e%259c%25eb%2593%259c-%25ec%258d%25b8%25eb%25a8%25b8%25ed%2599%2580%25eb%25a6%25ad-%25ec%259a%25b4%25ec%2598%2581%25ec%2582%25ac-%25ec%258d%25b8%25eb%25a8%25b8%25ec%259c%25a0%25eb%258b%2588%25eb%25b2%2584",
+   "simhash": "9232a24736ece285",
+   "event_key": "34e05cd450998e3fb20a9784ed44d07604188f8f",
+   "title": "스포츠 선케어 브랜드 ‘썸머홀릭’ 운영사 썸머유니버스, 씨엔티테크서 투자 유치",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "브랜드",
+    "선케어",
+    "스포츠",
+    "썸머유니버스",
+    "썸머홀릭",
+    "씨엔티테크서"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "05d1211086e2e6b62a1c79d4f709c1a40c93eddf",
+   "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+   "simhash": "112cda4b8f06adb1",
+   "event_key": "d1ea2b8fbfc52eaa9d550cbfd86b4256456d0614",
+   "title": "How Higgsfield built a fast-growing business around AI video",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "around",
+    "built",
+    "business",
+    "growing",
+    "higgsfield",
+    "video"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "46fdfa5fb9b2977fb1c8aadde3a86203007b059c",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBpb3gyUUtkdkp6NmRlTDFQd3VXX3J3T21SRkxjZnpBQlVvajJ2cURYTDhhQzJTVHhoQ0JJZlpJOUNnSlY1a3Q3aw?oc=5",
+   "simhash": "9c81ba7a703e99bd",
+   "event_key": "ece747d7630edb4271d646a7f590edbb53606c3d",
+   "title": "스타트업 800곳이 거쳐 간 공간, 창업자들이 가져간 것",
+   "source": "플래텀(Platum)",
+   "category": "biz",
+   "tokens": [
+    "가져간",
+    "거쳐",
+    "곳이",
+    "공간",
+    "창업자들"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "0aac0c93d4c43cad08d7d467c85a8f34238b3efd",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "simhash": "1cfd56ae28504840",
+   "event_key": "7eecc6c62b40e31079ac7fc2a48b009f23545b73",
+   "title": "Three bugs in Anthropic's verified Rattle parser",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "anthropic",
+    "bugs",
+    "parser",
+    "rattle",
+    "three",
+    "verified"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4eec88c758ebb0d5234bf0811125e0677ca28d44",
+   "url": "https://www.venturesquare.net/1138533/",
+   "simhash": "759c5836eb30be7b",
+   "event_key": "662622cf54bbcbecd42084caf2e542ab1c26a942",
+   "title": "오지큐 투자 분쟁, 5년 만에 한고비 넘었다…창업자 개인책임의 사각지대는 여전히 남아",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "개인책임",
+    "넘었다",
+    "사각지대",
+    "오지큐",
+    "창업자",
+    "한고비"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "acca99d8f7a207294d467f51642ebe8f891a39b4",
+   "url": "https://www.khan.co.kr/article/202612190801001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "a0d542cfcd890570",
+   "event_key": "1ced4953de34e680a71bce1b95a7a3f3f8bf4a44",
+   "title": "임웅순 외교장관 입에 착 붙은 ‘미·북 대화’ 왜?···“말에 생각 담겨” 지적도[반도 앨리스]",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "대화",
+    "말에",
+    "붙은",
+    "외교장관",
+    "임웅순",
+    "입에"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1f4ca938e8cff95a9b33c8374a673a62731194c3",
+   "url": "https://www.khan.co.kr/article/202612190752001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "1526d7125b431883",
+   "event_key": "3185ac12d24e589da457b4ec051ef5f62f7b017d",
+   "title": "잇따라 친이계 만나는 MB, 이번엔 “대한민국 위기···지금은 싸울 때, 이재명 정부에 맞서 총공격” 주문",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "대한민국",
+    "이번엔",
+    "이재명",
+    "잇따라",
+    "총공격",
+    "친이계"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "fd572b6ae4c26267e29e27c822a88ed282c6cec2",
+   "url": "https://www.yna.co.kr/view/AKR20261219029900001",
+   "simhash": "07b25c3ecec92235",
+   "event_key": "f9814eaff271938a48be26362e04c275d667a366",
+   "title": "李대통령, 강금실 국정원장·홍익표 통일장관 임명안 재가",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "강금실",
+    "국정원장",
+    "임명안",
+    "재가",
+    "통일장관",
+    "홍익표"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3fbafa12cc2590f70813f81c1186fb10b479dcf8",
+   "url": "https://www.yna.co.kr/view/AKR20261218177800002",
+   "simhash": "60c22fd8e23c7e02",
+   "event_key": "c31d2667f07687a6024d056d317b625d34f7ee4f",
+   "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "경제",
+    "금융안정",
+    "점검",
+    "정부",
+    "한은"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "246667483b0b35bb65cd53de2f192262b71e23d7",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900543",
+   "simhash": "c42da0a2125c1460",
+   "event_key": "a2ef2920eef50c90bfc8cadd5aa9b59a10349c21",
+   "title": "북, 노동당 전원회의 확대회의 어제 소집…새해 국정방향 토의",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "국정방향",
+    "노동당",
+    "새해",
+    "소집",
+    "전원회",
+    "확대회"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e3f5da5b9cb143a2f4369bf8228d0a9445273994",
+   "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss",
+   "simhash": "26ae2a1890029ca9",
+   "event_key": "2721d9719b1710c603cf384b6fa5fa4bd27d7c21",
+   "title": "US government to extend Trump tariff refunds to small importers",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "extend",
+    "government",
+    "importers",
+    "refunds",
+    "tariff",
+    "trump"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2d2a1d8b0acb50721740c2a4c8a0dc0465d949d2",
+   "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm",
+   "simhash": "2524767bd9fb769b",
+   "event_key": "04c780f01f6826ac458312b52eeabe60c3c85a7c",
+   "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+   "source": "NPR",
+   "category": "world",
+   "tokens": [
+    "activists",
+    "countries",
+    "european",
+    "generation",
+    "italy",
+    "pushes"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b004bd604a83b8753189f95deef9a4b2ad3f1156",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss",
+   "simhash": "c614f81af93e1ac9",
+   "event_key": "be42421c71dbdf508b542e23262c7419e43eab8a",
+   "title": "Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "dismantle",
+    "eisenkot",
+    "hamas",
+    "israeli",
+    "stay",
+    "troops"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b0b163678ef72957d59ab5711264b0535df09df1",
+   "url": "https://www.yna.co.kr/view/AKR20261219028100071",
+   "simhash": "c40b8a193471ab82",
+   "event_key": "a333b520f643e619b1e1fa75163f2ee1e9a9ff19",
+   "title": "트럼프, 미중 무역휴전 연장 여부에 \"中에 몇가지 요구한 상태\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "몇가지",
+    "무역휴전",
+    "미중",
+    "여부",
+    "연장",
+    "요구한"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "090541fb29d6352410d99aba57bf32d5d2709dde",
+   "url": "https://www.yna.co.kr/view/AKR20261219008951072",
+   "simhash": "8a75e1d490d040ea",
+   "event_key": "30f9548e81d84732aa27887ced60c2fbe0f6bf20",
+   "title": "뉴욕증시, AI 불안 완화에 사흘째 상승…나스닥 1.9%↑(종합)",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "나스닥",
+    "뉴욕증시",
+    "불안",
+    "사흘째",
+    "상승",
+    "완화"
+   ],
+   "sent_at": "2026-12-19T10:47:52+09:00",
    "followup_count": 0
   }
  ]
