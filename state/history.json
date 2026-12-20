@@ -1,385 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-19T10:47:52+09:00",
+ "updated_at": "2026-12-20T10:33:23+09:00",
  "entries": [
-  {
-   "url_hash": "38741df50e34ad2460eb78bac0180c24c6f90114",
-   "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation/",
-   "simhash": "e6a65ddb14dc20a0",
-   "event_key": "bb8c338fa7367c2e9f784db15a00b7360828ea01",
-   "title": "AI agent startup LangChain hits $3B valuation",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "agent",
-    "hits",
-    "langchain",
-    "startup",
-    "valuation"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d450ad1a277fe53068f0637b6187b4e1534040c3",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1033425/openai-chatgpt-wallet",
-   "simhash": "970533dd55965955",
-   "event_key": "13ae1d4f3e921e0c575dc46ea843d3c3c9daf5ab",
-   "title": "ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "agents",
-    "chatgpt",
-    "lets",
-    "openai",
-    "purchases",
-    "wallet"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4c230fa874825ecc7991e2ccf980ddba135fd9ea",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0X2NZZ3hDbG1pN0pRalctaHlvNFpIR2xuWUg3elFNNFZXcXNKWC1WYnRMNmVIRlJGZWlxVkdYT1JXMEZHMHotNmM2djVTNTdCdkZN0gFYQVVfeXFMTW51LU9Ycy1qVEt4Vk05Sm00UDBUMVl1R2ZleHhWei00WGZHbXg2OF84MTR5LWltV2RiRFZaUnN2V3JURW5WdV8tN0tyZno4MmRVUTNHeFhVVw?oc=5",
-   "simhash": "c290557ce8ccc226",
-   "event_key": "1d4f4c49be10d255b720ab6f135ca4600d968d53",
-   "title": "오픈AI, AI 에이전트용 '챗GPT 월렛' 공개…카드 3사와 맞손",
-   "source": "SBS Biz",
-   "category": "ai",
-   "tokens": [
-    "gpt",
-    "공개",
-    "에이전트용",
-    "오픈",
-    "월렛",
-    "카드"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1bd099ba94a316570fd9f695e3ab841e81675d53",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1032518/claude-duet-ai-agent-hands-on",
-   "simhash": "c85db80b433a07eb",
-   "event_key": "f995a938b6d4e1155076992fe8e73e2418bf4f06",
-   "title": "Claude’s Duet agent is a little neurotic and surprisingly helpful",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "agent",
-    "claude",
-    "helpful",
-    "little",
-    "neurotic",
-    "surprisingly"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f17748102e2c4282790684de95422a1224afa0cf",
-   "url": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/",
-   "simhash": "258f959f94b5b2b9",
-   "event_key": "b058c879c076c9fda01a51e96e9fbbb0a27f0cb7",
-   "title": "Export-banned Nvidia chips are behind China’s most powerful AI models — uh-oh, Jensen!",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "banned",
-    "behind",
-    "export",
-    "models",
-    "nvidia",
-    "powerful"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1a11c711bc1e6a844964c0093f5d4369494a0264",
-   "url": "https://platum.kr/archives/298546?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25af%25b8%25ec%2589%2590%25eb%25a6%25b0%25c2%25b7%25eb%2584%25a4%25ec%258a%25ac%25eb%25a0%2588%25ea%25b0%2580-%25ec%25a7%2581%25ec%25a0%2591-%25eb%25b0%259d%25ed%259e%258c-%25ea%25b8%25b0%25ec%2588%25a0-%25ec%2588%2598%25ec%259a%2594-%25ed%258c%2590%25ea%25b5%2590%25ec%2584%259c-%25ea%25b5%25ad%25eb%2582%25b4",
-   "simhash": "60163cd21e267029",
-   "event_key": "e73ca187e1ee8a42edea258ebf77c4470c01cd33",
-   "title": "미쉐린·네슬레가 직접 밝힌 기술 수요, 판교서 국내 스타트업과 일대일 매칭",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "네슬레",
-    "미쉐린",
-    "밝힌",
-    "일대일",
-    "직접",
-    "판교서"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2a5898f9755db88bf8e8d16665113a9317625967",
-   "url": "https://platum.kr/archives/298542?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b5%25ad%25eb%2582%25b4-%25ed%2585%258c%25ed%2581%25ac-%25ed%2588%25ac%25ec%259e%2590-4%25eb%2585%2584-%25eb%25a7%258c%25ec%2597%2590-%25eb%25b0%2598%25eb%2593%25b1-%25eb%258a%2598%25ec%2596%25b4%25eb%2582%259c-%25eb%258f%2588-%25ec%25a0%2588%25eb%25b0%2598-%25eb%2584%2598%25ea%25b2%258c-%25eb%2591%2590",
-   "simhash": "40011072c82b0feb",
-   "event_key": "66c86bed90d1e34464984ce24e58b2acabfcba75",
-   "title": "국내 테크 투자 4년 만에 반등, 늘어난 돈 절반 넘게 두나무 한 건에",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "국내",
-    "늘어난",
-    "두나무",
-    "만에",
-    "반등",
-    "테크"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d3c21aad125298df1a69f9d3e9e2bfcd385aef1a",
-   "url": "https://techcrunch.com/2026/11/12/nectar-launches-an-ai-agent-to-automate-creator-discovery-and-outreach-for-brands/",
-   "simhash": "ef1d784494b88628",
-   "event_key": "d5fba4c4c7e65788a20ef82984e1bc5ba87e67a7",
-   "title": "Nectar launches an AI agent to automate creator discovery and outreach for brands",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "automate",
-    "creator",
-    "discovery",
-    "launches",
-    "nectar",
-    "outreach"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "acb0341d3ee068e922de91b81be8798753c8fcfb",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzNHRQa3hwZWZqa0g5cllNOVdQN3dpVjcyZUdkVUZGUUNJTVJlaEYxa3Faa0pucFpZbHFyY1F0V3UwTFA4OFNsNnVwNC0xUklGWTd3aThtdXBsc216eU5fN2xtTURSZmw0djRvTw?oc=5",
-   "simhash": "404315b0260f5b9b",
-   "event_key": "3d2874bc0a081251357576b9d59caa34628ad77f",
-   "title": "가톨릭관동대 평생교육 앵커사업단 소상공인 대상 '강원도 자원 활용 창업 교육과정' 마무리.. '교육 후에도 창업/사업화 지원 이어가'",
-   "source": "베리타스알파",
-   "category": "biz",
-   "tokens": [
-    "가톨릭관동대",
-    "교육과정",
-    "마무리",
-    "사업화",
-    "앵커사업단",
-    "평생교육"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "19ab3bb9ecb707c174ed49b66c806abe9f665cf7",
-   "url": "https://www.reddit.com/r/Entrepreneur/comments/1xveuin/trying_to_scale_past_1_million_in_revenue/",
-   "simhash": "2b199cf32e0446d3",
-   "event_key": "e4a51ebc87b26f0446463296684da63a9faf27ed",
-   "title": "Trying to Scale Past 1 Million in Revenue - Physical Product Marketing/Branding",
-   "source": "r/Entrepreneur",
-   "category": "biz",
-   "tokens": [
-    "branding",
-    "marketing",
-    "million",
-    "physical",
-    "product",
-    "revenue"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d359bd9567b995f95ef6afc55d8b58b68ed60c8f",
-   "url": "https://www.khan.co.kr/article/202611140852001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "4a4709e4c0a0fb17",
-   "event_key": "b4c1798475b4cf5f8a197ddd8adc15bbaf5ca5d5",
-   "title": "국힘, 부산서 ‘조작기소 특검법’ 규탄 장외 집회",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "국힘",
-    "규탄",
-    "부산서",
-    "장외",
-    "조작기소",
-    "특검법"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2bfe81b4c21bea38b3e07c7537c36132ee6074a1",
-   "url": "https://www.khan.co.kr/article/202611140759001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "5ee03ef0ffb30fa7",
-   "event_key": "5f0c636188bb491ef728746516c4a46d05b4711d",
-   "title": "조현 “한반도 문제 건설적 역할 당부” 왕이 “한반도 정책 변함 없어”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "건설적",
-    "당부",
-    "문제",
-    "역할",
-    "조현",
-    "한반"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8c069f0690c1eb3dc3bb72d4dd7044aebd79676a",
-   "url": "https://www.yna.co.kr/view/AKR20261114027400001",
-   "simhash": "7e4b3004898078c4",
-   "event_key": "1112eaf107128299e3ef56d5461e5de9f00d7e7c",
-   "title": "국힘, '신천지 이어 통일교 의혹' 與에 \"특검해야\" 압박",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국힘",
-    "신천지",
-    "의혹",
-    "이어",
-    "통일교",
-    "특검해야"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3a1b4a38d6851588c85a6846dee833a02224c27c",
-   "url": "https://www.yna.co.kr/view/AKR20261114025700001",
-   "simhash": "e468a4102bb1a456",
-   "event_key": "d4a8dcf48dba27c9a0fef0eabed07ce6cd13c3a2",
-   "title": "野 \"백지화해야\"·與 \"뒤로는 증액요구\"…미래기금 공방",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "공방",
-    "뒤로",
-    "미래기금",
-    "백지화해야",
-    "증액요구"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "04760a013577226431836b1ee0fa7ef86dedbd93",
-   "url": "https://www.mk.co.kr/news/world/12208786",
-   "simhash": "8736b9a575e03bbb",
-   "event_key": "a8b3aa7a74fa1a81cc17c8cb1819d293a47fd955",
-   "title": "시진핑 만나는 트럼프, ‘젠슨 황 中 스파이 의심 여성 불륜’ 얘기 꺼낼까",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "꺼낼까",
-    "만나",
-    "스파",
-    "시진핑",
-    "젠슨",
-    "트럼프"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2c0044e055da5e8c005b8b58b50cba0e4829211b",
-   "url": "https://www.yna.co.kr/view/AKR20261114024600009",
-   "simhash": "07a79d3aa503aa90",
-   "event_key": "371df09fe4471a33bf3660ef1ccfcf38a8cae109",
-   "title": "美, 19일 미중러 정상회담 발표…\"트럼프-김정은 회담예정 없어\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "김정",
-    "미중러",
-    "발표",
-    "정상회담",
-    "트럼프",
-    "회담예정"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0f120398802908397cf7125807c52df069267212",
-   "url": "https://www.yna.co.kr/view/AKR20261114021100009",
-   "simhash": "691c8701dd02f041",
-   "event_key": "65bff01b6f942ef20bb4687094054ccb684ffc1f",
-   "title": "역주행하는 푸틴…美에 '나토 동진 중단' 강경론 다시 제기",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "강경론",
-    "나토",
-    "동진",
-    "역주행하",
-    "중단",
-    "푸틴"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "e22f317f72670b336e50c83544f87b48614deef0",
-   "url": "https://www.aljazeera.com/features/2026/11/14/wakhan-corridor-afghanistan-china-taliban?traffic_source=rss",
-   "simhash": "30a4999d418bb260",
-   "event_key": "e60271803f4d229e39bc38165ac606b4209e2533",
-   "title": "Afghanistan’s new road to China ends at a closed border",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "afghanistan",
-    "border",
-    "china",
-    "closed",
-    "ends",
-    "road"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "48885184135a30eb5e91f7f33a503322c0d39bb1",
-   "url": "https://www.bbc.co.uk/news/articles/cqvg2d1eg7zro?at_medium=RSS&at_campaign=rss",
-   "simhash": "7f54c0e1a192bc3d",
-   "event_key": "1c5b1383898fc84fd7ec85dbaaed8d1443c7e24f",
-   "title": "Nvidia scandal fallout widens as Trump's treasury secretary blames cabinet colleague",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "cabinet",
-    "colleague",
-    "fallout",
-    "scandal",
-    "secretary",
-    "treasury"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5fd703b33be907a74b496d2b0dab595fdc9aacce",
-   "url": "https://www.bbc.co.uk/news/articles/cmlydy0xw45wo?at_medium=RSS&at_campaign=rss",
-   "simhash": "83dfc8db0d3c4703",
-   "event_key": "c985405075d46d344fbc185dafeb2165f0f28c08",
-   "title": "Arrested generals and a threatened VP: President's son fuels Ugandan succession fever",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "arrested",
-    "generals",
-    "president",
-    "succession",
-    "threatened",
-    "ugandan"
-   ],
-   "sent_at": "2026-11-14T11:48:46+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "dee319e724d7fd07de9b243e1e2926f3ccf827a3",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4bUhlY2tFaXYwTy02WHA2TTdscVpaeWFsUlR5NDczWDZWLU1ySGpUX0dSOUJCcndTOHNOVHJ5cUNDbElVUmUtQTBBeHpSZGxKV0NndWNCc21waUtWX1NQeUpSaUxRWkxzOW1mOWpLc27SAXRBVV95cUxNbjdWYU4tcGhaNzV6TUpHa2RwaTloRUFhZHpULWpyZ29nX2pxYkJ0VFpabGNNRDUtX19qV3NpZUJuWmtQWEFEY3lROTR5UlpydTFUZVhDaDNybHdtc2hmWUN1MjhIamdGUXZvUEQydi1DZ2xqaQ?oc=5",
@@ -11266,6 +10888,378 @@
     "완화"
    ],
    "sent_at": "2026-12-19T10:47:52+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a0810aa18a74df2c7cdf1e705a3597a885c71d03",
+   "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "simhash": "4528720667ba927d",
+   "event_key": "5e8538583a5ffd77742df39a3554a49be8535651",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "anthropic",
+    "competitors",
+    "kneecap",
+    "research",
+    "restricting",
+    "safety"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e0308b7202dbdeed7b5326ad6df50f712c6ef4d2",
+   "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "simhash": "14a6302672d34e0a",
+   "event_key": "ac15e078873eb58ed5c3f88f5b8b78bb67edd2f9",
+   "title": "The year AI got better, and the backlash got worse",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "backlash",
+    "better",
+    "got",
+    "worse",
+    "year"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f49fde7a5aa2572f18c22eae4f90ccd60d93de07",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOGpfR21vbkt3R2UwbmdvZWNJX3BrRlAtTkJYdGQ5SG84aVVJUzRyNTJmZHRoVnNEYkNDN1RudURaUkR3eDItd0xPalhGWlhTRE1JNmZUd3Fpel9vZ3lLOXU4Y2IwRW1DYlFvTmJRRmc2akFBYmtSeTJZS19UX1oyVQ?oc=5",
+   "simhash": "559e1b982a7b51e1",
+   "event_key": "9e47677e19a4f2dbacdd7355f9e8ace1164f9f0f",
+   "title": "美, 중국 유출 AI 반도체 작동 차단 추진…GPU 사용까지 통제",
+   "source": "이데일리",
+   "category": "ai",
+   "tokens": [
+    "gpu",
+    "유출",
+    "작동",
+    "중국",
+    "차단",
+    "추진"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "db3842156396b615935ce90f60e7d6544cbf441d",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "simhash": "cf9cdb5d0a90b51b",
+   "event_key": "6d9234bc1925f138942bb66fcb91ec50fbddb4a3",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "confused",
+    "controllers",
+    "frustrated",
+    "leaving",
+    "rollout",
+    "whistleblower"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "99ad4abf79b03e5150d3fe37edb3ee17c4fb2e4e",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vQmZxMHphcW9QMUtfY2xsTnp2VnE2QWl0SXlfZ0FMaDNFbkdpcUs4cm5mSjU0RnIzc2RXNXI0T19ONW5ZTGFBb1c1c0NDNlc4RGZPbzhR?oc=5",
+   "simhash": "f32466893470ce61",
+   "event_key": "bdbbe7ea3900252dc1a3cf844d87044f19a0cd54",
+   "title": "단일 표준 없는 AI 에이전트 결제…美 빅테크 '생태계 묶기' 가속",
+   "source": "지디넷코리아",
+   "category": "ai",
+   "tokens": [
+    "단일",
+    "빅테크",
+    "생태계",
+    "없는",
+    "에이전트",
+    "표준"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "14448aeb15d00b0d771904664b7e2844a8cca3ff",
+   "url": "https://platum.kr/archives/301653?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25a0%259c%25ec%25a3%25bc-%25ec%25a7%2580%25ec%2597%25ad%25ec%2584%25b1%25ec%259e%25a5%25ed%258e%2580%25eb%2593%259c-%25eb%25af%25bc%25ea%25b0%2584%25ec%25b6%259c%25ec%259e%2590-%25ec%25b1%2584%25ec%259a%25b4-%25eb%2582%25a0-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-7%25ea%25b3%25b3-ir%25c2%25b7",
+   "simhash": "487825e13d87962e",
+   "event_key": "0b863366386d772433cf54f36f5c6755fb9fc209",
+   "title": "제주 지역성장펀드 민간출자 채운 날, 스타트업 7곳 IR·투자 상담",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "민간출자",
+    "상담",
+    "제주",
+    "지역성장펀드",
+    "채운"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f58da00e1c9f644da7c08313793464a1b32e971e",
+   "url": "https://platum.kr/archives/301586?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%258b%25a0%25eb%25b0%259c-%25ec%25a0%259c%25ec%25a1%25b0-ai-%25ed%2581%25ac%25eb%25a6%25ac%25ec%258a%25a4%25ed%258b%25b4%25ec%25bb%25b4%25ed%258d%25bc%25eb%258b%2588-150%25ec%2596%25b5-%25ec%259b%2590-%25ec%258b%259c%25eb%25a6%25ac%25ec%25a6%2588b-%25ec%259c%25a0%25ec%25b9%2598%25eb%259d%25bc",
+   "simhash": "01a2e272ba746367",
+   "event_key": "3c7f9926060b112c62a88581b1f2afe5098cb407",
+   "title": "신발 제조 AI 크리스틴컴퍼니, 150억 원 시리즈B 유치…라쿠텐 캐피탈 주도",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "라쿠텐",
+    "시리즈",
+    "신발",
+    "제조",
+    "캐피탈",
+    "크리스틴컴퍼니"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "53537fa6c018f7603bc755d1fe38d86a931833f6",
+   "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
+   "simhash": "3f79065b54147708",
+   "event_key": "2dd8fe2a70f58aa97cafce005660b06d43554961",
+   "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "austin",
+    "calendar",
+    "disrupt",
+    "event",
+    "features",
+    "techcrunch"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e294c856b57eed5961efd51829aed687d9ac497c",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Jdnd1bXpNVjJTREpQTG04SVVoRVFQenRFZXJyZjZmRWk2NWFFdHZFYnp1aU5Md05ZWnhJVFp4dmZBaFg1eldkV0oxQVFyNF9zY0d4YVBiWExOR09YUGpZdkpuYzBGWS1RUENtMFp3WFVVa1NHYkRiQVpXRQ?oc=5",
+   "simhash": "36b76e34c3e1b69e",
+   "event_key": "7988c579f4394902197ec93cb32b620e0f868981",
+   "title": "재기 소상공인을 위한 폐업부담 완화부터 재창업 지원까지 ··· 2025년 희망리턴패키지 추가 공고",
+   "source": "서울Pn",
+   "category": "biz",
+   "tokens": [
+    "2025",
+    "위한",
+    "재기",
+    "재창업",
+    "폐업부담",
+    "희망리턴패키지"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7bbd39d1de256f50c2e662214d4cebb004ed7b7c",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "simhash": "409b38ec1c999fc9",
+   "event_key": "35b597bea74fddd1b049c7f4e183d4aecf2f4a36",
+   "title": "Don't pay Claude API rates",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "api",
+    "claude",
+    "don",
+    "pay",
+    "rates"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "338863d5a25a5bae012bf210fcadef06266824c5",
+   "url": "https://www.yna.co.kr/view/AKR20261219058700001",
+   "simhash": "f487741c8fdf380a",
+   "event_key": "5a67de1c10ebd69896d7259b9223aaff64e933e0",
+   "title": "최대 시험대 오른 김민석 리더십…'曺탄핵·崔재심' 산넘어 산",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "김민석",
+    "리더십",
+    "산넘어",
+    "시험대",
+    "오른",
+    "최대"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1d854a4ea59e25c6ebea1876414d8675d795bd9c",
+   "url": "https://www.yna.co.kr/view/AKR20261219047200001",
+   "simhash": "2f689b9746d52d99",
+   "event_key": "f9f1d7d5e17ebd4ddaf02ced6c1ec2d133ba38ea",
+   "title": "정부심판론 53%인데 중도층 지지는 24%…반사이익 못챙기는 국힘",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "못챙기",
+    "반사이익",
+    "인데",
+    "정부심판론",
+    "중도층",
+    "지지"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "cd4c088d9d04e261b38e1578236d8829bee98d19",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900754",
+   "simhash": "a18519b7f0805140",
+   "event_key": "fabaf3d2d22d8bae65969816192454186d0a9c05",
+   "title": "국힘, '탄핵 규탄' 국토대장정 돌입…\"국회까지 360km\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "국토대장정",
+    "국회",
+    "국힘",
+    "규탄",
+    "돌입"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "16103075811f8fca64bf76f81c8430ff9861c776",
+   "url": "https://www.khan.co.kr/article/202612201001001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "51e77f1c1c5ba081",
+   "event_key": "9744508d71a1bf5daeb48597bfd84e30726e79fc",
+   "title": "북한 전원회의 개최…김정은 2일차 회의서 “정략적 투쟁 지침 명시”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "개최",
+    "김정",
+    "북한",
+    "전원회",
+    "정략적",
+    "회의서"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b7c341091ea9b8aea0dd975f59763af921f7bc0b",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901270",
+   "simhash": "43c8960a9ebfc938",
+   "event_key": "b2fbbed0bfe7c632ead3a51373750400300b4d9f",
+   "title": "국힘 \"한미 정상회담, '마러라고 참사'이자 '호구 외교'\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "국힘",
+    "마러",
+    "이자",
+    "정상회담",
+    "참사",
+    "한미"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b4b7b6789bd0560812c8aaf9105aac442f48b734",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/anti-govt-protests-erupt-in-israel?traffic_source=rss",
+   "simhash": "51eac258218251c8",
+   "event_key": "cdb721e58839eceeb3ad1dcebe7bc7bf94727bd5",
+   "title": "Anti-govt protests erupt in Israel",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "anti",
+    "erupt",
+    "govt",
+    "israel",
+    "protests"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8ea682247ac0c9ba2239775bbc7eac0ffb58ad2e",
+   "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "simhash": "9c138682bdc29c2b",
+   "event_key": "005be6d3f4e4c5a7578b3abdbcfbff88c3ffed5e",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "accuses",
+    "attacking",
+    "country",
+    "romania",
+    "three",
+    "waters"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c95b9a2fb47880a316aa5e6e0b19c674bee4db12",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss",
+   "simhash": "cb4401f9b59a4264",
+   "event_key": "327c9af0767a8028017e2e3e6ae510508a915940",
+   "title": "Why are US servicemen leaving the military?",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "leaving",
+    "military",
+    "servicemen"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "30abf762d51aed2ae95d4d6b075cfa8805dcd52a",
+   "url": "https://www.yna.co.kr/view/AKR20261220013500009",
+   "simhash": "fe9a1e9b91852c82",
+   "event_key": "e2430be1e0d648ec3f383c256ec5961e179a6761",
+   "title": "트럼프 행정부, 민주 반대에도 이스라엘 60억달러 무기판매 강행",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "무기판매",
+    "반대에",
+    "억달러",
+    "이스라엘",
+    "트럼프",
+    "행정부"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "0a944e1cfd57b5c87e14976c14eb995d24fcc4de",
+   "url": "https://www.yna.co.kr/view/AKR20261220006800009",
+   "simhash": "3ae923a253d6837f",
+   "event_key": "5f17750c8b76d76cd33c696d70fbc3a9e7c145ee",
+   "title": "\"美 정보당국, 세르비아 폭발 배후로 러시아 군정보국 지목\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "군정보국",
+    "러시아",
+    "배후",
+    "세르비아",
+    "정보당국",
+    "폭발"
+   ],
+   "sent_at": "2026-12-20T10:33:23+09:00",
    "followup_count": 0
   }
  ]
