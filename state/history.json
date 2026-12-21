@@ -1,375 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-20T10:33:23+09:00",
+ "updated_at": "2026-12-21T10:42:44+09:00",
  "entries": [
-  {
-   "url_hash": "dee319e724d7fd07de9b243e1e2926f3ccf827a3",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4bUhlY2tFaXYwTy02WHA2TTdscVpaeWFsUlR5NDczWDZWLU1ySGpUX0dSOUJCcndTOHNOVHJ5cUNDbElVUmUtQTBBeHpSZGxKV0NndWNCc21waUtWX1NQeUpSaUxRWkxzOW1mOWpLc27SAXRBVV95cUxNbjdWYU4tcGhaNzV6TUpHa2RwaTloRUFhZHpULWpyZ29nX2pxYkJ0VFpabGNNRDUtX19qV3NpZUJuWmtQWEFEY3lROTR5UlpydTFUZVhDaDNybHdtc2hmWUN1MjhIamdGUXZvUEQydi1DZ2xqaQ?oc=5",
-   "simhash": "e1be3dba60f327c0",
-   "event_key": "6cd4804d9521a96e502e86615b7009b30fc97f27",
-   "title": "반도체·에너지 선순환…최태원 “AI 플라이휠 만들자”",
-   "source": "IT조선",
-   "category": "ai",
-   "tokens": [
-    "만들자",
-    "에너지"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b08cefd9996dfc5a6f6dc1ddd91fe34424b098fa",
-   "url": "https://techcrunch.com/2026/11/14/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-   "simhash": "633d8d1375ce6aa5",
-   "event_key": "b51334b9bb36ae07b8f92bcff1f457f6ef4521e8",
-   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "didn",
-    "graveyard",
-    "list",
-    "projects",
-    "running",
-    "startups"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f4156f2021924e7860b288855105485db96c4711",
-   "url": "https://www.etnews.com/20261115000051",
-   "simhash": "94242ec8bf4b96bc",
-   "event_key": "0cd55898b62ced7d345d6ccc4551b05cccc3f5de",
-   "title": "'젠슨 황 없는 엔비디아' 복귀론·책임론 정면충돌",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "복귀론",
-    "없는",
-    "정면충돌",
-    "책임론"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c65d336ec99db5f9619b2b08a2be4511ba9b456e",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXdjFIZmkyWHlWU1pudGpndE1wRjVoV19wSmxGUGdJWGRPNi11Qnl2MWpWcExhbmxKS1doWmV5eEhILXJnOWI4MWp5TE9oZVFDTHRTSy1B?oc=5",
-   "simhash": "6de8df8f0527f434",
-   "event_key": "c9a39629e587cd64a61e7c0c625ed406484f34ac",
-   "title": "AI 반도체 호황에 ICT 수출 증가율 첫 200% 돌파",
-   "source": "지디넷코리아",
-   "category": "ai",
-   "tokens": [
-    "ict",
-    "돌파",
-    "수출",
-    "증가율",
-    "호황"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6373a56d597ffd27184c36b02fa5fb00218f6189",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8xRXF1STI3VHB1NU11V05LRFVxSDh5YlAwdW1UazlGdHRDQndubnpicjVvenlEZlRjZmZHcjhueGNFemhJNGpKQ0k0dXhoQWN1cFJRWmh5RVdhaWR2eDEwMHMwdEZpNGs?oc=5",
-   "simhash": "9f223cc1b95b842c",
-   "event_key": "d8850ce594c7c4fbe1ae12735b779ccb9dad8ce0",
-   "title": "美연구소 \"中 AI모델, 엔비디아 최첨단칩 훈련\"",
-   "source": "연합뉴스TV",
-   "category": "ai",
-   "tokens": [
-    "모델",
-    "연구소",
-    "최첨단칩",
-    "훈련"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "fdbb2642b40278dc0a8cd325f82e17e41fad1c3d",
-   "url": "https://platum.kr/archives/298535?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2598%2581%25eb%2582%25a8%25ea%25b6%258c-%25ec%25b0%25bd%25ec%2597%2585%25ec%2584%25bc%25ed%2584%25b0%25eb%2593%25a4%25ec%259d%25b4-%25ed%2595%25a8%25ea%25bb%2598-%25ec%2597%25b0-%25ed%2588%25ac%25ec%259e%2590%25ec%2584%25a4%25eb%25aa%2585%25ed%259a%258c-%25ec%25a7%2580%25ec%2597%25ad-%25eb%2594%25a5%25ed%2585%258c",
-   "simhash": "20a4d50e9469e872",
-   "event_key": "1b5aabcb19fbe246a50f82be8307992155dfa38b",
-   "title": "영남권 창업센터들이 함께 연 투자설명회, 지역 딥테크 스타트업과 투자사 연결",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "딥테크",
-    "영남권",
-    "창업센터들",
-    "투자사",
-    "투자설명회",
-    "함께"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "475d1635b48700432fe7ee4cf3ec311d7b80c7a1",
-   "url": "https://www.venturesquare.net/1128476/",
-   "simhash": "fbf825feef2263dd",
-   "event_key": "77a1f98e16a43ccefba233d4509172f51f87b284",
-   "title": "DHP 2026, 해외 매출 90% 넘긴 의료AI 기업들 한자리에…K-헬스케어 글로벌 진출 전략 공유",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "dhp",
-    "글로벌",
-    "기업들",
-    "한자리",
-    "해외",
-    "헬스케어"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ad639fbc6552b9e9ff7b95b49e8c631c7e691930",
-   "url": "https://techcrunch.com/2026/11/13/jensen-huangs-departure-blasts-big-hole-in-ai-startup-funding-vcs-and-founders-say/",
-   "simhash": "b03d719296d67eb9",
-   "event_key": "2646f9d9c5178878fde3e526d8679a1820e45fc3",
-   "title": "Jensen Huang’s departure blasts big hole in AI startup funding, VCs and founders say",
-   "source": "TechCrunch Venture",
-   "category": "biz",
-   "tokens": [
-    "blasts",
-    "departure",
-    "founders",
-    "funding",
-    "jensen",
-    "startup"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ee29fae6b4d8bae5697b56ce82b04d9784112c04",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4bHNtZUJDZ3NXb1lZbWcyTG43aEk1S3Z2dlUxNFhRUUFsV1dKaTZFbzNsT3hCYkcxYmhHSzFPeGtfcS15S0ZWRkFvWEZoS2w4VmRSeg?oc=5",
-   "simhash": "b84b78e3262572ee",
-   "event_key": "a87ed444180dfa3bb5065be2f97805f895e56acf",
-   "title": "2027년 자영업…10대 생존 키워드",
-   "source": "매일경제",
-   "category": "biz",
-   "tokens": [
-    "2027",
-    "생존",
-    "자영업",
-    "키워드"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "85985435b8f3533a599fa0d2943f9adc57c79d93",
-   "url": "https://www.techspot.com/news/114558-nvidia-deliberately-kept-gpu-prices-high-through-circular.html",
-   "simhash": "2710748d94d87e31",
-   "event_key": "1b8138b7049d11d866ea282c4f6a46cf89a68aba",
-   "title": "Nvidia deliberately kept GPU prices high through circular financing deals",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "circular",
-    "deliberately",
-    "financing",
-    "nvidia",
-    "prices",
-    "through"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c0c185b2bff5f463358f24f622a865ef060d3282",
-   "url": "https://www.yna.co.kr/view/AKR20261115007500001",
-   "simhash": "ac4cd8257520d301",
-   "event_key": "270e60d75d531ef4042fd642bb8fe42c24e93422",
-   "title": "野박충권, '무분별한 북한주민 접촉 차단' 법안 발의",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "무분별한",
-    "박충권",
-    "법안",
-    "북한주민",
-    "접촉",
-    "차단"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "737873eb3ae1cf58ff6e6818389ef51c158b0fc4",
-   "url": "https://www.khan.co.kr/article/202611151100011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "ea3df7c841058449",
-   "event_key": "cf23c4227c1b563eb630f95eec8474e0122c0445",
-   "title": "내년 중앙부처 세종 이전 앞두고···‘수도권&#8764;세종청사 통근버스’ 재개 추진",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "8764",
-    "세종청사",
-    "수도권",
-    "앞두고",
-    "중앙부처",
-    "통근버스"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a6e20cbe5b407aca4bf080d5d8a2b28b107847fe",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008846381",
-   "simhash": "9ece0004066db1e3",
-   "event_key": "5014b657b0c82463ef7e437e8e4886ce2e9e71df",
-   "title": "북, '조용원 방러' 보도…\"전투적우의·동맹관계 날로 공고화\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "공고화",
-    "날로",
-    "동맹관계",
-    "방러",
-    "전투적우",
-    "조용원"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "30ea78c1e9b429351f763005b9ae02c4c78d2046",
-   "url": "https://www.yna.co.kr/view/AKR20261114033800017",
-   "simhash": "10ad6e240c132717",
-   "event_key": "dcd9792c4e3038ae80c5abd027b1e03a1149acc0",
-   "title": "\"한국 IP 대역 유망\"…북한 라자루스, 국내 서버 30곳 노렸다",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "노렸다",
-    "대역",
-    "라자루스",
-    "북한",
-    "유망",
-    "한국"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "54b000823775f7bb4880ab9a950d8249e9284d67",
-   "url": "https://www.khan.co.kr/article/202611151037001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "ee9ea12344874530",
-   "event_key": "75765e7054944dc72b391d44a831b3cba75d0bae",
-   "title": "백령공항 건설 ‘본궤도’···80인승 규모로 키워 2033년 개항",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "2033",
-    "건설",
-    "규모",
-    "백령공항",
-    "본궤",
-    "인승"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7fd21f8fe65fe00cca91e7a6b7a4a4dc72d79db9",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/11/15/iran-war-live-israel-vows-gaza-offensive-policy-despite-caretaker-status?traffic_source=rss",
-   "simhash": "5c12e1529805be58",
-   "event_key": "052ad500459f497e5222977435e9713c5bfd861a",
-   "title": "Iran war live: Israel vows Gaza ‘offensive policy’ despite caretaker status",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "caretaker",
-    "despite",
-    "israel",
-    "offensive",
-    "policy",
-    "status"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "34ad9c56868836543f7dea718c3a8970245bdc3b",
-   "url": "https://www.yna.co.kr/view/AKR20261115009600009",
-   "simhash": "8a4ffc1e9330da70",
-   "event_key": "a81c9f4350071aabc3705e4ed8cfd691bdd7df13",
-   "title": "미·중·러 '동상삼몽'…주변국들 '제2의 얄타회담' 될라 우려",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "동상삼몽",
-    "될라",
-    "얄타회담",
-    "우려",
-    "주변국들"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3dcd9e4ec57513b29a1a8f3389067bf548e29324",
-   "url": "https://www.yna.co.kr/view/AKR20261115004500071",
-   "simhash": "2a3440a917e5011b",
-   "event_key": "bc9d51af810de241965e3fac7a7a7b4a3e96f038",
-   "title": "트럼프 맏사위 \"러시아-유럽 직접 대화 조성에 집중\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "대화",
-    "러시아",
-    "맏사위",
-    "유럽",
-    "직접",
-    "트럼프"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1ac9d358b741f4c6cea32ed047499a7bbf2b6c89",
-   "url": "https://www.theguardian.com/law/2026/nov/15/uk-government-to-consider-changing-age-of-consent-after-allegations-against-russell-brand",
-   "simhash": "8f0d729f0612b739",
-   "event_key": "d457852661a31a33e3d78ca2da175dad9ed10513",
-   "title": "UK government to consider changing age of consent after allegations against Russell Brand",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "against",
-    "allegations",
-    "changing",
-    "consent",
-    "consider",
-    "government"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "854cd71bb366818f3c30bbf3d1d2fd1f1e169148",
-   "url": "https://www.aljazeera.com/news/2026/11/14/netanyahu-says-only-a-unity-government-can-guarantee-israels-security?traffic_source=rss",
-   "simhash": "b107588e4c43b1b8",
-   "event_key": "562f46404c8964c8a682fda1a68af807f0cce0f7",
-   "title": "Netanyahu says only a unity government can guarantee Israel’s security",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "government",
-    "guarantee",
-    "israel",
-    "netanyahu",
-    "security",
-    "unity"
-   ],
-   "sent_at": "2026-11-15T11:16:39+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "e6c9e5acf618b007493703993828b95fdca4657d",
    "url": "https://www.etnews.com/20261116000155",
@@ -11260,6 +10892,380 @@
     "폭발"
    ],
    "sent_at": "2026-12-20T10:33:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a2befe19491156cacf44d64a294dfddf2bba04a3",
+   "url": "https://www.etnews.com/20261221000003",
+   "simhash": "0e07202c48ed49c1",
+   "event_key": "7a17e8d94425f66a70d4186db4dad9fec9d3885f",
+   "title": "美 상원, NDAA 부결 속 '반도체 수출통제 패키지' 만장일치 단독 통과",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "ndaa",
+    "만장일치",
+    "부결",
+    "패키지"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "521f13ab9e73f5b25c85904b2440d72b05906eab",
+   "url": "https://www.etnews.com/20261221000081",
+   "simhash": "0f326362f5be3a84",
+   "event_key": "7f0cf8fc4e6dfcb418cd5dea1082307b8b504b10",
+   "title": "구광모 “AI 시대는 반드시 잡아야 할 기회”…LG계열사·빅테크 협력 강조",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "계열사",
+    "구광모",
+    "반드시",
+    "빅테크",
+    "시대",
+    "잡아야"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "783c9dba468ed03d2efe20cf3bce8303d3108773",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xZnVYV0RCVlQzR3h1cGRwdlJRUHhRQWZpalRiU1hUNE1iOHdMZWlHQllPcjNESlo5Vmo1LUtNeHAzZ29ZVkxlai1uaEwwUExNYTJNSGVpRGluUzdUWU5TVTJTOVlaTGs?oc=5",
+   "simhash": "18300c7ca536af4f",
+   "event_key": "8dd45af68d06ed20d90028338b28aab6b9296b37",
+   "title": "NIA, ‘생성형 AI 이용 데이터 및 직업 유형별 고용 추이 분석’ 보고서 발간",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "nia",
+    "데이터",
+    "보고서",
+    "생성형",
+    "유형별",
+    "이용"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e65b895fb6bf74656141e33378696c6e8b83cf6b",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVmh0dlE0NGMwQnhlYUZXejBtTzczMWpJWGpmeE1LSTFldW9YQW9FSml2bjAtcTJYMW1SdzBtQWRIcEJaby1ZSVFBVXBwc3FST0dJRFFB?oc=5",
+   "simhash": "7e244a08c4e0f92f",
+   "event_key": "177be540270554f045567976fbfe000cbab05589",
+   "title": "‘반도체·로봇부터 일하는 AI까지’…2027년 주목할 AI 트렌드 5가지 [트랜D]",
+   "source": "중앙일보",
+   "category": "ai",
+   "tokens": [
+    "2027",
+    "가지",
+    "로봇",
+    "일하",
+    "주목할",
+    "트렌드"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b5bc40303c4ee0f658d1992ea0ae8eadcf31a442",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "simhash": "af9cae1271b53d21",
+   "event_key": "c32176ecfa6f06b15b342890085483bc59aed007",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "apps",
+    "astrology",
+    "boost",
+    "dating",
+    "india",
+    "overtaken"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dbfc567ebb1ee5e24762064ebabe0ab788c2f096",
+   "url": "https://platum.kr/archives/301688?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259d%25b8%25ea%25b0%2584-%25ed%2596%2589%25eb%258f%2599-%25ec%258b%259c%25eb%25ae%25ac%25eb%25a0%2588%25ec%259d%25b4%25ec%2585%2598-ai-%25eb%258b%25ac%25ed%258c%258c-470%25ec%2596%25b5-%25ec%259b%2590-%25ec%258b%259c%25eb%25a6%25ac%25ec%25a6%2588-a-%25ec%259c%25a0%25ec%25b9%2598-%25eb%2588%2584%25ec%25a0%2581",
+   "simhash": "b431a0c83d1da2ff",
+   "event_key": "4cb5d13f445ce0cfd92acac18fa5b43b87db88da",
+   "title": "인간 행동 시뮬레이션 AI 달파, 470억 원 시리즈 A 유치…누적 603억 원",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "누적",
+    "달파",
+    "시리즈",
+    "시뮬레이션",
+    "인간",
+    "행동"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ba06f8e2d8841d4d8827f86220bc6b50ce9476ad",
+   "url": "https://www.venturesquare.net/1138728/",
+   "simhash": "94b50d38d2171112",
+   "event_key": "319d6d1f2e1accbe37ac22710ea3054a8f04034e",
+   "title": "‘깜깜이’ 인테리어 시장에 가격 정찰제 도입한 아파트멘터리, 9년 만에 매출 95배 성장",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "깜깜",
+    "도입한",
+    "시장",
+    "아파트멘터리",
+    "인테리어",
+    "정찰제"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c58dc2e61b8f4a015fcf3a8872b3caa1fb6afb90",
+   "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+   "simhash": "6b8a8d1784101d00",
+   "event_key": "a1f784648f461fe8dc09fb2c0e03c9c0fd67ce88",
+   "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "ambitions",
+    "appetite",
+    "collide",
+    "deep",
+    "india",
+    "tech"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d29768665b927a0d4e3bb5cbc184c72a3bb17ffa",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9OUnMwalMzOWZuQTJvTXdLTEY4cy1mSmpNZFRGbF90OTFxQVctMFIyeUk4d1V1SWNqa1FwaGVIRXUtUjc1UHUzcEJLT2daZw?oc=5",
+   "simhash": "b970fd7cac093534",
+   "event_key": "8a35eb8f70e23c8f5734cbf802c24d75709d4387",
+   "title": "전남창조경제혁신센터, '2026 LIPS 커넥트업 [전남광주]' 성료 …민간투자 유치·판로 개척 지원",
+   "source": "전자신문",
+   "category": "biz",
+   "tokens": [
+    "2026",
+    "lips",
+    "민간투자",
+    "센터",
+    "전남창조경제혁신",
+    "커넥트업"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a0e914825c36ed113264c473058eabec67a98aed",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "simhash": "3c52974522b456c3",
+   "event_key": "707a0011d3c0fb9219668dd584bc5dcbf7049076",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "chat",
+    "everyone",
+    "feed",
+    "gemini",
+    "live",
+    "titles"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "15223777734db48d34809b268b5b65c595746f8b",
+   "url": "https://www.yna.co.kr/view/AKR20261221053400051",
+   "simhash": "78d004768af46090",
+   "event_key": "d68e8acd6e5748a4532cad2988e950d63629bd25",
+   "title": "국힘 부산의원들 \"산은 등 국책금융기관 부산으로 이전해야\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국책금융기관",
+    "국힘",
+    "부산",
+    "부산의원들",
+    "산은",
+    "이전해야"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "6310a74148fd3ef68534e56da429b702a2226b51",
+   "url": "https://www.yna.co.kr/view/AKR20261221036200001",
+   "simhash": "69a1880bca91120e",
+   "event_key": "dc8b7a128ea06f7b9a8a97dd14a10968a89c6536",
+   "title": "장동혁 \"與, 죄 인정하고 대국민 사과하고 曺탄핵안 철회해야\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "대국민",
+    "사과하고",
+    "인정하고",
+    "장동혁",
+    "철회해야",
+    "탄핵안"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "74e94b737687b7055a2bed1b9562275c13ab892b",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902329",
+   "simhash": "416db9be2a7eeb6a",
+   "event_key": "d64491a17b2f9dc8bf5388e07c12cd161f62e66f",
+   "title": "정점식 \"조작기소 특검, 이 대통령 피의자 소환해 진실 재확인해야\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "대통령",
+    "소환해",
+    "재확인해야",
+    "정점식",
+    "조작기소",
+    "피의자"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c4c14e635d3bb401bb8bceef63c99f35e5a10bc3",
+   "url": "https://www.mk.co.kr/news/politics/12238991",
+   "simhash": "22c3a40b6f912ef4",
+   "event_key": "86a6b6ccf66fb724c50b3be3be2e5169da0b101a",
+   "title": "국방부 ‘선택적 모병제 추진’ 관련 당정협의회",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "국방부",
+    "당정협의회",
+    "모병제",
+    "선택적",
+    "추진"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "877605da2fcfb4380092ef3395c368a4e391154a",
+   "url": "https://www.khan.co.kr/article/202612210600061/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "a9e70cb0c1077e1b",
+   "event_key": "d203a55d8490a948ea0b30e548b12f6492b7b7cb",
+   "title": "한은 지방 이전 놓고 찬반 논리 팽팽…핵심은 ‘효율성·독립성’ 여부",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "놓고",
+    "독립성",
+    "지방",
+    "찬반",
+    "한은",
+    "효율성"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e2ea3c5e3e92fa590a4a16f9c3b743d7cd884337",
+   "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+   "simhash": "5ca11d70edcbf4e8",
+   "event_key": "fd8072aa9c16f9a4f1a87aeb3f240851dabb7d9c",
+   "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "bovard",
+    "hamid",
+    "iran",
+    "minister",
+    "oil"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9d0cba74d1a524240b981e51c5c8ffacb14c3434",
+   "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+   "simhash": "c49a94ec5a17e607",
+   "event_key": "00d3c71ae1f4950243763a08bd731a163abc2210",
+   "title": "Vance calls out hecklers as he's booed at conservative conference",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "booed",
+    "calls",
+    "conference",
+    "conservative",
+    "hecklers",
+    "vance"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "0e4347991c5a62adae69f5d4c2ba18201ae8b0e5",
+   "url": "https://www.aljazeera.com/news/2026/12/20/cuba-ready-for-dialogue-ambassador-to-un-says?traffic_source=rss",
+   "simhash": "43228c95a781db5a",
+   "event_key": "638e9d3b97b6e8477dafac9deed9195619eab6d2",
+   "title": "Cuba ‘ready for dialogue’, ambassador to UN says",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "ambassador",
+    "cuba",
+    "dialogue",
+    "ready"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ba4bf4ab3fd3908a832cd9929c24cef7abd21811",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOck1kZXUxd3dhTlNPSzNPTkxYU3I1UHQ4SlVZa2l0ZUFyak42Y2dhUTl1d2ZydjVfcjBjVTZZdEd5bUwxOWI0a3M1T3VZWXEyblYyc2tJcVBPMnFrMllSMkFZRUo5MHhwTW9ZSEp5TEtDWW1WcF93S01LcTRyak53djJTTDF0dExqNjJsRHRadGF0UzMyb2NTUDltVU55NkdjaFlJWWVobEo0TEJWWU4taThzMmVMR2VodHM0?oc=5",
+   "simhash": "c5cdd47e6a1910e9",
+   "event_key": "7bdf8ad730a9decd131ddce95f0b8bda3553397b",
+   "title": "Israel’s prime minister condemns anti-government protest that turned violent",
+   "source": "AP News",
+   "category": "world",
+   "tokens": [
+    "condemns",
+    "government",
+    "israel",
+    "minister",
+    "protest",
+    "violent"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dd27fb0751bb66ca5cdb0348bb16f05f9c68021c",
+   "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+   "simhash": "df3cf89b0e0e41b9",
+   "event_key": "7d1eedcfd9835936a884d793aadc907f6a4df8c6",
+   "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "bridge",
+    "crimean",
+    "fresh",
+    "strikes",
+    "traffic",
+    "ukraine"
+   ],
+   "sent_at": "2026-12-21T10:42:44+09:00",
    "followup_count": 0
   }
  ]
