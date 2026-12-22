@@ -1,386 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-21T10:42:44+09:00",
+ "updated_at": "2026-12-22T12:37:34+09:00",
  "entries": [
-  {
-   "url_hash": "e6c9e5acf618b007493703993828b95fdca4657d",
-   "url": "https://www.etnews.com/20261116000155",
-   "simhash": "04a18631e64d0a10",
-   "event_key": "e62ea38589730c9f09da6ee07e859b8f3253c84b",
-   "title": "차세대 칩렛 표준 'UCIe 4.0' 나왔다…AI 반도체 메모리 병목 해소에 방점",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "ucie",
-    "나왔다",
-    "메모리",
-    "차세대",
-    "칩렛",
-    "표준"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "87d7014c15ee68a3a258e4931bcaef4b31534b44",
-   "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-   "simhash": "4839bc7bdb9fa402",
-   "event_key": "a6f8f206ba18e447aa2e523ef4e8049693ec1bc5",
-   "title": "A step toward defining the Standard Model on a lattice",
-   "source": "OpenAI News",
-   "category": "ai",
-   "tokens": [
-    "defining",
-    "lattice",
-    "model",
-    "standard",
-    "step",
-    "toward"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "791f313e19c525443cab5c270fdb1e61fa27d7d8",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsa3dkRXBROGh4dGlfelpXLW45NDNtUDJsMDRIalQ3cEk3dmg4VHNtelZkYmYtd05UbnQyLW0xSWZKczNSYk1EaEJ5YTU0a3lWazdDVVI3YktWSUhRTkJVeg?oc=5",
-   "simhash": "a3e7402d2e59abc1",
-   "event_key": "f75282ae6f7465ce333a1ddd2fceaa38123814c2",
-   "title": "동운아나텍, 스마트폰 정밀제어 기술로 로봇 시장 공략…피지컬AI 반도체 확장",
-   "source": "아시아경제",
-   "category": "ai",
-   "tokens": [
-    "기술",
-    "동운아나텍",
-    "로봇",
-    "스마트폰",
-    "정밀제어",
-    "피지컬"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ad6f177665e62840cc942cdc5df21383b2c78d44",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Xcll4dkl6NE5IU0ZWRXFQNDlfa2VuYmc0LTNkaWVHSVhwXzF1NEI4Y1Zlb1ZDUGxVcElESm1YLUcwSGh3eGFRSVR4YjJ1TVVGdndQbVk3WTZQTGt1OHZESHk2WndGWlU?oc=5",
-   "simhash": "8926c51cb6189125",
-   "event_key": "d6bbbd1dd86ba9dfabd491e906f25fb7e24fc143",
-   "title": "네이버, 카페 게시글·댓글 읽는 ‘AI 에이전트’ 도입…회원 등급 따라 답변 정보도 달라진다",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "게시글",
-    "네이버",
-    "달라진다",
-    "댓글",
-    "에이전트",
-    "카페"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4d558d1eb57e45a08f1c8bbbf4de1845f3d9534a",
-   "url": "https://www.etnews.com/20261116000016",
-   "simhash": "1655edf4beb1b8fe",
-   "event_key": "41ece633576ca569585bd60a821ea7afba4a49ff",
-   "title": "美 백악관, AI 사고 자진신고 기업에 규제 책임 완화 권고",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "규제",
-    "기업",
-    "백악관",
-    "사고",
-    "자진신고",
-    "책임"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "92779aa264e4c8ba0fa5de790cea0e9b9df11692",
-   "url": "https://byline.network/2026/11/834982408240234/",
-   "simhash": "8b556e71adeaf429",
-   "event_key": "58ed719cddc5aaadb17a498ee081ba60e5994681",
-   "title": "국내 헬스케어 스타트업들의 미국 진출 도전기",
-   "source": "바이라인네트워크",
-   "category": "biz",
-   "tokens": [
-    "국내",
-    "도전기",
-    "미국",
-    "스타트업들",
-    "진출",
-    "헬스케어"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a5f34dcbcc496dd9f01a4e3d3a9efc24f5b590c3",
-   "url": "https://www.venturesquare.net/1128658/",
-   "simhash": "b059df81246e561d",
-   "event_key": "1b3dd5f215228017ff9b158209c5bceb5ce3995b",
-   "title": "울산창조경제혁신센터, 해운물류 스타트업 5개사 싱가포르 진출 지원…현지 기술협력 성과",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "개사",
-    "기술협력",
-    "센터",
-    "싱가포르",
-    "울산창조경제혁신",
-    "해운물류"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3740fb708ac994b837b1c733b5f068bff33e79ad",
-   "url": "https://techcrunch.com/2026/11/15/flaming-hydras-new-kickstarter-campaign-rethinks-e-book-ownership-and-digital-lending/",
-   "simhash": "b59d583adbdae666",
-   "event_key": "2e7c79986d5cb25142da6a7af315378759ff84a1",
-   "title": "Flaming Hydra’s new Kickstarter campaign rethinks e-book ownership and digital lending",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "campaign",
-    "digital",
-    "flaming",
-    "kickstarter",
-    "ownership",
-    "rethinks"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "271768a0b07ca3009573231f3549e60719cac009",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBoQ2tiOFFPQmYwSjBpdG5vR3hjMDBBS3BfQ25nU1RJbl9RZ3ZnMEJPSTF1VF9sRWJMd2tKRkkwYVE5eS15VkU2elZhSE5JdGllcFBha1RHc0N6dWIzdHA3OER5aTVlakRlZzZmc3BLUQ?oc=5",
-   "simhash": "085f3488480bfab6",
-   "event_key": "9497fd5ef75c9e9f30a8365227163b20d28d43f0",
-   "title": "자영업·소상공인 개인정보 유출 잇따라… ‘모두의창업’에 ‘노란우산’까지",
-   "source": "아이러브PC방",
-   "category": "biz",
-   "tokens": [
-    "개인정보",
-    "노란우산",
-    "모두의창업",
-    "유출",
-    "잇따라",
-    "자영업"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f215a9a14602d918cc2ca6138bebb487ec9cecd5",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iMFRJWmRLNS1rZzU0YUYtUmc4OVJYUTVQbGJkTl90V0RzSDRXc21EQVhMQ0ZBQUFQdlNUZ2N0MXRxWkxZVW1VajdTakVxQmVKMUphREpENEtkbDB3ZE9WWERZQkpNNkRxOW9QQXoyQQ?oc=5",
-   "simhash": "916174ad6ee020d6",
-   "event_key": "0c7f5195c945f655dfa31b54ad475e0e6678cf58",
-   "title": "전남대 “막무가내 창업은 옛말”…AI로 사업 성공 전략 짠다",
-   "source": "진일보 | 전남일보",
-   "category": "biz",
-   "tokens": [
-    "막무가내",
-    "사업",
-    "성공",
-    "옛말",
-    "전남대",
-    "전략"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b0cb9f6d100fc8d84831044df031f21942d1ba7d",
-   "url": "https://www.yna.co.kr/view/AKR20261116064900001",
-   "simhash": "80ae7834745dab3c",
-   "event_key": "3272d3c40573106fea7363792d3b6e066019bbb9",
-   "title": "국힘 \"趙의장 개헌론, 李대통령 탈옥도구…이번 정부서 개헌 없다\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "개헌",
-    "개헌론",
-    "국힘",
-    "의장",
-    "정부서",
-    "탈옥도구"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "73094aebfb59c155e4d108297e19e2a6a5cf013f",
-   "url": "https://www.khan.co.kr/article/202611161109001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "4fc6e5395656a363",
-   "event_key": "a983d6c98500aa11084c87230203e1dc5252beec",
-   "title": "트럼프·시진핑·푸틴, 19일 한 테이블 앉는다···중국 “선전서 3자 정상회담” 발표",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "선전서",
-    "시진핑",
-    "앉는다",
-    "정상회담",
-    "테이블",
-    "트럼프"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 1
-  },
-  {
-   "url_hash": "8755ca485fd92973c135b86b0bb8e23c2908f64e",
-   "url": "https://www.khan.co.kr/article/202611161100001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "c322792e450e8d01",
-   "event_key": "5ce0b3a3270aca8bd04c11f33b6d9980660639f4",
-   "title": "[속보] 이 대통령, 17일 필리핀서 다카이치와 4번째 한·일 정상회담···셔틀외교 이어간다",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "다카이치",
-    "번째",
-    "셔틀외교",
-    "이어간다",
-    "정상회담",
-    "필리핀서"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f3f3bc31e9551f6e117b22efc910a4e58fa453c2",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008847243",
-   "simhash": "e3c8c1ffcf09f8c9",
-   "event_key": "a06c311e39c3c82ae841a3969fa59d0cf7d59778",
-   "title": "이 대통령, 아세안·APEC 순방 출국…'다자외교 슈퍼위크' 돌입",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "apec",
-    "다자외교",
-    "순방",
-    "슈퍼위크",
-    "아세안",
-    "출국"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "32f4919eeed7ff38d6e442af97f34f74ff18f95e",
-   "url": "https://www.yna.co.kr/view/AKR20261116064200001",
-   "simhash": "94879c2fec1a54aa",
-   "event_key": "a704bf9ed6f293d694b6fc209c5aa1c3629e339e",
-   "title": "한병도, 한덕수 상고심에 \"내란세력에 면죄부 시도 좌시않을 것\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "내란세력",
-    "면죄부",
-    "상고심",
-    "좌시않",
-    "한덕수",
-    "한병"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "9b83f5b0b4ee1fdd742eff3e174a4d925d1734ce",
-   "url": "https://www.yna.co.kr/view/AKR20261116054800083",
-   "simhash": "6204084fbb75c4e3",
-   "event_key": "a816b83a987b56bea72b4a450f35354b9a46e35f",
-   "title": "\"미중, 정상회담 앞 군사위기관리MOU 조율…美내부 이견에 난항\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "mou",
-    "군사위기관리",
-    "내부",
-    "미중",
-    "정상회담",
-    "조율"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "43eba8ad82182d9863fb6d0996ad2e16392fa66f",
-   "url": "https://www.theguardian.com/law/2026/nov/15/examine-courts-treatment-sexual-assault-victims-says-government-adviser",
-   "simhash": "895d5a9e8e4b11a3",
-   "event_key": "f4540beb393b7d37f55943ae2502e606f520d4cc",
-   "title": "‘Pull back the curtain’ on treatment of sexual assault victims in court, says UK government adviser",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "adviser",
-    "assault",
-    "curtain",
-    "government",
-    "treatment",
-    "victims"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "73c23ee833f05293f2015ba3b774f15c0ed833ff",
-   "url": "https://www.theguardian.com/world/2026/nov/15/estonia-to-close-all-border-crossings-with-russia-after-attack-on-drone-maker",
-   "simhash": "2c22de972a153615",
-   "event_key": "ffa7c253f9469869d3cf0f4935d769c100a7f580",
-   "title": "Estonia to close all border crossings with Russia after attack on drone maker",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "attack",
-    "border",
-    "close",
-    "crossings",
-    "estonia",
-    "russia"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "02763d257a38252403919e41e316e70c045e3506",
-   "url": "https://www.npr.org/2026/11/15/nx-s1-6038814/what-to-expect-from-trump-and-xis-upcoming-meeting-in-china",
-   "simhash": "69ee3c6e13485ba1",
-   "event_key": "2f93a138a39ae882c34acde8dc08e2a887dae2e1",
-   "title": "What to expect from Trump and Xi's upcoming meeting in China",
-   "source": "NPR",
-   "category": "world",
-   "tokens": [
-    "china",
-    "expect",
-    "meeting",
-    "trump",
-    "upcoming"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "03b058ba008900a4d07cfeab40c4c5613ea652a3",
-   "url": "https://www.yna.co.kr/view/AKR20261116051400009",
-   "simhash": "9d6623afdcfc96b4",
-   "event_key": "3b2c991ea791a3772a388ec4e9100716c1c19729",
-   "title": "미 FDA, 중국산 유망 폐암 치료제 '이보네시맙' 승인 거부",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "fda",
-    "유망",
-    "이보네시맙",
-    "중국산",
-    "치료제",
-    "폐암"
-   ],
-   "sent_at": "2026-11-16T11:29:17+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "776157cf22e3ea278c2650bc36b5f964daad26b1",
    "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
@@ -11266,6 +10887,377 @@
     "ukraine"
    ],
    "sent_at": "2026-12-21T10:42:44+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4af2527a1eede20f5308a2b1d51d2d400e70e2a2",
+   "url": "https://www.etnews.com/20261222000129",
+   "simhash": "194ef73447c92750",
+   "event_key": "43e0f73ef4aca752febf6f6661d9df6e4bcc259b",
+   "title": "[2027년 경제정책방향] 내년 경제성장률 3.9% 전망…반도체·AI 앞세워 성장동력 확충",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "경제성장률",
+    "성장동력",
+    "앞세워",
+    "확충"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "6d7f51d51a1dc0866c8477539dd269688a36ebc2",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "simhash": "25291787331c9735",
+   "event_key": "bf29e6c39ee98ede5e057bb62463abfd1b41d469",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "cybersecurity",
+    "loosening",
+    "models",
+    "openai",
+    "pros",
+    "restrictions"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e088e2d58b837dcec7593b79121bc67baf8f6a5e",
+   "url": "https://www.etnews.com/20261222000102",
+   "simhash": "1f92c70cee469da7",
+   "event_key": "0faa96e655df90dc12408c1bedbe645f8ac7a788",
+   "title": "오픈AI 실험용 AI, 업무 미루고 결혼하더니 '딸'까지 만들었다… 무슨 일?",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "결혼하더니",
+    "만들었다",
+    "미루고",
+    "실험용",
+    "업무",
+    "오픈"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "353ec62059fd87fda7d7b1084da230224133c38c",
+   "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+   "simhash": "37f01121758ab430",
+   "event_key": "9deec8ad273fb2821ecab2dce8a15bf00eef6071",
+   "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "anthropic",
+    "enhanced",
+    "models",
+    "releases",
+    "skills",
+    "sonnet"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "10f7e4f30134d3fe19a5c274cb049553507f3af6",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "simhash": "c3898717f01b4263",
+   "event_key": "80adc176d97865b3e8666d18be52093a34a6b895",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "source": "MIT Tech Review",
+   "category": "ai",
+   "tokens": [
+    "ahead",
+    "biologists",
+    "reckoning",
+    "sense"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "35dcce03dd9b21116601808b331d221b6448f3d3",
+   "url": "https://www.venturesquare.net/1139172/",
+   "simhash": "7aa043d2dae6a083",
+   "event_key": "d7a0ea50f0ea2fd3fb32279586f57da1931d688d",
+   "title": "직원 60%가 산업 현장에 투입되는 AI 엔지니어…인포시즈, 2028년 상장 추진",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "2028",
+    "산업",
+    "엔지니어",
+    "인포시즈",
+    "직원",
+    "투입되"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2cbe367a6593949e8a99cba5695ce4c5a19c1934",
+   "url": "https://platum.kr/archives/301762?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a9%2594%25eb%2594%2594%25ec%259d%25b8%25ed%2585%258c%25ed%2581%25ac-%25ec%2582%25b0%25ec%2597%2585%25ec%259d%2580%25ed%2596%2589-100%25ec%2596%25b5-%25ec%259b%2590-%25eb%258d%2594%25ed%2595%25b4-%25ec%258b%259c%25eb%25a6%25ac%25ec%25a6%2588c-438%25ec%2596%25b5-%25ec%259b%2590%25ec%259c%25bc%25eb%25a1%259c",
+   "simhash": "bb4a003079d8217e",
+   "event_key": "dddb87e24802bceab48bf642825fe15a2c0c196c",
+   "title": "메디인테크, 산업은행 100억 원 더해 시리즈C 438억 원으로 마무리",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "더해",
+    "마무리",
+    "메디인테크",
+    "산업은행",
+    "시리즈",
+    "원으로"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3880b4663ec0a31a8e64b8e244ee859f939a9533",
+   "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+   "simhash": "6a98b29e05ce6438",
+   "event_key": "15fd9f28081b17dd5f494313278562834e311a50",
+   "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+   "source": "TechCrunch Venture",
+   "category": "biz",
+   "tokens": [
+    "changed",
+    "decade",
+    "diligence",
+    "less",
+    "smaller",
+    "stakes"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1102e3c84cab8d03f3a4ec2124e1c4a39d62bc4e",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zY1h2b3pHOFI3RkhaSEZPaVljdFMwUV9jUktWSEE5ckpHQkJsOUpzVV9DME5TdWxtX1F2UGxNY242Vk44eE1rbEdHd0xWenl5ekxFdUJDbVVJbGZtYXpJ?oc=5",
+   "simhash": "3f462e0711ab31af",
+   "event_key": "d3318d0f7cc7a2bc195a026d6db3c4237343832e",
+   "title": "쿠팡, 경기 중소상공인 70여 개사 판로 확대 지원…청년 창업 상담도",
+   "source": "뉴스1",
+   "category": "biz",
+   "tokens": [
+    "개사",
+    "중소상공인",
+    "청년",
+    "쿠팡",
+    "판로",
+    "확대"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "cbf4bdeb4754175d2589644acb59905c35946a36",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "simhash": "88b68a9c1a4a4406",
+   "event_key": "cce62a25311985fa06f3dc641a6da912f30a8988",
+   "title": "Kimi K3.2 Flash",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "flash",
+    "kimi"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7e60b0ecbdc233d4de7a55bf22c8c83069a2849d",
+   "url": "https://www.yna.co.kr/view/AKR20261222085900001",
+   "simhash": "be1ee08241834425",
+   "event_key": "6ae8f93390245923c3a30388a08d49fd3a9e11da",
+   "title": "박지원 \"DJ, '반보 앞' 나가라 해…대통령, 너무 앞서가는 듯\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "나가라",
+    "너무",
+    "박지원",
+    "반보",
+    "앞서가"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "733bc7dcdb12ae2747d53faff0963c818082ef23",
+   "url": "https://www.yna.co.kr/view/AKR20261222071900001",
+   "simhash": "b396dc8e05ad2449",
+   "event_key": "c82f0a137cd93299c07023dd201ad8d780506d5c",
+   "title": "임웅순·홍익표, 국무회의 데뷔…한준호도 李대통령 첫 대면",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국무회",
+    "대면",
+    "데뷔",
+    "임웅순",
+    "한준호",
+    "홍익표"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "fca694687b3c67bf1f9953308d7e7a55f2f14bde",
+   "url": "https://www.khan.co.kr/article/202612221224001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "9d18b81c639998b0",
+   "event_key": "63e9abb8a7408e9c6e15c1239e3acb6f26953d71",
+   "title": "‘포스트 트럼프’ 지지 연합 구축에 고전하는 밴스···구주류 반발에 청년 우파 야유까지",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "고전하",
+    "구주류",
+    "연합",
+    "지지",
+    "트럼프",
+    "포스트"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dd71ab21e33960463ff3e6d0a29636d9ed080516",
+   "url": "https://www.khan.co.kr/article/202612221135011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "d8138793011d970e",
+   "event_key": "1ef34d4ac3e15dfb9c60866cfbb751c5bd9ae3c7",
+   "title": "[2027 경제정책]급전 100만원 연 4.5%, 정부가 직접 빌려준다…햇살론 잘 갚으면 이자 절반 돌려줘",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "갚으면",
+    "급전",
+    "돌려줘",
+    "만원",
+    "빌려준다",
+    "햇살론"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "53c34ac65c4bc14569611f5bd86ebf3d7c1b277b",
+   "url": "https://www.mk.co.kr/news/society/12240191",
+   "simhash": "1280430258ab8f7a",
+   "event_key": "839c531521e1f36ab37afa3a98ec172402c30142",
+   "title": "“퇴직금 안 주려고 11개월 15일 고용?”…李대통령, 공공기관 위반 질타",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "개월",
+    "고용",
+    "공공기관",
+    "위반",
+    "주려고",
+    "퇴직금"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1458a6257e381f976481d01a8910c213b575579d",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss",
+   "simhash": "edcf1aaef11513c5",
+   "event_key": "fbe284dffcba6603a90f2e4681124a84780cb8c7",
+   "title": "Eisenkot leaves for first meeting with President Trump",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "eisenkot",
+    "first",
+    "leaves",
+    "meeting",
+    "president",
+    "trump"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1077d3092658e4149fad24c8443a6d70756271c4",
+   "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+   "simhash": "a990f95b7df4e8ab",
+   "event_key": "cc0a7a9e01c4bf4d176c3b6c978ee4433be55dbc",
+   "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "eisenkot",
+    "health",
+    "israeli",
+    "officials",
+    "seven",
+    "strikes"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3e9488c035d0bb1222d72ee55cb8e90dc3c5e654",
+   "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss",
+   "simhash": "4e5243131a91f940",
+   "event_key": "d9fdce550382b065a8975f283110a73027f60356",
+   "title": "Poland detains four suspected of Russia-linked arson plots",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "arson",
+    "detains",
+    "linked",
+    "poland",
+    "russia",
+    "suspected"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3800966e51ebe5afe726414666a280d9f17e1b39",
+   "url": "https://www.yna.co.kr/view/AKR20261222045900009",
+   "simhash": "0b508500014658c8",
+   "event_key": "7c5366d39ac0318d8526a633320269cbf7cef7ea",
+   "title": "쿠슈너 \"우크라 안전보장 검토하려면 유럽·러 안보 합의 필요\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "검토하려면",
+    "안보",
+    "안전보장",
+    "우크라",
+    "유럽",
+    "쿠슈너"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f04e5d057990e4526c490a8cc20d5782432c536e",
+   "url": "https://www.yna.co.kr/view/AKR20261222094900073",
+   "simhash": "fdd6bbcc464cb2e2",
+   "event_key": "6018f5972f516f1b0be59fcd57990ca1998e62c7",
+   "title": "日매체 \"유엔 내 中직원 수 늘어\"…日관가서 우려 목소리",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "관가서",
+    "늘어",
+    "매체",
+    "목소리",
+    "유엔",
+    "직원"
+   ],
+   "sent_at": "2026-12-22T12:37:34+09:00",
    "followup_count": 0
   }
  ]
