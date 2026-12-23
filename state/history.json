@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-22T12:37:34+09:00",
+ "updated_at": "2026-12-23T11:59:48+09:00",
  "entries": [
   {
    "url_hash": "776157cf22e3ea278c2650bc36b5f964daad26b1",
@@ -11258,6 +11258,373 @@
     "직원"
    ],
    "sent_at": "2026-12-22T12:37:34+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ae05dc03e405e6e2d02c2ee838e547653f3746f3",
+   "url": "https://www.etnews.com/20261223000172",
+   "simhash": "6d924350e5f062a3",
+   "event_key": "0fddcf11d82cdcb02a2a0f78344139dad59e9645",
+   "title": "현대차그룹, 아틀라스·모셔널 로보택시 티저 공개…CES 2027 '피지컬 AI' 바통 터치",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "2027",
+    "ces",
+    "로보택시",
+    "모셔널",
+    "아틀라스",
+    "현대차그룹"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "acb3b314f2d98c184bd06058afa67702e94a0f4c",
+   "url": "https://www.etnews.com/20261223000141",
+   "simhash": "413377c92049ca97",
+   "event_key": "3e7aa037d38e53f254f673dfa6fe0b64b87b69fb",
+   "title": "앤트로픽 급등에…미래에셋 글로벌LLM ETF, 상장 한 달 수익률 32.74%",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "etf",
+    "llm",
+    "글로벌",
+    "미래에셋",
+    "수익률",
+    "앤트로픽"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a9332cfb44adea5bba5e6418b6fd031735885145",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+   "simhash": "3ce9599916176401",
+   "event_key": "e745e9b36c0a7724fbf6ef129020a7ec86d693e6",
+   "title": "Mathematicians challenge OpenAI to show its receipts",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "challenge",
+    "mathematicians",
+    "openai",
+    "receipts",
+    "show"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "240a9eb0a688bc6c531ffc1b0237573134c71f64",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1seXdLZXZQSGVBWkRCcTF4MTFKVnZkcDg3VFhnbGpuNzRoZmFVMGljc0s4V1Z5b3FKMTRlWXFkWDQ2clFOVW5DZGRPanJlRFVuQWJPT2pkMWQ0MGg3ZHlzU2ZKWmNOTXRGQlE?oc=5",
+   "simhash": "4c779ff941f1003f",
+   "event_key": "ba9abb6881aaea07a948988cf2f3873eb9312353",
+   "title": "KT인베스트먼트, 800억 펀드로 반도체 등 AI 밸류체인 투자 나서",
+   "source": "AI타임스",
+   "category": "ai",
+   "tokens": [
+    "나서",
+    "밸류체인",
+    "펀드"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3ac861587f0786b2f74cd4082e08e743047177cb",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52M3U5b2JObFRLcFl5VkZnRUlkS3lHUllTSkRXNFN4SHFLRk13ZzBVUm5kZWZSRUFNX1BOcWlhQjVUMzJ6a1BTV0FBNzNURFU1b1hyZkdMbEdzSDJ3R1RNYVMzUjZHV1810gFuQVVfeXFMUFNZV3ZFUV8zaVhWVlp6M2hPeHRkbnlxdW5zVko5NnV5V2dVWE1aalk4bEV2SnR1TUZmaGlYUzctVVM0bDFIaEE3Z1JDM2t0ekIyQ0dVRnVMRFJDNzExcmU4NHJLWlJVX1VZS0ZYeHc?oc=5",
+   "simhash": "dbde56acb64634e4",
+   "event_key": "52a53f74103f31dfac7e413ff49f582643d320e1",
+   "title": "오픈AI 최신 모델, 반도체 설계도 '척척'…시놉시스·케이던스 주가 급락",
+   "source": "머니투데이",
+   "category": "ai",
+   "tokens": [
+    "모델",
+    "설계",
+    "시놉시스",
+    "오픈",
+    "최신",
+    "케이던스"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2bfb88dcf5ce5e4d0147c54cd6cfe884b318ac67",
+   "url": "https://platum.kr/archives/301983?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258d%2594%25ed%259c%25b4%25ec%258b%259d-%25eb%25a9%2594%25eb%25a6%25ac%25ec%2596%25b4%25ed%258a%25b8-%25ec%259d%25b8%25ed%2584%25b0%25eb%2582%25b4%25ec%2585%2594%25eb%2584%2590%25eb%25a1%259c%25eb%25b6%2580%25ed%2584%25b0-1000%25eb%25a7%258c-%25eb%258b%25ac%25eb%259f%25ac-%25ed%2588%25ac%25ec%259e%2590",
+   "simhash": "daa3d61518abb2f2",
+   "event_key": "42aeff0d30330b0f9a40bc6fb41c6ed2619fd342",
+   "title": "더휴식, 메리어트 인터내셔널로부터 1,000만 달러 투자 유치",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "달러",
+    "더휴식",
+    "메리어트",
+    "인터내셔널로"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "54df15d43ae164df47adcdc515524efa45c12027",
+   "url": "https://www.venturesquare.net/1139545/",
+   "simhash": "ae4be6782142c506",
+   "event_key": "0f5d446fe71c49dcaec13a1d284bd1797837ebde",
+   "title": "워터베이션, ‘큐에어워셔’로 프리 A 브릿지 투자 유치",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "브릿지",
+    "워터베이션",
+    "큐에어워셔",
+    "프리"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "42f62d9a9131ce5326c7d1f8483a206b97e4d110",
+   "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+   "simhash": "9d7d5ed40b2e4460",
+   "event_key": "da77d9157e1be53b063d2a41d3df16c286b5bd88",
+   "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+   "source": "TechCrunch Venture",
+   "category": "biz",
+   "tokens": [
+    "a16z",
+    "building",
+    "casado",
+    "martin",
+    "successful",
+    "westworld"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "50df7b4f79944fe4af0c5b30b77f0835c725dd62",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XdWlwMlhXdUI5eXpvODZvM1pYVjhweGFmeFhLaUNGR29TMHkyWDU0NjJaZl92VVJEOFR3TDVPWS1mQ3d3anptc0RLY0h5UQ?oc=5",
+   "simhash": "99e50c64462c2153",
+   "event_key": "d1fb61ec8a0e5833835a5817d4745c10a4dda6fa",
+   "title": "씨엔티테크, 대경권 로컬기업 32개사 투자 연결…LIPS 스케일업 지원 확대",
+   "source": "전자신문",
+   "category": "biz",
+   "tokens": [
+    "lips",
+    "개사",
+    "대경권",
+    "로컬기업",
+    "스케일업",
+    "씨엔티테크"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b25022c8760d89585bda7b8dd10397d657bade42",
+   "url": "https://mistral.ai/pricing/",
+   "simhash": "01c93bc788c14f7f",
+   "event_key": "e77ef880f6357fe26f794bc271ad46be13db9799",
+   "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "launching",
+    "max",
+    "mistral",
+    "tier",
+    "usage",
+    "vibe"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "303412314ec2969ea7a788bc45039ed3d688cad5",
+   "url": "https://www.yna.co.kr/view/AKR20261223082900001",
+   "simhash": "add1783cf156c114",
+   "event_key": "8d2c3a263b94c5683e84515e8eb24781a709ce73",
+   "title": "국힘, 본회의 상정 남은 8개 법안에도 필리버스터하기로",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국힘",
+    "남은",
+    "법안에",
+    "본회",
+    "상정",
+    "필리버스터하기"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8df192a3852410484c0e799d280e88661bb723a7",
+   "url": "https://www.yna.co.kr/view/AKR20261223065700001",
+   "simhash": "2fbc85dee7cd5d1f",
+   "event_key": "9575b0f9a43f48e5719d4670fdf000774689c3c3",
+   "title": "정점식 \"李대통령, 曺탄핵 입장 안밝히면 탄핵사유 되진 않겠나\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "대통령",
+    "안밝히면",
+    "않겠나",
+    "정점식",
+    "탄핵",
+    "탄핵사유"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "fbfce9d8dca5cb9abe7f9cdb8ac05d9a87303e03",
+   "url": "https://www.khan.co.kr/article/202612231114011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "6ac93182c402609d",
+   "event_key": "49265e7bb2c6d587879d6ba08deb3d2df8d80ad4",
+   "title": "[속보]문재인 전 대통령 ‘뇌물 혐의’ 국민참여재판 배제결정 수용…일반 재판 절차 밟기로",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "국민참여재판",
+    "뇌물",
+    "대통령",
+    "문재인",
+    "배제결정",
+    "혐의"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7f3664f81674357588cbc3257b7ff4f6671c3313",
+   "url": "https://www.khan.co.kr/article/202612230828001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "55505a601236724d",
+   "event_key": "16f65be79300925ac4889da7fce9cb969fff9063",
+   "title": "윤상현, 여권 일부 헌법재판관 비법조인 할당 법안 추진에 “오만의 극치 심판해야”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "비법조인",
+    "심판해야",
+    "여권",
+    "윤상현",
+    "일부",
+    "헌법재판관"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9eeefc0b40f8000e93b7ce1f5f8c5b65bce3dc19",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905351",
+   "simhash": "be377be52e1a3b45",
+   "event_key": "8934fd02d60193d630b67e98e48b30db1ba5fb0d",
+   "title": "한준호에 \"거짓말! 거짓말!\"…중고생 앞 망신살",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "거짓말",
+    "망신살",
+    "중고생",
+    "한준호"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9cb058cbca51242611cba7a32b186b9942cdd184",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-msv-eisenkot-protests-ashdod?traffic_source=rss",
+   "simhash": "c507507aa00a1369",
+   "event_key": "711e4f41e38bc86a1ba9275c77dde27699ea7ddb",
+   "title": "Anti-Eisenkot government protests in Israel",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "anti",
+    "eisenkot",
+    "government",
+    "israel",
+    "protests"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1c84ac72d88045fbd1281c80583f778f6807ff3c",
+   "url": "https://www.yna.co.kr/view/AKR20261223022851071",
+   "simhash": "86db83a884998220",
+   "event_key": "1a5760d3a424d305d0bffa29fa252aff16a00c95",
+   "title": "트럼프, 이스라엘 신임 총리 회담…이란전 관련 \"당장 계획없어\"(종합)",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "계획없어",
+    "신임",
+    "이란전",
+    "이스라엘",
+    "총리",
+    "트럼프"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ee6d79ff38b815d0647951d916ac0388decc08da",
+   "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+   "simhash": "a40692a2453ce319",
+   "event_key": "b504d286ab54601423908ba1c3f3286491ae5f7c",
+   "title": "What we know about Ukraine's new ballistic missile",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "ballistic",
+    "know",
+    "missile",
+    "ukraine"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "eabac20c9c5d44fa1cf551a41ebacfa309c15727",
+   "url": "https://www.aljazeera.com/news/2026/12/22/un-raises-palestinian-aid-appeal-as-israeli-barriers-hike-costs?traffic_source=rss",
+   "simhash": "2d56671ea0fa56bf",
+   "event_key": "7283d4bd8279e4801a7ad4b0c7fac4549d6a9c31",
+   "title": "UN raises Palestinian aid appeal as Israeli barriers hike costs",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "appeal",
+    "barriers",
+    "costs",
+    "israeli",
+    "palestinian",
+    "raises"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f71d0516d655b0e1536c10fd122c04976f1c2759",
+   "url": "https://www.yna.co.kr/view/AKR20261223004851108",
+   "simhash": "de93412bfd4483b8",
+   "event_key": "b11eb5c24f942e4ffa2be4f3f735d110c47c4de2",
+   "title": "러, 쿠르스크에 북한군 참전 기념물…\"전략적 동맹 확인\"(종합)",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "기념물",
+    "동맹",
+    "북한군",
+    "전략적",
+    "참전",
+    "쿠르스크"
+   ],
+   "sent_at": "2026-12-23T11:59:48+09:00",
    "followup_count": 0
   }
  ]
