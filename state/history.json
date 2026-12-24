@@ -1,385 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-23T11:59:48+09:00",
+ "updated_at": "2026-12-24T11:58:16+09:00",
  "entries": [
-  {
-   "url_hash": "776157cf22e3ea278c2650bc36b5f964daad26b1",
-   "url": "https://techcrunch.com/2026/11/17/model-ml-raises-250m-to-automate-investment-banking-grunt-work/",
-   "simhash": "8d2ad10e95d08935",
-   "event_key": "26bddcf900125f2fef9604e753b020d48227a27f",
-   "title": "Model ML raises $250M to automate investment banking grunt work",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "automate",
-    "banking",
-    "grunt",
-    "investment",
-    "model",
-    "raises"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b4420b34b7621c1f9631f48bdb60ddfa2552bed2",
-   "url": "https://www.theverge.com/news/1035957/meta-alexandr-wang-sam-altman-instagram-ai-deepfake",
-   "simhash": "6316b1dbe35e0721",
-   "event_key": "39f375e3e5dc0c8ef14729cb8096fbe3a786afbc",
-   "title": "Not even Sam Altman is safe from AI deepfakes on Instagram",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "altman",
-    "deepfakes",
-    "even",
-    "instagram",
-    "safe",
-    "sam"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6ab4eb3121ad6e1222a44766f1d52453a0c00990",
-   "url": "https://techcrunch.com/2026/11/17/protons-lumo-a-privacy-focused-alternative-to-chatgpt-and-claude-arrives-on-desktop/",
-   "simhash": "249d702e7c1f01ec",
-   "event_key": "8944f4f291754d14adfc59da889974136563df2f",
-   "title": "Proton’s Lumo, a privacy-focused alternative to ChatGPT and Claude, arrives on desktop",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "alternative",
-    "arrives",
-    "chatgpt",
-    "desktop",
-    "focused",
-    "privacy"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f5403d7bcd37d29db45309f0280cc0c0d493f355",
-   "url": "https://www.etnews.com/20261117000384",
-   "simhash": "7a878b300046548c",
-   "event_key": "708a350f0e1b989aea1f55e7eec675b8fdb41a33",
-   "title": "손짓 한 번에 스스로 찾아오는 'AI 물류 로봇'",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "로봇",
-    "물류",
-    "번에",
-    "손짓",
-    "스스",
-    "찾아오"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0488c951c7292232f15faa7e7a24755077b6edf3",
-   "url": "https://www.theverge.com/tech/1035756/google-spark-ai-tasks-free",
-   "simhash": "bfed14a8b75c0790",
-   "event_key": "fe1a839f1460a5f44a194c0783b9d51118149efa",
-   "title": "Google’s Spark AI agent becomes ‘Tasks’ — and now it’s free",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "agent",
-    "becomes",
-    "free",
-    "google",
-    "spark",
-    "tasks"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d26a7bde3e3fbfaa723d8e0f28fabc823df101b4",
-   "url": "https://platum.kr/archives/298823?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b3%25b5%25ea%25b3%25b5%25ea%25b8%25b0%25ec%2588%25a0%25eb%25a1%259c-%25ec%25b0%25bd%25ec%2597%2585%25ed%2595%259c-%25ea%25b8%25b0%25ec%2597%2585-%25ec%2583%2581%25ec%259e%25a5-%25ec%259a%2594%25ea%25b1%25b4%25ea%25b3%25bc-vc-%25ed%2588%25ac%25ec%259e%2590-%25ea%25b8%25b0%25ec%25a4%2580%25ec%259d%2584-%25ed%2595%259c",
-   "simhash": "ff61504eafb502d0",
-   "event_key": "2160993036c748a77894ba6c74dd42128a5f0190",
-   "title": "공공기술로 창업한 기업, 상장 요건과 VC 투자 기준을 한자리에서",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "공공기술",
-    "기업",
-    "상장",
-    "요건",
-    "창업한",
-    "한자리"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "da2e79598f4df2c38d8ae3e1480d7d6fec8dbccc",
-   "url": "https://platum.kr/archives/298795?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25a9%2594%25eb%2594%2594%25ec%259d%25b8%25ed%2585%258c%25ed%2581%25ac-338%25ec%2596%25b5-%25ec%259b%2590-%25ec%258b%259c%25eb%25a6%25ac%25ec%25a6%2588c-%25ec%259c%25a0%25ec%25b9%2598-ai-%25eb%25a1%259c%25eb%25b4%2587%25eb%2582%25b4%25ec%258b%259c%25ea%25b2%25bd-%25eb%2584%2598%25ec%2596%25b4",
-   "simhash": "4ac7b56cff5e7fe5",
-   "event_key": "2bd759266f425e725587f5bc50b3fa61529d63a7",
-   "title": "메디인테크, 338억 원 시리즈C 유치… AI 로봇내시경 넘어 수술로봇 개발",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "개발",
-    "넘어",
-    "로봇내시경",
-    "메디인테크",
-    "수술로봇",
-    "시리즈"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "bec78e9702b1517e441d1104662360a47acad1d7",
-   "url": "https://techcrunch.com/2026/11/16/cybersecurity-ai-startup-corma-reaches-1b-valuation-in-about-3-months/",
-   "simhash": "eb87588b170d87b0",
-   "event_key": "cff66eda2501a33e472c06cda09cb3cca9182a0b",
-   "title": "Cybersecurity AI startup Corma reaches $1B valuation in about 3 months",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "corma",
-    "cybersecurity",
-    "months",
-    "reaches",
-    "startup",
-    "valuation"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a62b54b5d8683ec7e9d6c3ac08cb44a5651e8920",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qTkM5eWV4MFFqd2lOQXRUYTR4bzlhcV9MaDk3cllsSUhqbGhFWmxaem1fQjlNWTdYYmVwNUxZVEtiM3JIZWxRdHRyVHpJUQ?oc=5",
-   "simhash": "af1eb90ac4eaf9bd",
-   "event_key": "a296cff098916ff53107d455c98e96821e678f7b",
-   "title": "소상공인 10명 중 3명 폐업도 제때 못해…빚·인수자 부담에 평균 16.7개월 소요",
-   "source": "전자신문",
-   "category": "biz",
-   "tokens": [
-    "개월",
-    "못해",
-    "부담",
-    "인수자",
-    "제때",
-    "평균"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3da82e8464b9048f538e74a780b8caa51a82289d",
-   "url": "https://www.ft.com/content/dbde7a30-548c-4f9d-a4be-7898a0c24dcf",
-   "simhash": "2a70d62724c062a3",
-   "event_key": "85ce544bd78fc8573ff35810cdaa1ea83d23e965",
-   "title": "Nvidia stopped disclosing Singapore sales as revenues hit $104B",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "disclosing",
-    "nvidia",
-    "revenues",
-    "sales",
-    "singapore",
-    "stopped"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6bed2ca6b3758a4cb714c90e0bd7067aa8f713e6",
-   "url": "https://www.yna.co.kr/view/AKR20261118098800053",
-   "simhash": "27a8b82892004d00",
-   "event_key": "653da741f698b6452154d2cfabaa6093234b74c9",
-   "title": "경찰, '공무원 동원 당원모집' 권기창 안동시장 구속영장 신청",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "경찰",
-    "공무원",
-    "구속영장",
-    "권기창",
-    "당원모집",
-    "안동시장"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1a46a55a31273f291cde2b23f774f3043bc7a641",
-   "url": "https://www.yna.co.kr/view/AKR20261118097300001",
-   "simhash": "cfc38877e2f27188",
-   "event_key": "21ec59a19a0f411b5d7131133ee2f360cecf5e9a",
-   "title": "국힘, 與민주유공자법 추진에 \"내일 상정법안 모두 필리버스터\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국힘",
-    "민주유공자법",
-    "상정법안",
-    "추진",
-    "필리버스터"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "cd307be1ef34b6a9ae9c09523568c61494f62e90",
-   "url": "https://www.khan.co.kr/article/202611181208001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "5a46ea1bd4a3cde8",
-   "event_key": "096702c4ed33addd372e9e475efe4c5acf0c1f30",
-   "title": "오세훈 “세운4구역 소송, 국가유산청 반드시 질 것···정치적 목적 행정농단”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "국가유산청",
-    "반드시",
-    "세운",
-    "오세훈",
-    "정치적",
-    "행정농단"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4cd9695e62b1c1ddcb23de725a0eb0e116ef773e",
-   "url": "https://www.khan.co.kr/article/202611181119001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "d8c80f2fd9fa3bba",
-   "event_key": "cd61898989c9eb514e372219e633dafa902e26e4",
-   "title": "미 전문가 “김정은, 중국 전용기 탈 수도”···북·미 회담 가능성 작지만 희망 섞인 관측 솔솔",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "가능성",
-    "김정",
-    "수도",
-    "전문",
-    "전용기",
-    "중국"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4170e7efdeb8b724369483487bdb38b35cc055c1",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008851394",
-   "simhash": "6327cff62f92ab1c",
-   "event_key": "3a6caf6d1d889a4a9021872df9671806a4329e76",
-   "title": "국힘, 이 대통령 수능 포상금 지시에 \"사시 어떻게 합격했는지 의심스러워\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "국힘",
-    "어떻게",
-    "의심스러워",
-    "지시",
-    "포상금",
-    "합격했는지"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d605c6185bec7d6b7f645a0e351ed252b6ffd262",
-   "url": "https://www.theguardian.com/us-news/2026/nov/17/mary-peltola-alaska-senate-race",
-   "simhash": "e0c5b85b9a8d19c1",
-   "event_key": "8a98748b3b13b06fc1ab8749b0340a297276d74f",
-   "title": "Mary Peltola beats Republican Dan Sullivan in Alaska to give Democrats 56 Senate seats",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "alaska",
-    "democrats",
-    "peltola",
-    "republican",
-    "senate",
-    "sullivan"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6355b1e930409e2113057f46cc50a5b18f032379",
-   "url": "https://www.yna.co.kr/view/AKR20261118097400073",
-   "simhash": "270eae57429b6a2e",
-   "event_key": "9c973b8971b42bddf708d3eb33f28453c6208713",
-   "title": "미중러 '빅딜'에 소외될라…'신얄타 체제' 우려에 속 타는 일본",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "미중러",
-    "빅딜",
-    "소외될라",
-    "신얄타",
-    "우려",
-    "체제"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0d16dbbdfa58eb66e386126214579085a8465445",
-   "url": "https://www.yna.co.kr/view/AKR20261118071552009",
-   "simhash": "dfc89f6fa6e3705a",
-   "event_key": "88ec9848b7a340a9de1ea547a97da0c25616ff71",
-   "title": "美국무 \"트럼프, 북미 정상회담에 진지…성사 안 될 수도\"(종합)",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "국무",
-    "북미",
-    "성사",
-    "정상회담",
-    "진지",
-    "트럼프"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "355946cc040d35e2f9fe451ca49b835bcc9bb883",
-   "url": "https://www.theguardian.com/world/2026/nov/18/brexit-work-travel-rules-urgent-improvement-cbi",
-   "simhash": "01261a90bd42146b",
-   "event_key": "620eac957e81bd47482a2b6c02c103a4d58636ea",
-   "title": "Brexit work travel rules need urgent improvement, say UK business leaders",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "brexit",
-    "business",
-    "improvement",
-    "leaders",
-    "travel",
-    "urgent"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0f45a7c6a244b65d25a9f40dd12ca1a9663d4531",
-   "url": "https://www.aljazeera.com/news/2026/11/18/what-is-trump-hoping-to-achieve-at-apec-meeting-in-china?traffic_source=rss",
-   "simhash": "25581e1f15d845cd",
-   "event_key": "7187bddaa9b5f1d68801d152728f32a61e993b8c",
-   "title": "What is Trump hoping to achieve at APEC meeting in China?",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "achieve",
-    "apec",
-    "china",
-    "hoping",
-    "meeting"
-   ],
-   "sent_at": "2026-11-18T12:57:11+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "acb7f96633bb039817f682083f574f12e12b6eb9",
    "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
@@ -11625,6 +11247,385 @@
     "쿠르스크"
    ],
    "sent_at": "2026-12-23T11:59:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "acb3b0bd5857e8dbd059cbcd93c6d605b6650a2b",
+   "url": "https://www.etnews.com/20261224000076",
+   "simhash": "5ea8b76f7f2df341",
+   "event_key": "d2761f887aa3f638689b993d54075a5cefada097",
+   "title": "올트먼 오픈AI CEO “AI 지능 제한해야”…美 연방 감독기구 제안",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "ceo",
+    "감독기구",
+    "오픈",
+    "올트먼",
+    "제한해야",
+    "지능"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "29452ea623c7f9618e4dd83567a6661de3330716",
+   "url": "https://www.etnews.com/20261224000038",
+   "simhash": "e2a201b828d94f9c",
+   "event_key": "202a8cf95f19b4cc3870f4dfe09e25426586b54f",
+   "title": "美 청년의 우연한 발견… 中 알리바바, 수출 금지된 '엔비디아 칩' 이름 바꿔 쓰고 있었다",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "금지된",
+    "알리바바",
+    "엔비디아",
+    "우연한",
+    "있었다",
+    "청년"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7961b417b7e529af90ff10bb5a169fb1e1f347f7",
+   "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+   "simhash": "6ddb791c7ac6ad0b",
+   "event_key": "a04ebc8f0f0ea665af429b44b3ac9a83711e6c7b",
+   "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "agents",
+    "anthropic",
+    "catch",
+    "humans",
+    "inside",
+    "show"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "fa035a94507ef2b4014b226d899c5fefb4fc0706",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "simhash": "8d37daba8c2e1ba2",
+   "event_key": "f9a077eb35afc76ce2ffb28299799d4a3e68519c",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "altman",
+    "attention",
+    "federal",
+    "government",
+    "proposes",
+    "requires"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "378c092c603c7d76892abef9a152eaa368c714f8",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Zb2FTN2VZdHJUcnVwM3NuaVh3REFnNmE4eVpJT3JBbWxTVTk4NWZpQ2h4WHBaaWRQVmdKenhaUkJ4ckNIOHFaelpubHZKSDZ0bVBRYjg2QmpQSUJzci1kT0tmZTJsOUU?oc=5",
+   "simhash": "8e9bbec0e782e120",
+   "event_key": "9b8470b0941467d61366cf3b3d9e6d6b1b3d90c0",
+   "title": "서울시, 청년 50만 명에 고성능 생성형 AI 1년간 무료 제공…내년 1월 4일부터 신청",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "고성능",
+    "명에",
+    "생성형",
+    "서울시",
+    "일부터",
+    "청년"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c6ddb0ebc85f19961178a39d96974960bf87f34a",
+   "url": "https://platum.kr/archives/302132?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258d%2594%25ec%259d%25b8%25eb%25b2%25a4%25ec%2585%2598%25eb%259e%25a9-26%25eb%2585%2584-%25ed%258c%2581%25ec%258a%25a4-18%25ea%25b0%259c%25ec%2582%25ac-%25ec%2584%25a0%25ec%25a0%2595%25eb%2594%25a5%25ed%2585%258c%25ed%2581%25ac-4%25ea%25b0%259c%25ec%2582%25ac-%25ed%258f%25ac%25ed%2595%25a8",
+   "simhash": "d048123cb81643cc",
+   "event_key": "9dc2f5594b3216ea15a4e43c49f006f45e816bdc",
+   "title": "더인벤션랩, 26년 팁스 18개사 선정…딥테크 4개사 포함",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "개사",
+    "더인벤션랩",
+    "딥테크",
+    "팁스",
+    "포함"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bc62b6321f97486f8ea8544808ef2cfdfb09a64a",
+   "url": "https://platum.kr/archives/302126?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%25ac%25b4%25ec%25a0%2584-%25eb%25b3%25b4%25ea%25b3%25a0%25eb%25a5%25bc-%25eb%2594%2594%25ec%25a7%2580%25ed%2584%25b8-%25ec%25a0%2595%25eb%25b3%25b4%25eb%25a1%259c%25ed%258f%25ac%25eb%25b3%2591-ai-%25eb%25b0%2594%25eb%25b0%2594%25eb%259d%25bc-%25eb%25a7%258c%25eb%2593%25a0-%25eb%2589%25b4",
+   "simhash": "426d024c6212f9e0",
+   "event_key": "05bdde7528d68b089899c251bb6411a9beccff5f",
+   "title": "무전 보고를 디지털 정보로…포병 AI ‘바바라’ 만든 뉴타입인더스트리즈 프리A 유치",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "뉴타입인더스트리",
+    "디지털",
+    "무전",
+    "바바라",
+    "보고",
+    "정보"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "309c84e12d388005f4376c7b47a9badddb39f3b4",
+   "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+   "simhash": "afdd16de0c189781",
+   "event_key": "07e6901874d934db4991ee4ccbe2822b78b28cb8",
+   "title": "Mercor acknowledges customers paused projects after security incident",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "acknowledges",
+    "customers",
+    "incident",
+    "mercor",
+    "projects",
+    "security"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5e8032613efd6d67f63dfdf60ae75bb2ae668eec",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NTXRqLXlXbnQ0NGxxTHVZbXVad2VFNzNwbnVMbkF6OVZoaDU3dldBY0lLb2JlU0xRU1dOcDdrU1p4WEVUX1lQd0NJNGpkZThlejJzUUJXZzlkeWQwTzVNZNIBeEFVX3lxTFBfQUh0VHR6bE9WYWt4Ni05TUxoZy1DbGZpaFJ6OF9pNGpNeFBsZFZJcVRucng3Sk1pSUhvdG9JaV94bFB0Q3owazR6SzcxeHg2d25FWThlOGd4Q09vc2FxalptMEJtaUFCNkhEZklXcC1GWm5GOGx1WQ?oc=5",
+   "simhash": "0d670cba456fd987",
+   "event_key": "8bba44b681218ad5a36e7a12898a836049576838",
+   "title": "새출발기금 문 넓히되 '꼼수 폐업' 막는다…6개월 영업 요건 신설",
+   "source": "뉴시스",
+   "category": "biz",
+   "tokens": [
+    "개월",
+    "꼼수",
+    "넓히되",
+    "막는다",
+    "새출발기금",
+    "폐업"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "144efcbb8381bb3753ba6ec10383d8a306aa212d",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CM21Nc3daQTNhZ3hKdGRWZG1ZUnZVN3RiU3QteDd1U3lMTjlSM3p0eXA1NjJxWFBrYlkwMzlxbWs3VXBXcTNlWENFZFoyeGNHVFJUbWFEcFdWdw?oc=5",
+   "simhash": "30df03fbd4e98952",
+   "event_key": "3ca1975065b1b7b45dcb77e9409edd1cb1ca1bc4",
+   "title": "\"카페도 이제 힘들어요\"…돈 될 만한 업종 따로 있었다 [트렌드+]",
+   "source": "한국경제",
+   "category": "biz",
+   "tokens": [
+    "만한",
+    "업종",
+    "이제",
+    "있었다",
+    "카페",
+    "힘들어요"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2dd44f88f002d1d55e695ce39f9a064596819ebb",
+   "url": "https://www.yna.co.kr/view/AKR20261224072200001",
+   "simhash": "d396d08a7f3a8da9",
+   "event_key": "17e0c2464e1fc726ade29c36a91a17158fd35738",
+   "title": "출구 못 찾는 與…'대학생엔 거듭 대화 손짓·曺엔 강경'만 반복",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "거듭",
+    "대학생엔",
+    "대화",
+    "손짓",
+    "찾는",
+    "출구"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bd8b139d102c3bafcaeb996648b18a4e365e5cd6",
+   "url": "https://www.yna.co.kr/view/AKR20261224054900001",
+   "simhash": "cd05673d31018905",
+   "event_key": "3da76db4cb1e487409f3ce7b0f0ce17b911e9efb",
+   "title": "국힘, 전남대 탄핵규탄 결의에 \"정치가 넘지 못한 지역 벽 넘어\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "결의",
+    "국힘",
+    "넘지",
+    "전남대",
+    "정치",
+    "탄핵규탄"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bcdbab132a892c6905fbdd0e3fcc4ed7a8e30eb8",
+   "url": "https://www.khan.co.kr/article/202612241132001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "26996bba0aef4e5e",
+   "event_key": "536d40bab4616d0a27fc7030b3ebafac99b296cb",
+   "title": "민주당 제주 의원들, 공공기관 이전 항의 “이게 균형발전이냐…정부 결정에 깊은 유감”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "공공기관",
+    "균형발전이냐",
+    "민주당",
+    "의원들",
+    "제주",
+    "항의"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a83d1f13b65ed1edecdc38e224e71e834a4958d5",
+   "url": "https://www.khan.co.kr/article/202612241045001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "488c8cf69cb440b0",
+   "event_key": "d20d85bec55a6b6c1158a3b029c1bc3db9416d5c",
+   "title": "한성숙 “정치적 입장차, 국민 삶 우선할 수 없어”…일몰법 처리 촉구",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "국민",
+    "우선할",
+    "일몰법",
+    "입장차",
+    "정치적",
+    "한성숙"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "59f58fc7b32618bd191025e4939f42f60e01c5e5",
+   "url": "https://www.mk.co.kr/news/politics/12242047",
+   "simhash": "a8cafb0a16cea797",
+   "event_key": "71d1dcf74a88a11bad38a1fbcdb57910601d06f0",
+   "title": "민주당 “일몰법안 처리 막는 국민의힘…연내 처리 책임 다할 것”",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "국민의힘",
+    "막는",
+    "민주당",
+    "연내",
+    "일몰법안",
+    "처리"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bfabd325acc1bfc50bb2184de6975c3759f4d8e6",
+   "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "simhash": "46f7689c510aca2f",
+   "event_key": "ba2d1b64509565591eab980e7d5645c9595c41eb",
+   "title": "US and China agree to extend trade truce by six months",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "agree",
+    "china",
+    "extend",
+    "months",
+    "trade",
+    "truce"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a28b8d021f60dec23f7e92081872bcc43bb35409",
+   "url": "https://www.yna.co.kr/view/AKR20261224045600071",
+   "simhash": "c23c842ec1764695",
+   "event_key": "8d032a3e911b176f6bbc23df248d8a145aab7897",
+   "title": "트럼프 \"러·우크라, 성탄 휴전 충실한 이행 토대로 종전하길\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "성탄",
+    "우크라",
+    "이행",
+    "종전하길",
+    "충실한",
+    "휴전"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e4e2e7bd1ba0d1b8560273a3ca549bc43860a0b7",
+   "url": "https://www.yna.co.kr/view/AKR20261224036600009",
+   "simhash": "a4f9a60bf41c6f56",
+   "event_key": "01ba3bfb52ebf18d8692806dd2f7bd63b4b19046",
+   "title": "\"러시아, 내년 유럽 상대 하이브리드전 강화…암살까지 계획\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "강화",
+    "러시아",
+    "상대",
+    "암살",
+    "유럽",
+    "하이브리드전"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f8969112760799db1e06d2a8a642c0773a10247d",
+   "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss",
+   "simhash": "6254882295ced827",
+   "event_key": "e0e5877b8edc77767e663d8c8a843d497c348748",
+   "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "anwar",
+    "barisan",
+    "malaysia",
+    "nasional",
+    "survives",
+    "tough"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f8dd9849bb79af320aa858589b4f88f90652b07e",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss",
+   "simhash": "6054079f75f92aff",
+   "event_key": "4f06575f958c1e380faa3e4cc0f6212dcf9ba7c8",
+   "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "ceasefire",
+    "christmas",
+    "condemns",
+    "russian",
+    "strikes",
+    "zelenskyy"
+   ],
+   "sent_at": "2026-12-24T11:58:16+09:00",
    "followup_count": 0
   }
  ]
