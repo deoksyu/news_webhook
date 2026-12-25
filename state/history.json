@@ -1,379 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-24T11:58:16+09:00",
+ "updated_at": "2026-12-25T11:51:17+09:00",
  "entries": [
-  {
-   "url_hash": "acb7f96633bb039817f682083f574f12e12b6eb9",
-   "url": "https://techcrunch.com/2026/11/18/satya-nadella-predicts-ai-agents-will-reshuffle-the-economics-of-the-web/",
-   "simhash": "8760b3cf3db06f16",
-   "event_key": "ab8c9b0a94506f9c2ba81d945efbd8edf7e31382",
-   "title": "Satya Nadella predicts AI agents will reshuffle the economics of the web",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "agents",
-    "economics",
-    "nadella",
-    "predicts",
-    "reshuffle",
-    "satya"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "14150766ef027475f97f57d1decaf5c6ab3ae2fe",
-   "url": "https://www.etnews.com/20261119000169",
-   "simhash": "62cbb450c14c9433",
-   "event_key": "961107a72952ff20a2bec89dc5702ee9306fe4e2",
-   "title": "“챗GPT로 진단서 41장 위조”…50일간 복무 이탈한 사회복무요원",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "gpt",
-    "사회복무요원",
-    "위조",
-    "이탈한",
-    "일간",
-    "진단서"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "723c0e43ed122a25799e0d928b8d10415f9cc700",
-   "url": "https://www.etnews.com/20261119000165",
-   "simhash": "33a57a13790ab658",
-   "event_key": "badd8c330a6c9ccdf07803402cd69f2973fe8e43",
-   "title": "장동혁 “李 대통령, 수능 망치는 '수능냥이'…혼란 땐 정권 책임”",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "대통령",
-    "망치",
-    "수능",
-    "수능냥",
-    "장동혁",
-    "혼란"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b7121aa7617648f3e62fbd2104fd30b180d252dd",
-   "url": "https://techcrunch.com/2026/11/18/anthropic-reportedly-prices-ipo-at-83-a-share-above-projected-range/",
-   "simhash": "ff57536078b36388",
-   "event_key": "91994b80459ec1b8661b3d4527109ca490a9310a",
-   "title": "Anthropic prices IPO at $83 a share, above projected range",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "above",
-    "anthropic",
-    "prices",
-    "projected",
-    "range",
-    "share"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "14c609265d0e616eb9dae707c16ba7ffb6f8ceee",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google",
-   "simhash": "a02e5a1f940a3f7d",
-   "event_key": "e66b4f4caf5e1ebfd7df16c0f5ae9cbe449e2496",
-   "title": "The nation’s largest school districts consider ditching Google Search",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "consider",
-    "districts",
-    "ditching",
-    "largest",
-    "nation",
-    "school"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "fe99097019a9b72bd29077a5d73015005a4d4b8e",
-   "url": "https://www.venturesquare.net/1129923/",
-   "simhash": "720d6801024623b7",
-   "event_key": "4e8e4533a364bacabcc0ad00c5e4afffb3b2cc6d",
-   "title": "기술보증기금·서울대, 대학 딥테크 창업기업 발굴 협력…특례보증·투자 연계 지원",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "기술보증기금",
-    "대학",
-    "딥테크",
-    "서울대",
-    "창업기업",
-    "특례보증"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "16c80bf29c7cc8124ed622f1b4845b067db8868d",
-   "url": "https://platum.kr/archives/298891?utm_source=rss&utm_medium=rss&utm_campaign=%25ea%25b3%25b5%25ea%25b3%25b5%25ea%25b1%25b4%25eb%25ac%25bc%25ec%2597%2590-%25ed%2583%259c%25ec%2596%2591%25ea%25b4%2591-%25ec%2599%25b8%25ec%259e%25a5%25ec%259e%25ac-%25ec%258b%25a4%25ec%25a6%259d%25ed%2595%259c-%25ed%2595%25b5%25ec%2582%25ac%25ec%2597%2590%25eb%2584%2588%25ec%25a7%2580-%25ec%259d%2598%25ec%25a0%2595",
-   "simhash": "927c556fd93fe694",
-   "event_key": "872f7a05b348b2dae308d5c766d766afdce9ede8",
-   "title": "공공건물에 태양광 외장재 실증한 핵사에너지, 의정부 지역 연계 창업 챌린지 대상",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "공공건물",
-    "실증한",
-    "외장재",
-    "의정부",
-    "태양광",
-    "핵사에너지"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3945b7a2bc1594f1d106cc36adaf49c08763659d",
-   "url": "https://techcrunch.com/podcast/how-toyota-is-betting-on-a-future-beyond-cars/",
-   "simhash": "aa345e5365f24d00",
-   "event_key": "6e3529e95ce31a45458c79af0292f26cc58ccba0",
-   "title": "How Toyota is betting on a future beyond cars",
-   "source": "TechCrunch Venture",
-   "category": "biz",
-   "tokens": [
-    "betting",
-    "beyond",
-    "cars",
-    "future",
-    "toyota"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "64eb9e827ac1d536286b226887711a3825ca75c2",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DOE1HNVgxb3NobTdRU2NvYTdXYUpWVU9iTEJ0cGNYd0Q4Wjl5ZDMxeW91VThORE1sUkF5cVdidkN3ZXp2R21HWTZNSlJMZEdSUUpaRGt3QTJMSlVZa3RZY09UZ0JybGtWaXl3ZlB0OA?oc=5",
-   "simhash": "e787b6292308ded3",
-   "event_key": "b1cc238a2144816497e79ef7a27b89fdde773768",
-   "title": "소상공인연합회, ‘2026 업종별 AI 활용 초기창업자 육성캠프’ 성과공유회 성공리 개최",
-   "source": "서울신문",
-   "category": "biz",
-   "tokens": [
-    "2026",
-    "성과공유회",
-    "소상공인연합회",
-    "업종별",
-    "육성캠프",
-    "초기창업자"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a6c50a3fde5eeed129ccd79bec263293572ddf36",
-   "url": "https://violetpixel.com/blog/2026-11-17-we-need-smart-people-who-give-a-shit/",
-   "simhash": "c94424f386ca80c2",
-   "event_key": "269fcdedee07566165e81834f4fe4d027d426868",
-   "title": "We need smart people who give a shit",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "give",
-    "need",
-    "people",
-    "shit",
-    "smart"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b8e6e1b7838bd4fa1e02c7b905adafdfffd03808",
-   "url": "https://www.yna.co.kr/view/AKR20261119055800062",
-   "simhash": "1f2268340880352f",
-   "event_key": "0656ca7815e55a27e695684ebe1c1c03594bf336",
-   "title": "심재국 평창군수, 국회 찾아 2027년 현안사업 국비 요청",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "2027",
-    "국회",
-    "심재국",
-    "찾아",
-    "평창군수",
-    "현안사업"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c057971d07ce815f95719bbbe8d130c43f287775",
-   "url": "https://www.yna.co.kr/view/AKR20261119022700001",
-   "simhash": "883e5013440338f4",
-   "event_key": "ef110c14493f41ce30174237b5952391ccd64a8d",
-   "title": "김민석, 시진핑 '대화지지' 발언에 \"북미대화 임박 해석은 무리\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "김민석",
-    "대화지지",
-    "발언",
-    "북미대화",
-    "시진핑",
-    "임박"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "920458606a8a78411d28c52f77cafa032e47ad40",
-   "url": "https://www.khan.co.kr/article/202611191115021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "e69d9eccf30b8944",
-   "event_key": "98c40a0f246de979152d95eeac31f9b798be7d52",
-   "title": "강대국 외교서 일본 패싱 우려···다카이치, 미중러 회담 후 트럼프와 통화 추진",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "강대국",
-    "다카이치",
-    "미중러",
-    "외교서",
-    "일본",
-    "트럼프"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7b9cb1bc8895d2c2552470d1a797864466d631f4",
-   "url": "https://www.khan.co.kr/article/202611191106001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "04be18045201e52c",
-   "event_key": "45047eecdc9da132ccb80ae97cabce329838028a",
-   "title": "김정은, 북·중 접경지서 떨어진 ‘동해안 일대’ 시찰…북·미 대화는?",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "김정",
-    "동해안",
-    "떨어진",
-    "시찰",
-    "일대",
-    "접경지서"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b6545a7c425aa5817430d94ea75a18ebdcae4cca",
-   "url": "https://www.mk.co.kr/news/politics/12213488",
-   "simhash": "e9ea909c9836406f",
-   "event_key": "44bfd148c7e68f309938ae8d97fa459a345bba22",
-   "title": "외통위 전체회의",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "외통위",
-    "전체회"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "cf63c8be8c894e6a812cd4dfc31a73a9b7b2f63f",
-   "url": "https://www.theguardian.com/us-news/live/2026/nov/18/donald-trump-mary-peltola-alaska-hakeem-jeffries-democrats-republicans-congress-house-senate-midterms-latest-news-updates",
-   "simhash": "2d775f1eb50d69d5",
-   "event_key": "45a9eef294bbe7259f15dc08635e87e6e10657be",
-   "title": "Trump downplays US outages and Nvidia security concerns in remarks before China summit – as it happened",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "concerns",
-    "downplays",
-    "happened",
-    "outages",
-    "remarks",
-    "security"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f98fa750e30246b20d67707fa59f2200452ba757",
-   "url": "https://www.yna.co.kr/view/AKR20261119086700071",
-   "simhash": "b256d1a64afe0a06",
-   "event_key": "f08a225d51dcee3627471553641c8a0888353f9e",
-   "title": "트럼프, 3자회담 배경에 \"적대관계였던 중러 가까워져서\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "가까워져서",
-    "배경",
-    "자회담",
-    "적대관계였던",
-    "중러",
-    "트럼프"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "02e8b5abdfd463964fd51d9be42f7c3e988dceb4",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/19/chinas-xi-greets-putin-and-trump-at-apec-before-historic-summit?traffic_source=rss",
-   "simhash": "fd6619db310adba9",
-   "event_key": "cf5bb9984d85edca9d082cf5706164a01a62a369",
-   "title": "China’s Xi greets Putin and Trump at APEC before historic summit",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "before",
-    "china",
-    "greets",
-    "historic",
-    "putin",
-    "summit"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "35b5719fa851d003015fa8c1c038f3f1f414c33b",
-   "url": "https://www.aljazeera.com/news/2026/11/19/what-do-trump-putin-and-xi-want-from-their-shenzhen-meeting?traffic_source=rss",
-   "simhash": "ae609c0b5d580f29",
-   "event_key": "5df56471a9e1324cf4617a7690457660c6ea3a8c",
-   "title": "What do Trump, Putin and Xi want from their Shenzhen meeting?",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "meeting",
-    "putin",
-    "shenzhen",
-    "want"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c343473df8cd478d0051dcd708a353c2b4813e79",
-   "url": "https://www.yna.co.kr/view/AKR20261119077300009",
-   "simhash": "f78d598d154aace8",
-   "event_key": "559fba114fd59a062bbe79c510aa30ff42d7ad19",
-   "title": "\"악몽 같은 상황\"…미중러 3자정상회담에 불안한 동맹국들",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "같은",
-    "동맹국들",
-    "미중러",
-    "불안한",
-    "악몽",
-    "자정상회담"
-   ],
-   "sent_at": "2026-11-19T12:54:58+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "2ed09bbf2a0c5d3caf687cc3cd490b620fb8caba",
    "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
@@ -11626,6 +11254,379 @@
     "zelenskyy"
    ],
    "sent_at": "2026-12-24T11:58:16+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "95c68ee5701809132329ce9f8c6303a56ba57a44",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "simhash": "4f5f9885d49a0fab",
+   "event_key": "2c13c992d2f3f8e4ca5a3444c89bb4c4df1142aa",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "agents",
+    "anti",
+    "capitalist",
+    "defense",
+    "openai",
+    "poet"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b02c4fdca24c55b5065c8cdacd25d3a9c58ac4b4",
+   "url": "https://www.etnews.com/20261225000022",
+   "simhash": "de1bbf223eb1b7a0",
+   "event_key": "a7aba7a5ebacdad21ba26a4a3b2bef037cf904aa",
+   "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "네덜란드",
+    "메타",
+    "법원",
+    "사생활",
+    "안경",
+    "판매"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8a8b8a932783b4c3bfbfed4836aaaed2611855a6",
+   "url": "https://www.etnews.com/20261224000254",
+   "simhash": "79004d4f34804f09",
+   "event_key": "68e426abb0c3db15f50ad2ea7e4fc2507c352d16",
+   "title": "[AI 선정 2026 국내 10대 뉴스]'수출 1조달러'·'AI發 해킹' 등",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "2026",
+    "국내",
+    "선정",
+    "수출",
+    "조달러",
+    "해킹"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "030bc2c4c896d30146a7feaf83f55d5008fbc2b1",
+   "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "simhash": "aea8122b14d845a3",
+   "event_key": "528f1ecc86bff7bfcd4b50751040ade677edf08d",
+   "title": "Popular to-do app Things now works with ChatGPT and Claude",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "app",
+    "chatgpt",
+    "claude",
+    "popular",
+    "things",
+    "works"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ea7db78c959a1fb9e80833e1d07212496512e4fb",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVzdsNlJ4YkF0TExmUTB6MVg1N2NlMk8zems1WEdaNVh3ckFlWmV2dVpvYU5jTmkxVnp3cFhxSzQ3RDQxYmw3RTl1LUhJY3hiTGFFX2EyNm9VTEVvc2RtZm95V3RnNDg2TXdkcHRpMW4tSFhWemNnMEFnM3ppVDRJcA?oc=5",
+   "simhash": "010ec66c73c8b961",
+   "event_key": "22c4fe81fbf689a1a090ee8a4e80b0bafa2fc3a1",
+   "title": "반도체 SW 맡겼더니 결혼식 열고 '딸' 만든 AI 에이전트…오픈AI의 고민",
+   "source": "이데일리",
+   "category": "ai",
+   "tokens": [
+    "결혼식",
+    "만든",
+    "맡겼더니",
+    "에이전트",
+    "열고",
+    "오픈"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c6bfeb31afb7c4b651605b5cd49c68e3c5e2019f",
+   "url": "https://www.venturesquare.net/1140005/",
+   "simhash": "ac06ad468c9b7af6",
+   "event_key": "49b3a1c8ff81d7e47ac20b2b6446a3be8df82666",
+   "title": "[2026 연말특집] 100억원을 투자받고도 문을 닫았다…스타트업 투자 호황기가 남긴 청구서",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "닫았다",
+    "문을",
+    "억원",
+    "청구서",
+    "투자받고",
+    "호황기"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3c034911ef30c855f142a37bebcf6b80e3417ec4",
+   "url": "https://www.producthunt.com/products/skylight-5",
+   "simhash": "8d5575e82403098b",
+   "event_key": "35115eb93f6c245250e2534a3eadb4712dc2bcfb",
+   "title": "Skylight",
+   "source": "Product Hunt",
+   "category": "biz",
+   "tokens": [
+    "skylight"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "dc631227623f7fd2f372899274828612b24a4255",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qSDVBVjNoekR0Z1NZSXB3UXJUcl9rMDJmNmFJeElkajlkVWpTeUFiT0FzTUgtQWk3cWNxdlJBNThaNTFFSDR1QTRNSW1objY1OElUM2FpMEp5NGxa?oc=5",
+   "simhash": "2733c4ec210e1880",
+   "event_key": "41377409edd1f60c8f858cac50a0f299921bf491",
+   "title": "정명희 북구청장 \"맞춤형 일자리 사업…소상공인 재기 지원 등\"",
+   "source": "뉴스핌",
+   "category": "biz",
+   "tokens": [
+    "맞춤형",
+    "북구청장",
+    "사업",
+    "일자리",
+    "재기",
+    "정명희"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "cb4668fe128e7234c378760b2d99b58f7854eb1d",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBuV2tfSWRiWXR6MGdObmp2S21HOEVIazE4a2JmUE43TExfTWk1SXp0MXpmazIyeERWQlJfNFFQRzYzT0x4M3BGMmY5QUZ0VG50STg5Z3ZuU2hxVzRwSURpOVBwbVFfakI3V1HSAW9BVV95cUxPdzhFR3FFX3lWYzRxQ0t6T1JXUFBZdktDUHJHMW1GSzlyM2UzaUFFWUMxLUhpakx2WGxvbWl3YVhTVnhjNHlxUGRpaHRuZDRVcDNkc1RZMXFNT0s3UjdhU0s1V2hucGQySVQ3QkVYNU0?oc=5",
+   "simhash": "8d542b0e8c13c583",
+   "event_key": "55dbeb0be8f8469ce44db1ed35aa71d28d8e8e6a",
+   "title": "\"돈 되겠다\" 뛰어들었다가 돈만 잃는다...'줄폐업' 악순환 끊으려면",
+   "source": "머니투데이",
+   "category": "biz",
+   "tokens": [
+    "끊으려면",
+    "되겠다",
+    "뛰어들었다",
+    "악순환",
+    "잃는다",
+    "줄폐업"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "0629c0bf200c785b00c063f1302c125fa56e37c2",
+   "url": "https://www.venturesquare.net/1139943/",
+   "simhash": "6e42d182b097ffdf",
+   "event_key": "fdea2ce904142e27db4f82bb682edcf70e3afd6b",
+   "title": "제영호 제이디솔루션 대표, INKE 국내총의장 선출…27개국 한인 기업인과 벤처 해외 진출 지원",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "inke",
+    "국내총의장",
+    "기업인",
+    "대표",
+    "제영호",
+    "제이디솔루션"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "30c7bfb3378e934615043aa074342238445d0928",
+   "url": "https://www.yna.co.kr/view/AKR20261225026000001",
+   "simhash": "41001fc088e6a9a1",
+   "event_key": "a312be88e80fcf2f7efa319e54837e4f9d6f8017",
+   "title": "국회 조희대 탄핵소추단 \"헌재에 주 2∼3회 집중심리 요청 방침\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국회",
+    "요청",
+    "조희대",
+    "집중심리",
+    "탄핵소추단",
+    "헌재"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2c84ec5a3ec2bf54a087a3704a7cfe2586e8ec0a",
+   "url": "https://www.khan.co.kr/article/202612250859001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "16dc22b1b1de0130",
+   "event_key": "d58e5234dab4d9310689e3af5ea73affa8aa43e1",
+   "title": "중국, 트럼프 반도체 수출통제법 서명 예고에 강력 반발 …보복과 협상의 시간 오나",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "반도체",
+    "서명",
+    "수출통제법",
+    "예고",
+    "중국",
+    "트럼프"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "91a963d4597af42f0d8d0f4a704dbd592c08ee8f",
+   "url": "https://www.yna.co.kr/view/AKR20261224170300001",
+   "simhash": "45359039e9927c08",
+   "event_key": "76c83501303b3f8ceabc2a7d8800a281d5f055df",
+   "title": "장동혁, '조희대 탄핵 반대' 이틀째 도보투쟁…평택서 시국선언",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "도보투쟁",
+    "시국선언",
+    "이틀째",
+    "장동혁",
+    "조희대",
+    "평택서"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "188ad549d9c11fb1ea05c4cd994c9cc330bf723c",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909117",
+   "simhash": "20617026972021f3",
+   "event_key": "727824b7a5b1b67e9502133ae3f7db6e4d35d64b",
+   "title": "여야 탄핵 대치에…곧 효력 사라지는 '일몰 법안' 비상",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "대치",
+    "사라지",
+    "여야",
+    "일몰",
+    "탄핵",
+    "효력"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3d4b452da30b3f3fcc14f4192fc2436fa2bf9862",
+   "url": "https://www.khan.co.kr/article/202612250821001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "2775c93a931ba980",
+   "event_key": "2c906bc23c9d5c2f48134558bc347417ef097316",
+   "title": "트럼프 “칩 통제법에 거부권 행사하지 않을 것”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "거부권",
+    "않을",
+    "통제법",
+    "트럼프",
+    "행사하지"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b5a4d77ae965e65cc20a767ce7060660831f00d6",
+   "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+   "simhash": "1cd4951bc82717b0",
+   "event_key": "db1e4f1ade262e4d17070fde12f8488aac64b749",
+   "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "answers",
+    "calls",
+    "norad",
+    "santa",
+    "tracker",
+    "trump"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9f16ade2b29af369c9dc973f7af09cbf347f0b25",
+   "url": "https://www.yna.co.kr/view/AKR20261225022200009",
+   "simhash": "4605dadcf1c37d41",
+   "event_key": "48f2ce911d1c1165dbfd020c3f9b3cb4fc98aa1a",
+   "title": "트럼프 \"패트리엇 미사일, 나토 거쳐 우크라에 곧 지원\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "거쳐",
+    "나토",
+    "미사일",
+    "우크라",
+    "지원",
+    "패트리엇"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c469ef9defcad51aa427edabb697673169d46bd7",
+   "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+   "simhash": "a87415d756c52f3b",
+   "event_key": "500e1079b9b0fb7a9002d512afdb9345c12133fe",
+   "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "begins",
+    "ceasefire",
+    "combat",
+    "constant",
+    "ukraine",
+    "uneasy"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "414367a54224ee1b11ef6d6671ebc7a18bace6c1",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+   "simhash": "0d7771a9771f4278",
+   "event_key": "0029fdf8523d78bae657220aab2328810bfe8509",
+   "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "failed",
+    "island",
+    "nation",
+    "rubio",
+    "talks",
+    "trump"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7d53d6061c94e259a464d82079ede7f796615c01",
+   "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+   "simhash": "e59df89c17503e03",
+   "event_key": "2a71870b93bc5de0d8c4db05599f9d881e126452",
+   "title": "Can India challenge China’s manufacturing dominance?",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "challenge",
+    "china",
+    "dominance",
+    "india",
+    "manufacturing"
+   ],
+   "sent_at": "2026-12-25T11:51:17+09:00",
    "followup_count": 0
   }
  ]
