@@ -1,383 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-25T11:51:17+09:00",
+ "updated_at": "2026-12-26T11:41:56+09:00",
  "entries": [
-  {
-   "url_hash": "2ed09bbf2a0c5d3caf687cc3cd490b620fb8caba",
-   "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
-   "simhash": "7d571d8c5354c7b3",
-   "event_key": "36f63f40fedbca768eaeef5547adb644ddd36fd5",
-   "title": "Apple may be developing its own AI agent that runs your Mac",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "agent",
-    "apple",
-    "developing",
-    "own",
-    "runs",
-    "your"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f49c665cc8129ea4d8fa5022fbb6dd5daa22c536",
-   "url": "https://www.etnews.com/20261120000116",
-   "simhash": "20ca06a46a441e2e",
-   "event_key": "f9c1cb1922fe38b127b641d5d722ad49e71eceb6",
-   "title": "“반도체주 손절? 후회할 수도”…삼전닉스에 무슨 일이",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "무슨",
-    "반도체주",
-    "삼전닉스",
-    "손절",
-    "수도",
-    "후회할"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2c820adc1b4dca4a9fc7053e085884207faac71c",
-   "url": "https://www.etnews.com/20261120000075",
-   "simhash": "4c7c7d05dddf7286",
-   "event_key": "f2a8bac86281967b2d74c7a71fbb7059c66d15a4",
-   "title": "직원 96%가 백만장자… 1인당 평균 586억 '잭팟' 터진 앤트로픽",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "백만장자",
-    "앤트로픽",
-    "인당",
-    "잭팟",
-    "직원",
-    "평균"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6d6821f501bbce2ed5069143f7edfed4a0a55cd9",
-   "url": "https://techcrunch.com/2026/11/19/google-gives-gemini-the-ability-to-use-your-mac-for-you/",
-   "simhash": "8dae182eb29532fc",
-   "event_key": "28a72b65d829bc3a014a5c15ba2e283d539a9d41",
-   "title": "Google gives Gemini the ability to use your Mac for you",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "ability",
-    "gemini",
-    "gives",
-    "google",
-    "use",
-    "your"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "62de929c2ce5abbabe8e6c29694899edfe026c35",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQd19hRU5vWVc3TGd6U2p1ekZnaHhjTnYtQWNabWNlVEV2dVpSWkJ6TnhlSGRzSFJpelNoZEk0NGN6Z3RKSWpGX1llT3JLZWtVaU5wVDZvWnYyM1VZWGszaW5fMmFEMkU?oc=5",
-   "simhash": "ab1ca5536f6db9ac",
-   "event_key": "6e6958828e647ff92974c4674fc8e54efaa93c00",
-   "title": "加 베이글 랩스, 로봇 제어 오픈 웨이트 AI 모델 세계 3위…GPT-6 아스트라 평가 점수 앞서",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "gpt",
-    "랩스",
-    "로봇",
-    "베이글",
-    "아스트라",
-    "웨이트"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f3035603e901d009654f44633c8def775bbe3879",
-   "url": "https://www.venturesquare.net/1130237/",
-   "simhash": "faed0a9f9c6ee2df",
-   "event_key": "cdd8ea12c8a17fca5370250e52548fd118fc673c",
-   "title": "박미정·이선호, 『모두의 창업 실전 가이드』 출간…고객 검증부터 첫 매출까지 창업 과정 담아",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "가이드",
-    "고객",
-    "박미정",
-    "실전",
-    "이선호",
-    "출간"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b3ea8f192347a85a6aa0bba5de683a168a271f31",
-   "url": "https://platum.kr/archives/298990?utm_source=rss&utm_medium=rss&utm_campaign=%25eb%258c%2580%25ed%2595%2599%25c2%25b7%25ec%2597%25b0%25ea%25b5%25ac%25ec%2586%258c-%25ea%25b8%25b0%25ec%2588%25a0%25eb%25a1%259c-%25ed%259a%258c%25ec%2582%25ac-%25ec%25b0%25a8%25eb%25a0%25a4-%25ec%25a3%25bc%25eb%258a%2594-%25ec%258b%25b1%25ea%25b0%2580%25ed%258f%25ac%25eb%25a5%25b4%25ec%258b%259d-%25ec%25b0%25bd",
-   "simhash": "5a0fb828aabb90c7",
-   "event_key": "7e5255a6b43997fff7d88039e91e651adf855d40",
-   "title": "대학·연구소 기술로 회사 차려 주는 싱가포르식 창업 모델, 한국 들어온다",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "기술",
-    "대학",
-    "들어온다",
-    "싱가포르식",
-    "연구소",
-    "회사"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "55dde3921be9b1d776b3ceeda7478201d4e40d66",
-   "url": "https://techcrunch.com/2026/11/18/accel-backs-indias-humyn-labs-to-supply-training-data-needed-by-u-s-robotics-ai-developers/",
-   "simhash": "9817a65b30f20a41",
-   "event_key": "a90982244558952ae41199193e94ca3dc46d308a",
-   "title": "India’s Humyn Labs raises $47M to feed US robotics companies the data they need",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "companies",
-    "humyn",
-    "india",
-    "labs",
-    "raises",
-    "robotics"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b4f82790e4e636d3f79e17b6929b3bf73675ceef",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMMnQxcGpOTGRxQ0t3cmlIWGFzdDVqakFSVHdBUUYtOVZEd2RkcGJQaEE4cUl6UGtCR0lXbTdyZ2VGWm5iVnB4Z0hCSUZUb0trWFVoRXI5QQ?oc=5",
-   "simhash": "0ca79941270ba5ae",
-   "event_key": "20bcce394bd5f97d1fe7a1019b8a132e29446c35",
-   "title": "[AI서머리] 소상공인연합회, AI활용 창업자 캠프 성료‧제주창경, 145개사 발굴·투자연계 109억",
-   "source": "스타트업레시피",
-   "category": "biz",
-   "tokens": [
-    "소상공인연합회",
-    "제주창경",
-    "창업자",
-    "캠프",
-    "투자연계",
-    "활용"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "2044f83bd6eedca0d3bd6bea5aa47451451f22a1",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rdl9QcEdPUWxRV3JKRDZ2NXZfdHM0LUNiV3JfcDRYMUJfT0twd0gxbmxNQjNNNVIyNzEyR1ZLZk1zQWw1MkVTQnBJeGtKbzdhTzEwakp6TGxYWlF4SWNIOVdMc1U3S19lUnZhSThB0gFzQVVfeXFMTkVTc3lyblFzdEZCNWJocTFHUVJfd1NRdjc2dm02RkNGb2xvbGQzY0hxU25tRFp2b0hCZmhGb1g2TkZjUThMUHJCMzFlbWtBVzN1NDJBeEc3ZGdfM2xsWjlsOHY2VlcyX1N6azFUdElmb0p0MA?oc=5",
-   "simhash": "09d33de4a2bf479a",
-   "event_key": "be646381037a024a81c564a6fd89e264c6ff47c0",
-   "title": "AI 시대, 쉽게 돈 버는 방법 [AI가 바꾸는 세상]",
-   "source": "한국일보",
-   "category": "biz",
-   "tokens": [
-    "방법",
-    "버는",
-    "쉽게",
-    "시대"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "293eaeeb0b8321fb133e64fd2884a194b7cfb9ee",
-   "url": "https://www.yna.co.kr/view/AKR20261120054500001",
-   "simhash": "2e4204f0621fe30c",
-   "event_key": "beec229ace646a5573d169d047a0b9e0916c4939",
-   "title": "野안상훈, '국가채무 상환에 사용' 지속가능미래기금법 발의",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국가채무",
-    "발의",
-    "사용",
-    "상환",
-    "안상훈",
-    "지속가능미래기금"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "add862fa821a5d146deb0f2a4e4bf25359666a96",
-   "url": "https://www.yna.co.kr/view/AKR20261120065700001",
-   "simhash": "29104b41218cc406",
-   "event_key": "84686268d685eb5180ee48775ff9ff1a827efbab",
-   "title": "野, 與 '曺탄핵 추진'에 \"이게 국헌 문란이자 내란\" 공세 본격",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "국헌",
-    "내란",
-    "문란이자",
-    "이게",
-    "추진",
-    "탄핵"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "06a87442a7571ece454520d4aa73451d5d4f8362",
-   "url": "https://www.khan.co.kr/article/202611201240001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "10829513e5f1254e",
-   "event_key": "51583663c1094914f9b909993ebd67623a5d97e6",
-   "title": "트럼프 “김정은과 언젠가는 만나게 될 것”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "김정은",
-    "만나게",
-    "언젠가",
-    "트럼프"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "acff8fcb8f46f2691677b2372c9e45a71337ddd7",
-   "url": "https://www.khan.co.kr/article/202611201120001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "eb9e07043c1d6210",
-   "event_key": "f6b607a19cd1dd5e360ff9b9cdb30e310b277cd5",
-   "title": "가정법원 없는 충북…충북도·지방변호사회, ‘청주가정법원’ 설치 추진",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "가정법원",
-    "설치",
-    "없는",
-    "지방변호사회",
-    "청주가정법원",
-    "충북"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "571af07a5256cab85ee620b2486b04592bfc8ed3",
-   "url": "https://www.mk.co.kr/news/realestate/12214428",
-   "simhash": "7cf97bfe1ce5715a",
-   "event_key": "9638c7f6ad2246342c8bacc7c27b78caaabfce7f",
-   "title": "재초환 폐지·완화 법안 국회서 잇따라…재건축 부담금 손질하나",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "국회서",
-    "부담금",
-    "손질하나",
-    "잇따라",
-    "재건축",
-    "재초환"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "56a5d1ed7d44899baf4291c43ec7404922c5efb3",
-   "url": "https://www.bbc.co.uk/news/articles/c6074k5jjrzko?at_medium=RSS&at_campaign=rss",
-   "simhash": "6eef513ab67537e9",
-   "event_key": "bd7a1bb08e3de1dda2b1d411398ae42f104e3e98",
-   "title": "More climate money for Africa? Europe says use what's already pledged",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "africa",
-    "already",
-    "climate",
-    "europe",
-    "money",
-    "pledged"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "bf4262d08516e30a86aeca8b93210c207880e69c",
-   "url": "https://www.bbc.co.uk/news/articles/ckzd9nln5e6go?at_medium=RSS&at_campaign=rss",
-   "simhash": "28e2de12e724c335",
-   "event_key": "e4a4d5429dd7d2eb5c39c7276197d3a2926655fc",
-   "title": "Europe ready for talks with Russia on ending war in Ukraine, leaders say",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "ending",
-    "europe",
-    "leaders",
-    "ready",
-    "russia",
-    "ukraine"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d3e53aace1ab6f343083212895cb09499bd12c41",
-   "url": "https://www.aljazeera.com/news/2026/11/20/thousands-protest-colombias-tax-plans-amid-row-over-us-military-role?traffic_source=rss",
-   "simhash": "ea005b1b55a5324b",
-   "event_key": "8f4936d8e7dac14bb72b479256229a7c68ffea83",
-   "title": "Thousands protest Colombia’s tax plans amid row over US military role",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "colombia",
-    "military",
-    "plans",
-    "protest",
-    "role",
-    "thousands"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "bc5ee0aaba90642094f524fd9227d93a7dc4ae6f",
-   "url": "https://www.yna.co.kr/view/AKR20261120084400073",
-   "simhash": "47453befc7fac061",
-   "event_key": "158a60d8a0cccc8bc4eb4eb0f91ef49e493cdf6f",
-   "title": "러 요구에도 아랑곳없는 다카이치…\"우크라지원·대러제재 지속\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "다카이치",
-    "대러제재",
-    "아랑곳없",
-    "요구에",
-    "우크라지원",
-    "지속"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b65a1aeb93131f1ff55682c31110b4c17dcda63a",
-   "url": "https://www.yna.co.kr/view/AKR20261120001152089",
-   "simhash": "683064a1096ca88b",
-   "event_key": "a325247d2976c634c9ead318a9eea95ff2a21e58",
-   "title": "[미중러 정상회담] 中왕이 \"역사책에 실릴 상징적 사건…대국관계 안정\"(종합2보)",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "대국관계",
-    "사건",
-    "상징적",
-    "실릴",
-    "역사책",
-    "왕이"
-   ],
-   "sent_at": "2026-11-20T12:47:38+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "bf6765b9e1da60273905212ce5f9e18bcc85d95e",
    "url": "https://www.etnews.com/20261121000019",
@@ -11627,6 +11251,378 @@
     "manufacturing"
    ],
    "sent_at": "2026-12-25T11:51:17+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4c0762da78699c8a66959137e19bfaafeb858a8b",
+   "url": "https://www.etnews.com/20261225000158",
+   "simhash": "8ba897a33442c201",
+   "event_key": "9c69790345bd5bf1132d099100b69f405d1dc3e2",
+   "title": "[AI 선정 2026 해외 10대 뉴스] '미중 패권 경쟁' 부터 '앤트로픽 역대급 IPO'까지",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "2026",
+    "ipo",
+    "선정",
+    "앤트로픽",
+    "역대급",
+    "해외"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 1
+  },
+  {
+   "url_hash": "c29ce0efef089af14631f4c1a8df753e073b7033",
+   "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "simhash": "388892ddb52be608",
+   "event_key": "92ec7fd0a7580638125478d30461ceb6d0a4a72f",
+   "title": "2026 was the year AI pace-quitting became a thing",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "2026",
+    "became",
+    "pace",
+    "quitting",
+    "thing",
+    "year"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "058bd78757c87d184218c6d22d6cfd7b4aad80e4",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMDBfYnNPY1U0UUtXNVRTVFdXY3haMzkxYmloeHIwN0hxTWpfOUNKOWNrU0xPaV9pYlVFVHZJNEw5TU1Xa1M0ZHhRT2E2RzBhd2lPaEZuVEFUelJzWTlBOFdMeXR1VU5ocW9vbVZVcktnZlo1OVIxUTdzdGpnZHA0MQ?oc=5",
+   "simhash": "94909b99d3c4370d",
+   "event_key": "f1bb1db499142fa9acc78a86df652e058edf4e13",
+   "title": "美 반도체 수출규제 강화 추진…\"中과 AI 격차 2개월 이상 확대 가능\"",
+   "source": "이데일리",
+   "category": "ai",
+   "tokens": [
+    "격차",
+    "수출규제",
+    "이상",
+    "추진",
+    "확대"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a687218b72421e874db381813264f63f69142997",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wRWloTVN5RW4xU1FHU0Ezc1Z6YXhRSHVkVll6ZGdtclpKcXFQbW4tTkNDVHJWazZ0eVVhYU8zZVB3aWYxMi14eXZSRnhuNlZ2dmxDNmJmdFg5UWljcE5Yd3BVUGs?oc=5",
+   "simhash": "def2b1baf1c597d1",
+   "event_key": "96274a9ad6562cf57da712fde350614413efc3e1",
+   "title": "美 반도체 수출통제 강화…\"中과 AI 기술 격차 2개월 더 벌릴 것\"",
+   "source": "서울경제TV",
+   "category": "ai",
+   "tokens": [
+    "격차",
+    "기술",
+    "벌릴",
+    "수출통제"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ba556527ad2225bfe4425a0d86766d798633b56b",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HUmZEWlYxVzNaeW00Nk5BM1V4UzBCWjI0eFF3Y1Zic2FuZGZZRVdUMDBtemlLQ1FJNFFieDBRem9oZFBKc1VXaVRSci01RVhacnIxMEJSal9DM1pub0xodjROd2tLcWc?oc=5",
+   "simhash": "fe75447dc475e9df",
+   "event_key": "402041b1d2897de6b42d9c8a0fc29965f4c91732",
+   "title": "2027년 AI는 어디로 향하는가?…스스로 진화하는 지능, 재편되는 산업, 시험대에 오른 인간의 통제권",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "2027",
+    "시험대",
+    "재편되",
+    "진화하",
+    "통제권",
+    "향하는"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5d4d8a50b6751d916b293500154be7c78f60b5a1",
+   "url": "https://www.venturesquare.net/1140006/",
+   "simhash": "6952627c6629e188",
+   "event_key": "6e0389f4e08774ccd9a3be58a5c6532e64cca60a",
+   "title": "[2026 연말특집] 성장률 3.9%를 내다본 정부, 혁신기업에 거는 기대는… 2027년 경제정책방향으로 읽는 스타트업의 기회",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "2027",
+    "경제정책방향",
+    "내다본",
+    "성장률",
+    "정부",
+    "혁신기업"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2f0e5776c5fcd2334a03f408388bc2fcda065bf9",
+   "url": "https://platum.kr/archives/302208?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2582%25ac%25eb%25ac%25b4%25ec%258b%25a4-%25ec%259e%2584%25ec%25b0%25a8%25eb%25a3%258c%25ec%2597%2590-%25ec%25a7%2581%25ec%259b%2590-%25ec%25a3%25bc%25ea%25b1%25b0%25eb%25b9%2584%25ea%25b9%258c%25ec%25a7%2580-%25eb%2582%2598%25ec%25a3%25bc%25ec%258b%259c-%25ec%2597%2590%25eb%2584%2588%25ec%25a7%2580-%25ec%258a%25a4",
+   "simhash": "a218ecf67252e60b",
+   "event_key": "bdcf353cdc11ceaa126a8f1bb4191cf92fa9b798",
+   "title": "사무실 임차료에 직원 주거비까지, 나주시 에너지 스타트업 정착 지원",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "나주시",
+    "사무실",
+    "에너지",
+    "임차료",
+    "주거비",
+    "직원"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9511fc155b2f2668ffb538f2c8abf64895918953",
+   "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+   "simhash": "1b101d30ebee704f",
+   "event_key": "4cf41b62f661256257208b7d3b6287e0a463450c",
+   "title": "A look back at the European unicorns of 2026",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "2026",
+    "back",
+    "european",
+    "look",
+    "unicorns"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "0d342b67b17311e4ee6f810b7da73c845ea73249",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE11aTlyU2xNRXlfenJ5V05CR2QtSXctbzZMSWZQcnRBaERCeGZnWmdjaU9LZE42bTFnWWIySFlSMVpGS3E2SW53X3pIYTRtYV9wckNaVG1QOHlYZnhDcTEwRkNwa2s?oc=5",
+   "simhash": "de76a042aa120c9b",
+   "event_key": "49a19582e0d98333aece34bd2a179d7115da3ee3",
+   "title": "[이슈플러스] ‘3대 민생 프로젝트’ 닻 올렸다…내년 소상공인 정책은",
+   "source": "서울경제TV",
+   "category": "biz",
+   "tokens": [
+    "민생",
+    "올렸다",
+    "정책",
+    "프로젝트"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "157bc62b61918dc0ab5778a7a22db9dbb5bc7f79",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vQXhzTlJBcEdldVU3N3ZBeUVNemZvck5xelNZeHZ0UXNiOS12NTlvZWg5SDRiNFg5dnFWeGF4MjR2M21BQkNfYVp3MU0ydzhaRnh2QVFR?oc=5",
+   "simhash": "e35efde0f58f7589",
+   "event_key": "3119ce11d864455b20ce9192ec0b96b7b6669f18",
+   "title": "“내년 창업 미루거나 보류할래요”…마이프차 설문 보니",
+   "source": "매일경제",
+   "category": "biz",
+   "tokens": [
+    "마이프차",
+    "미루거나",
+    "보니",
+    "보류할래요",
+    "설문"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "a8a63c92636e5e78252a3612dac525120bf68bdf",
+   "url": "https://www.yna.co.kr/view/AKR20261226028400001",
+   "simhash": "b675c23e4f8c2dce",
+   "event_key": "eaec787fd560ad64e57e6d755b853b7dca8ea370",
+   "title": "李대통령, 국힘에 \"청년고용법 등 일몰법 필버 철회 간절히 요청\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "간절히",
+    "국힘",
+    "대통령",
+    "일몰법",
+    "청년고용법",
+    "필버"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "00907634bf2629286c307d0e3147584644aff26c",
+   "url": "https://www.yna.co.kr/view/AKR20261226024300001",
+   "simhash": "8725919450252401",
+   "event_key": "8f0e1b5cfc2f99fc98910f75b4a6ef30af6ebaeb",
+   "title": "張, 당내외 '탄핵반대 도보투쟁' 비판에 \"청년 열정 짓밟나…비겁\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "당내외",
+    "도보투쟁",
+    "비판",
+    "짓밟나",
+    "청년",
+    "탄핵반대"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e277ec8e61e60434368c5e9651d1f7d50bbfc42d",
+   "url": "https://www.khan.co.kr/article/202612261105001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "113dc13e6f5c37ed",
+   "event_key": "e18ccc243a3aac5fc1f105917f78721de21fa0c1",
+   "title": "이 대통령, 거리 나선 대학생들엔 침묵…SNS에선 AI 정책 두고 “의견 주시라”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "sns",
+    "거리",
+    "나선",
+    "대통령",
+    "대학생들엔",
+    "주시라"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "83d8e847ec42501ffb54952bc96c12481f30d6d1",
+   "url": "https://www.mk.co.kr/news/politics/12243135",
+   "simhash": "9fa38d9ea6362ce0",
+   "event_key": "58b1d0bd42178016d19b8b1052b8762be215a050",
+   "title": "이개호 “전남대답지 못해” 발언에…윤상현 “민주당과 달라서?”",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "달라서",
+    "못해",
+    "민주당",
+    "윤상현",
+    "이개호",
+    "전남대답지"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "611d7077361aefe5fc4a52a2cc9740479868328d",
+   "url": "https://www.mk.co.kr/news/realestate/12243111",
+   "simhash": "046564fa786fbf83",
+   "event_key": "924cb899e4a475f13b299fcaee7098ba8d3d5e0d",
+   "title": "“직장이 지방 가는데, 서울 집 팔까요?”…2차 공공기관 이전, 부동산 영향은",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "가는데",
+    "공공기관",
+    "부동산",
+    "지방",
+    "직장",
+    "팔까요"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "253bf7f01861a7950ed3deec61c1586e3575e93f",
+   "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss",
+   "simhash": "b7ad500af88e282d",
+   "event_key": "8112971f853107f5e08b4338e71c74ab2a6a3021",
+   "title": "Pro-unification parties agree to form Northern Cyprus government",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "agree",
+    "cyprus",
+    "government",
+    "northern",
+    "parties",
+    "unification"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c57a63d2823fa20f1e4f53d3ed488910e261cee8",
+   "url": "https://www.aljazeera.com/news/2026/12/25/as-trump-again-threatens-iran-what-are-the-wars-prospects-in-2027?traffic_source=rss",
+   "simhash": "6ffb434a901cd5cc",
+   "event_key": "ad7979780134984736ff0c341c602fe7d294fb35",
+   "title": "As Trump again threatens Iran, what are the war’s prospects in 2027?",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "2027",
+    "again",
+    "iran",
+    "prospects",
+    "threatens",
+    "trump"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4926092fad8c42a630f1ed97103f1e6689ed1fb3",
+   "url": "https://www.yna.co.kr/view/AKR20261226022300009",
+   "simhash": "ee3d83b095cd8dcb",
+   "event_key": "8fc9e302b741ade591973073bfdc2c3d21538c8d",
+   "title": "사냥꾼들 우크라 전쟁에 투입되자…러시아서 곰 습격 급증",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "러시아서",
+    "사냥꾼들",
+    "습격",
+    "우크라",
+    "전쟁",
+    "투입되자"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8e81df8ac84c986feea2cd230e71a852c5234dba",
+   "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+   "simhash": "ecd7bbcf86161f2b",
+   "event_key": "0e116c292aea2a54bf3e5a6daf79c458b7ee6ec0",
+   "title": "Why are tensions high between the US and Cuba right now?",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "between",
+    "cuba",
+    "high",
+    "right",
+    "tensions"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "02cdcc254033a7103f5332829cb4be475636f9d1",
+   "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+   "simhash": "6fd90dd00bf1ecf5",
+   "event_key": "8ca7e3ab05ecd282f69d94ffcd4267773579dd34",
+   "title": "China warns of global economic chaos over US chip law",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "chaos",
+    "china",
+    "chip",
+    "economic",
+    "global",
+    "warns"
+   ],
+   "sent_at": "2026-12-26T11:41:56+09:00",
    "followup_count": 0
   }
  ]
