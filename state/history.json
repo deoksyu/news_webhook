@@ -1,379 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-26T11:41:56+09:00",
+ "updated_at": "2026-12-27T11:07:48+09:00",
  "entries": [
-  {
-   "url_hash": "bf6765b9e1da60273905212ce5f9e18bcc85d95e",
-   "url": "https://www.etnews.com/20261121000019",
-   "simhash": "4bcc153f554302a1",
-   "event_key": "29a18a65504d40a2adda1542f3c1973c85517e53",
-   "title": "9000→4900 추락, 다음은…코스피, 바닥은 있나? 반전은 있나?",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "4900",
-    "9000",
-    "다음",
-    "바닥",
-    "추락",
-    "코스피"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "9db89f12d805a611790e9892639fcee4f7ed5910",
-   "url": "https://www.etnews.com/20261120000114",
-   "simhash": "0306b66bf31604dd",
-   "event_key": "9db5f1de3c038056487a748303d70b793cd348f1",
-   "title": "[소부장 테크페어]아이큐랩, 초고주파 GaN 소자 국산화 속도…“측정·인증 인프라 시급”",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "gan",
-    "국산화",
-    "소자",
-    "아이큐랩",
-    "인프라",
-    "초고주파"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "3cab85209d2c16321a402eaeb3a43c05b5a9252b",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ydnJEOU1rdTlwdk1KTTJaRHd6U2pMbWZIMXhreVBLWF9KUHJSQlJ1VGJYTDd2TUhWbU5kNnU4OFBkS0xNZV9ib0JFVFc4THowRFRnN0Q4ZFl1VG5STm5wZXZwVG1EcXc?oc=5",
-   "simhash": "a5f45bb629fffe49",
-   "event_key": "77100d6e0c2b6d53f55e4c43128c126b115245c2",
-   "title": "\"AI 예측은 물리적 한계를 벗어나지 않는다\"…MIT, 혼돈계에서도 안정성 보장하는 머신러닝 기술 오픈소스로",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "머신러닝",
-    "물리적",
-    "벗어나지",
-    "않는다",
-    "오픈소스",
-    "혼돈계에서"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "deff545fb9d7484532c2b57e822ee446c052fe36",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSWW1VVUxBSWJzQ284UWFIZkZWVkRGSllmTXh6Nk5UWGFnRXMyNjdGMTFPZXI5Vkpfd08ySnJQQk1IQ0Z0YTRRbnlUUkxxOTk3R2FPZERjZ2d6RXhMek83WFRibXhHQW8?oc=5",
-   "simhash": "fb18edc1183fc1f3",
-   "event_key": "d77bb3d0e505ad05ffb1cfa9989cf9317c48c91b",
-   "title": "英 보건사회복지부·교육부, 아동·성인 돌봄에 AI 활용 지침 첫 발표…사회복지 행정업무 시간 63% 단축",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "교육부",
-    "보건사회복지부",
-    "사회복지",
-    "성인",
-    "아동",
-    "행정업무"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f1b7c64ada9163152d89c6f1f88e5342700e140f",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1010051/anthropic-riemann-hypothesis-millennium-prize-problem",
-   "simhash": "38f2853e49bcb2a9",
-   "event_key": "a7f8e02642c05d80f023fcec09e27ba351b531b2",
-   "title": "Anthropic mathematician claims to have solved prestigious Millennium Prize problem with Claude",
-   "source": "The Verge AI",
-   "category": "ai",
-   "tokens": [
-    "anthropic",
-    "claims",
-    "mathematician",
-    "millennium",
-    "prestigious",
-    "problem"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "962e61260576f63fba19559cba97e8473770a73c",
-   "url": "https://www.venturesquare.net/1129712/",
-   "simhash": "b0e2434eafa4a091",
-   "event_key": "dc40bc4d731dc1ab17ccf8193268a1c2b3c8b305",
-   "title": "[최앤리의 스타트업 법률 가이드] Cross-border M&A 법률실사, 숨은 위험을 거래 조건에 반영하는 법",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "border",
-    "cross",
-    "가이드",
-    "반영하",
-    "법률실사",
-    "최앤리"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "413cb7bd7c30f317a6d529ff79082e24483299d3",
-   "url": "https://platum.kr/archives/299177?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259d%2580%25ed%2596%2589-%25eb%2591%2590-%25ea%25b3%25b3%25ea%25b3%25bc-%25ec%2597%25b0%25ea%25b5%25ac%25ea%25b0%259c%25eb%25b0%259c%25ed%258a%25b9%25ea%25b5%25ac%25ea%25b0%2580-%25ed%2595%25a8%25ea%25bb%2598-%25ea%25b3%25a0%25eb%25a5%25b8-%25ec%2584%259c%25eb%2582%25a8%25ea%25b6%258c-%25ec%258a%25a4%25ed%2583%2580",
-   "simhash": "158405d9adba5e04",
-   "event_key": "252f7c5554a1553c9e0f7c47996c8e13a96f09f0",
-   "title": "은행 두 곳과 연구개발특구가 함께 고른 서남권 스타트업, 광주서 투자 상담",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "곳과",
-    "광주서",
-    "서남권",
-    "연구개발특구",
-    "은행",
-    "함께"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ffd07770f7d32a220d6b14c0c54b29690d72d230",
-   "url": "https://techcrunch.com/2026/11/20/bending-spoons-buys-mailchimp-for-3-68-billion/",
-   "simhash": "0f2b7a8693ee6e0b",
-   "event_key": "2f31fff716cdbefcf39a2420922bf31cbd8858af",
-   "title": "Bending Spoons buys Mailchimp for $3.68B",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "bending",
-    "buys",
-    "mailchimp",
-    "spoons"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "8f0fcf778f852412839350647e62c88bfd0ba0b4",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83LW1yTDZPMVRNV2xiM3EyZFkybjEwRGk5WkZoUmZ0RVBDNGp2a051YnJYLW9BSTlyNm9jNUpQMElMb0FjTm5xTmdVazRnRHdyRFExd1ptUm04UGZER1czNVNXcjAyd2FMLUFZ?oc=5",
-   "simhash": "26274c56aa886985",
-   "event_key": "8c43c7e89231c49222d52f0c1aa8482cef46f8a3",
-   "title": "전북경진원, 도내 소상공인·창업기업과 '2026 코쇼' 탐방… 신사업 아이템 발굴",
-   "source": "프레시안",
-   "category": "biz",
-   "tokens": [
-    "2026",
-    "도내",
-    "신사업",
-    "아이템",
-    "전북경진원",
-    "창업기업"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "768811664c08d9a9e7e262dfc016d2017deeeba8",
-   "url": "https://borretti.me/article/re-riemann",
-   "simhash": "d53a3f9bd22223ad",
-   "event_key": "adb44567eee203735c20bd1476fac8ab106ce2f6",
-   "title": "Re: Riemann",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "riemann"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "301ac0ee993f9106805f09e22b3cd916a3ad9268",
-   "url": "https://www.khan.co.kr/article/202611211146001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "5650600907404069",
-   "event_key": "0bb4af1cb17360e6189419c7707620aafae4e94f",
-   "title": "‘조희대 탄핵’ 여야 공방…민주 “쪼개기 면죄부” 국힘 “보복성 탄핵”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "면죄부",
-    "보복성",
-    "여야",
-    "조희대",
-    "쪼개기",
-    "탄핵"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "a22a2e25089f56f8d3d9110eb39ea8c901db0089",
-   "url": "https://www.yna.co.kr/view/AKR20261121031900001",
-   "simhash": "d174e4bf1974bab8",
-   "event_key": "f74b3a64d3be7efa44f17761d601b076271d173c",
-   "title": "與 \"조희대 탄핵안, 12·3 '내란 2주기' 기점 발의 컨센서스\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "기점",
-    "내란",
-    "조희대",
-    "주기",
-    "컨센서스",
-    "탄핵안"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "141af9eb23c097c4dd12184661ee5229ff569936",
-   "url": "https://www.yna.co.kr/view/AKR20261121030100001",
-   "simhash": "34c0fc04a4b95b85",
-   "event_key": "30a91723c493825026e30c2cb729786796557764",
-   "title": "예산소위, '감액 이견'에 지역사랑상품권 심사 일단 보류",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "감액",
-    "심사",
-    "예산소위",
-    "이견",
-    "일단",
-    "지역사랑상품권"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1817be36c6ce4fed77d449610d85cae12c56d8ce",
-   "url": "https://www.khan.co.kr/article/202611210800021/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "5e924f2452d28d00",
-   "event_key": "b87abd2704733f79c7b332812f55ff6f05cb4216",
-   "title": "[반도 앨리스] 트럼프 집요한 구애에도 ‘이벤트성 회담’ 거부한 김정은…다시 만날 기회 있을까",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "거부한",
-    "구애에",
-    "이벤트성",
-    "있을까",
-    "집요한",
-    "트럼프"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "faf95b85d64466c134f0102e9e593babf921a799",
-   "url": "https://www.mk.co.kr/news/politics/12215191",
-   "simhash": "37c3c4be55198426",
-   "event_key": "647c3df20b8975855d12cbe96ca2622e91df7e34",
-   "title": "코스피 5% 폭락…나경원 “결혼자금 반토막, 은퇴자금 녹아내려”",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "결혼자금",
-    "나경원",
-    "녹아내려",
-    "반토막",
-    "은퇴자금",
-    "코스피"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4d0792ae792bd8ea9d7ef564f4a7521cbed7adaf",
-   "url": "https://www.bbc.co.uk/news/articles/cqx2x9dklxnro?at_medium=RSS&at_campaign=rss",
-   "simhash": "e916428ac53d5371",
-   "event_key": "25987250f54818e2a4ccc421e4beae9d53f4f875",
-   "title": "Russian missile hits Poland as Ukraine's allies hold military exercise, says Tusk",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "exercise",
-    "military",
-    "missile",
-    "poland",
-    "russian",
-    "ukraine"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "f72d1b663b5ddcf8785ff908a0e5beaf5bbf4d4d",
-   "url": "https://www.aljazeera.com/video/newsfeed/2026/11/20/rahul-gandhi-backs-strong-india-israel-ties-despite-gaza-war?traffic_source=rss",
-   "simhash": "3987e31a88030530",
-   "event_key": "11ebba423e46d6c82e466c539e3e50fd3e638aa0",
-   "title": "Rahul Gandhi backs strong India-Israel ties despite Gaza war",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "backs",
-    "despite",
-    "gandhi",
-    "israel",
-    "rahul",
-    "strong"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "fb596eef374a4cc4185729ce4bf777e7b6b3ddd6",
-   "url": "https://www.yna.co.kr/view/AKR20261121017500071",
-   "simhash": "8327807c9ab00808",
-   "event_key": "fd493a2b3f5ea9d61ce6bdd066219197feb5cd84",
-   "title": "트럼프 \"미중러 정상회담서 한반도 위험 대응 논의했다\"",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "대응",
-    "미중러",
-    "위험",
-    "정상회담서",
-    "트럼프",
-    "한반"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c4437b605c8696fb025c108f43265de2b8555a85",
-   "url": "https://www.aljazeera.com/news/2026/11/20/fossil-fuel-talks-deadlock-pushes-cop31-climate-summit-into-overtime?traffic_source=rss",
-   "simhash": "eaa32018b481e7eb",
-   "event_key": "9e561c91630cc71e12de51409b8427407ee4359f",
-   "title": "Fossil fuel talks deadlock pushes COP31 climate summit into overtime",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "climate",
-    "deadlock",
-    "fossil",
-    "overtime",
-    "pushes",
-    "summit"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "15f01bac1f49f3710b26165e3ddfa7647fc5b3e4",
-   "url": "https://www.npr.org/2026/11/20/nx-s1-6042206/another-day-of-survival-for-a-family-in-ukraine",
-   "simhash": "66d54381dc2fa3ab",
-   "event_key": "80bd34aff36b347f353a2fdf820d0933ea20e428",
-   "title": "Another day of survival for a family in Ukraine",
-   "source": "NPR",
-   "category": "world",
-   "tokens": [
-    "another",
-    "day",
-    "family",
-    "survival",
-    "ukraine"
-   ],
-   "sent_at": "2026-11-21T12:38:31+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "359007ffdb325884e2b4b9b1eb9247aece6a4b7a",
    "url": "https://www.etnews.com/20261122000064",
@@ -11623,6 +11251,384 @@
     "warns"
    ],
    "sent_at": "2026-12-26T11:41:56+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "026004c438e29c317d322d8fef44afb0c9d985ad",
+   "url": "https://www.etnews.com/20261227000054",
+   "simhash": "c4260eadd8f88164",
+   "event_key": "cc913adb26ce4f3f62f2f454f2ff01b4be457e63",
+   "title": "전 세계 AI 해킹 에이전트 '8000개' 육박…한국 내 IP는 7번째로 많아",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "8000",
+    "세계",
+    "에이전트",
+    "육박",
+    "한국",
+    "해킹"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "0156ea2184db249e2d258fdb237498933e7d168c",
+   "url": "https://www.etnews.com/20261223000136",
+   "simhash": "d38b529557fbcafd",
+   "event_key": "c39f51350177711fa0eb5f49998248fbd4f601e8",
+   "title": "[딥테크 스케일업, KST가 뛴다] <중>“AI로 세계 도로 디지털화”…다리소프트, 자율주행 데이터 시장 정조준",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "kst",
+    "다리소프트",
+    "디지털화",
+    "딥테크",
+    "스케일업",
+    "자율주행"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "91b43cc492d4ece7355bb4696693626b7070db29",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+   "simhash": "0b78cfb3903c47b1",
+   "event_key": "f7dcdd55f2be33c97a08dd9f523bc3d988d41c97",
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "crypto",
+    "engineering",
+    "korean",
+    "powered",
+    "reportedly",
+    "social"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2c11be5f54070bf47fefbcfd3682e9868a4d9597",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wbnBNU0pMQjdGQzRJMDBOZ3ZFSHMyS1o2ZGswWlNoUloxd1RrUTFROGljNUFodUJmLVNCeDBJOHBLMDlITU9iVDB6eUowOWNobUhBTWpB?oc=5",
+   "simhash": "64840d513c5395c8",
+   "event_key": "640e237f9acf746bd5016560c18e47fd416058e2",
+   "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각",
+   "source": "지디넷코리아",
+   "category": "ai",
+   "tokens": [
+    "gpu",
+    "수출통제",
+    "업계",
+    "엔비디아",
+    "임대",
+    "촉각"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5082cc8d8b9c34ded73620d19a3cde597f22f3fc",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oWTU5a1FHR1hNOXh0bzRiRXJpeHZwSFhKQ2tkWDhNeTZEZmFkZnNVOVVqYnFTeWhQVXhZU09SVEQ4OVhKODBFSnpocjVsNGIwSFhjNVdR?oc=5",
+   "simhash": "d864e46a3058950e",
+   "event_key": "a43a89ed01c2f709fb6b25df9759621b8f6c0e34",
+   "title": "경주시, 인공지능(AI) 비서 민원전화 응대 기준 마련…전 부서 적용",
+   "source": "헤럴드경제",
+   "category": "ai",
+   "tokens": [
+    "경주시",
+    "기준",
+    "민원전화",
+    "비서",
+    "응대",
+    "인공지능"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7b83de663e7b186eb6193cc3363da94ff6ec680a",
+   "url": "https://platum.kr/archives/302179?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2581%25b0-%25ed%2588%25ac%25ec%259e%2590-%25eb%25b0%259b%25ea%25b3%25a0-10%25eb%2585%2584-%25eb%25b2%2584%25ed%258b%25b4-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585%25eb%258f%2584-%25eb%25ac%25b8-%25eb%258b%25ab%25ec%2595%2598%25eb%258b%25a4-%25ec%2598%25ac%25ed%2595%25b4-%25ed%258f%2590",
+   "simhash": "aaea9cc60c87107f",
+   "event_key": "2a1ca32fd82a2d4d21e8be755caf685d585527b3",
+   "title": "큰 투자 받고 10년 버틴 스타트업도 문 닫았다, 올해 폐업 258곳",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "닫았다",
+    "받고",
+    "버틴",
+    "폐업"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "67c7f97995d942773e9df92584219db20b5475fc",
+   "url": "https://platum.kr/archives/302169?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2597%25b0%25ec%2596%25b4-%25ea%25bb%258d%25ec%25a7%2588%25eb%25a1%259c-%25ed%2599%2594%25ec%259e%25a5%25ed%2592%2588-%25ec%259b%2590%25eb%25a3%258c-%25eb%25a7%258c%25eb%2593%259c%25eb%258a%2594-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585-%25ec%258b%25a0%25ec%2584%25b1%25eb%25b0%2594%25ec%259d%25b4",
+   "simhash": "98f5d664244f28c1",
+   "event_key": "500705ddbca8450ea7d1e025bd7687a2b430d194",
+   "title": "연어 껍질로 화장품 원료 만드는 스타트업 신성바이오팜, 투자 유치",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "껍질",
+    "만드",
+    "신성바이오팜",
+    "연어",
+    "원료",
+    "화장품"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "55f67c03b1d6018576db51255a720f7729346f15",
+   "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+   "simhash": "e27d48d314f22929",
+   "event_key": "c6c34aa6cd7cd4380bfae6418fd1d1badc68553f",
+   "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "automotive",
+    "battlefield",
+    "defense",
+    "disrupt",
+    "startups",
+    "transportation"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "54e654301b6aaeead39a8d0dcd362d5e4d2bcd64",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wNGpBN3FSOHVCRDFMdkNRcy04dW5iV1FVbFZOLUlIeDRvaFpVenR3U1k2cDZITVk2MWVhZG9MTTZfZnZNdm44bVBmemFmSVhrSEd2Qk9kYkg4VE1Xa1kxOHprbWdscHloRnFR?oc=5",
+   "simhash": "2c2fe044610400cb",
+   "event_key": "fe76c6d858a7b29484e8dd046f6db342c846d6b8",
+   "title": "화성특례시, 폐업 소상공인 발굴 '그냥드림' 연계 재도전 지원 연계",
+   "source": "프레시안",
+   "category": "biz",
+   "tokens": [
+    "그냥드림",
+    "발굴",
+    "연계",
+    "재도전",
+    "폐업",
+    "화성특례시"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9172d3407c3feceffa28c3290138e51b9d2bd843",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5qNG5xQjFyemEzOXh5bFJsR3hhYkFCRHBVZXZpRmRqUHV3UTUtLVZtZTBGMWRYVVRsU0prZGlKS1NrOUk5Vk02TTR2U2FlUm5UVmp0UWNKSXUtcTVPOEYxU1pLU29KRkxEckJR?oc=5",
+   "simhash": "33ff99eacf32dc24",
+   "event_key": "654601f0006ef14ffb3c43c0025741486d9567a0",
+   "title": "한림성심대 창업지원센터, AI 접목 다양한 창업교육…지역 창업 경쟁력 강화 기여",
+   "source": "프레시안",
+   "category": "biz",
+   "tokens": [
+    "경쟁력",
+    "다양한",
+    "접목",
+    "창업교육",
+    "창업지원센터",
+    "한림성심대"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "58129ac2f3cc6485ed7fcc56cdc63ff912550f30",
+   "url": "https://www.yna.co.kr/view/AKR20261227012200004",
+   "simhash": "cd9cbe32120f76fc",
+   "event_key": "62e6536e1901e74d237a206ac01dcab1919ebbdc",
+   "title": "'탄핵규탄' 결의 대학 22곳으로 늘어…오후 국회앞 중고생 집회",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "결의",
+    "곳으로",
+    "국회앞",
+    "대학",
+    "중고생",
+    "탄핵규탄"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "12d7b6f17c2bc1e84b85b3adacf339ebaffbce04",
+   "url": "https://www.khan.co.kr/article/202612271048001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "3770cb07eb2c379e",
+   "event_key": "0e33aae9ba97c0aa0336d46072d895d0b2e1fbcf",
+   "title": "“유승민 딸 임용 유지는 공정 아니다” 반발하는 인천대 학생들···학생총회 안건 올라간다",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "반발하",
+    "아니다",
+    "올라간다",
+    "유승민",
+    "인천대",
+    "학생총회"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "bba9501fd900161cc4f6201ec3f43ef243c8cb13",
+   "url": "https://www.yna.co.kr/view/AKR20261227013300062",
+   "simhash": "f1a5997e8409040d",
+   "event_key": "2d43d615588f69964fc5b73baef2806431be17aa",
+   "title": "춘천시, 민생경제 정책 평가 '우수'…특교세 3억5천만원 확보",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "민생경제",
+    "정책",
+    "천만원",
+    "춘천시",
+    "특교세",
+    "평가"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "36f3d4d6c5f46d371a9cf47e19dae68111202690",
+   "url": "https://www.khan.co.kr/article/202612271029001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "9b13e9b495a46401",
+   "event_key": "b379697d6dce1c766783fa8bb8fa93b9303adf0d",
+   "title": "‘대법원장 탄핵’에 들썩이는 충청권 대학가···연말까지 잇따라 학생총회",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "대법원장",
+    "대학",
+    "들썩이",
+    "잇따라",
+    "충청권",
+    "학생총회"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "71cd584eef6ff52a236ea790bc680b485a37ab6c",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911017",
+   "simhash": "b00d60aca4d0ef62",
+   "event_key": "581b2aba5e213601912af7b97714f00d46c80dd0",
+   "title": "장동혁, 이 대통령 어젯밤 '권한' 글에 \"독재 선언\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "권한",
+    "글에",
+    "독재",
+    "선언",
+    "어젯밤",
+    "장동혁"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8e89d002989b20f782efc1055b551722d98e96b0",
+   "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "simhash": "dcc2d67b18189105",
+   "event_key": "d7142fa95579711f5814b0a3bac00413e3e02835",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "injured",
+    "israeli",
+    "netanyahu",
+    "police",
+    "protesters",
+    "scores"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "214b8e7ab6f13b79f1bd09c59e957fe714bf09f9",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "simhash": "618ca61aba3173eb",
+   "event_key": "0ceab46b649b87146471991a6c9e0adcb38e425d",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "commander",
+    "hezbollah",
+    "israel",
+    "military",
+    "strike",
+    "targeted"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b4e06c084a69b2fb7fac7d3c6f8659dd157d592b",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+   "simhash": "c402c258828a1169",
+   "event_key": "3895fb754f448011ebed6b3d944c35807b34df5c",
+   "title": "Clashes erupt at anti-government protests in Israel",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "anti",
+    "clashes",
+    "erupt",
+    "government",
+    "israel",
+    "protests"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "93f3bb9310baca75f89874615da614e9beda57b4",
+   "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+   "simhash": "2a0c43d384816308",
+   "event_key": "6792501c278fe5f3ee9570ef3cec25be22f19159",
+   "title": "Poland and Finland report new Russian military airspace violations",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "airspace",
+    "finland",
+    "military",
+    "poland",
+    "russian",
+    "violations"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "45b41f148944b114447c152e7190513d3b9931ab",
+   "url": "https://www.yna.co.kr/view/AKR20261227023100089",
+   "simhash": "75890947ac14ee1d",
+   "event_key": "e4764764c426171b8939b74ae78eafe5715769b1",
+   "title": "中학자 \"韓핵잠, 美 아태 군사 배치에 포함시 중러 우려 초래\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "군사",
+    "배치",
+    "아태",
+    "포함시",
+    "학자",
+    "핵잠"
+   ],
+   "sent_at": "2026-12-27T11:07:48+09:00",
    "followup_count": 0
   }
  ]
