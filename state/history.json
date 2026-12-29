@@ -1,386 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-28T11:31:27+09:00",
+ "updated_at": "2026-12-29T13:30:00+09:00",
  "entries": [
-  {
-   "url_hash": "914bb147d0bf37ced1c54e2af223a301178e5d83",
-   "url": "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/",
-   "simhash": "7ed64598119ac640",
-   "event_key": "f8a7c3ebe6a516042ca58a7e285cbddfb95f0bf1",
-   "title": "How Notable Capital, GIC, and Baillie Gifford bet big on Anthropic before its IPO",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "anthropic",
-    "baillie",
-    "before",
-    "capital",
-    "gifford",
-    "notable"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0681ceeef67b36acf2545a96561dcc6e7e2af144",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LcXBkeUoxcmhqaDRrc3FJOFg0dTlfMGYzbVcxeWo1cHFEdFRwRGg5blVCVXlSN05NQ2g4QkpwaERwU193c3JmSzNTVU5VTE1fRGZNTHV0M1V6ejJGRUlPek1qQ3lYdUU?oc=5",
-   "simhash": "ed94553faac1cde5",
-   "event_key": "2bbad2cf4aadb3e7be0de98ea313995bba1ac4a6",
-   "title": "카카오, AI 에이전트 실전 경진대회 개최…5,000명 지원해 100명 본선 진출",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "개최",
-    "경진대회",
-    "실전",
-    "에이전트",
-    "지원해",
-    "카카오"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c1ec419467051967b85d031847edc3aea43d74ce",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoU0hLUUdEYnhIdVdFV1Q1ajZERlNyN1RXZU44NjQwbEV5QUl1T2I2MEwxQ01FLTR6RTY1Y1hGaDZSX1VTdXN1U1dPZ2VWY3FObXpGV0tIY09MWTNKOWJPekVPS2FhZEU?oc=5",
-   "simhash": "5eb80ec6446664e6",
-   "event_key": "1aa94ec7a662bf1938367cac913fba60e10adeeb",
-   "title": "오픈AI 수석과학자 “2027년 AI가 AI 개발 가속할 수도”…모델 개발 속도 제한하는 업계 공통 기준 제안",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "2027",
-    "가속할",
-    "개발",
-    "수석과학자",
-    "오픈",
-    "제한하"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "05744626c0d61baf83b69ad6be7ea5b0c59b36b6",
-   "url": "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/",
-   "simhash": "8d445b99b60a4323",
-   "event_key": "6b7ecd161f5e202fbdc79c7b00c998bd490023c0",
-   "title": "OpenAI’s chief scientist has thoughts on how to limit AI development",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "chief",
-    "development",
-    "limit",
-    "openai",
-    "scientist",
-    "thoughts"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5fd74c14f98427e424eee1235af2caebc3119f5c",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wSUItQzE4eVQ0Y3VnbjhHejlJMno4X0swbGFraFBJbXFRdkJSYlJlRktjNnp6b1V5ZktOWjhvWUR5aU1mdl95RG4xRGptT1NYdVNxTnFCTXdLdUJMUDFSYTB2N3QzVG53YVloVWtKOF9QREhxVXVtY0J30gF6QVVfeXFMUFhacnFReFhuRTV1aVJyNXFJamVVWGxWakVab3ZZcHBxVWp6S2FHRjdicGpVMk1tcE4wVTY1R2xIN2lkR0xPWlhTTXVWOGFEWllMZjZPUWtKVjgybmVDaU5pVUgtaExwWldFb3NGMFFicHJCRWI4YjM2eWc?oc=5",
-   "simhash": "7fb3cf4a007c340a",
-   "event_key": "32da59c43b80cfa357bd0de2190a3e2cd14cba08",
-   "title": "[뉴스 속 경제] AI가 뒤흔든 대학 입시‥기업 채용도 바뀌나?",
-   "source": "MBC 뉴스",
-   "category": "ai",
-   "tokens": [
-    "기업",
-    "대학",
-    "뒤흔든",
-    "바뀌나",
-    "입시",
-    "채용"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "baeccce6d03c1c457bde12df1cd4fbc649b552d6",
-   "url": "https://platum.kr/archives/299180?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%25b5%259c%25ec%2595%25a4%25eb%25a6%25ac%25ec%259d%2598-%25ec%258a%25a4%25ed%2583%2580%25ed%258a%25b8%25ec%2597%2585x%25eb%25b2%2595-%25ea%25b3%25b5%25eb%258f%2599%25ec%25b0%25bd%25ec%2597%2585%25ec%259e%2590%25ec%259d%2598-%25ec%25a3%25bc%25ec%258b%259d-%25ec%25b2%2598%25eb%25b6%2584-%25ec%25a0%259c",
-   "simhash": "01ebbbfc1176fd82",
-   "event_key": "fedeb083cc53ddb8f980069fba27b0f95ecd7e57",
-   "title": "[최앤리의 스타트업×법] 공동창업자의 주식 처분 제한: 주주간계약으로 지분을 지키는 방법",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "공동창업자",
-    "제한",
-    "주식",
-    "주주간계약",
-    "지분",
-    "처분"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "e02096856081bec4b722eae8746604e1577d25b0",
-   "url": "https://www.venturesquare.net/1130712/",
-   "simhash": "8eb06d55172cf63d",
-   "event_key": "59ede599acc5fb0f6666741593f2d25a37de484f",
-   "title": "씨엔티테크, 기보벤처캠프 19기 데모데이 개최…잉크플록 등 우수기업 3개사 선정",
-   "source": "벤처스퀘어",
-   "category": "biz",
-   "tokens": [
-    "개사",
-    "기보벤처캠프",
-    "데모데",
-    "씨엔티테크",
-    "우수기업",
-    "잉크플록"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "88ae40f036329419aeb5874bed5f80ef6e0706fe",
-   "url": "https://techcrunch.com/2026/11/19/former-alibaba-execs-everful-raises-48-5m-to-connect-retailers-with-chinese-factories/",
-   "simhash": "8c5af383c172b6ac",
-   "event_key": "6ff2ab061d2442513cc68a5f8ae36cc68b974db3",
-   "title": "Former Alibaba exec’s Everful raises $48.5M to connect retailers with Chinese factories",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "alibaba",
-    "chinese",
-    "connect",
-    "everful",
-    "factories",
-    "retailers"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b4301272c4c0ade80ccbe4f0185d0c2a0c381555",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xRkFwQmF4OThwU2Noem53RjVoaGdsb1lvc2JKNV9oZElrNTdpcVpPYmthUjUxek1Eb1dTOWhUeE5KeHdVcmNJOXBsZnc1Sk5qMktNbEg3R3dkWjVf?oc=5",
-   "simhash": "0725a819e57931ce",
-   "event_key": "4bf372449b3b6a853a85615988835c1afad12f23",
-   "title": "\"창업자 대신 투자사가 리버스 피칭\"…대경권 창업·투자 문턱 낮춰",
-   "source": "뉴스1",
-   "category": "biz",
-   "tokens": [
-    "대경권",
-    "대신",
-    "리버스",
-    "창업자",
-    "투자사",
-    "피칭"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ae6e6a35191d1707bc9b2ac059ab935e9b6cb33d",
-   "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
-   "simhash": "662fd813a9170117",
-   "event_key": "bd18fba34d815dd40dc272ed43f8fa400ed910cc",
-   "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "alessandro",
-    "formalization",
-    "lean",
-    "manuscript",
-    "masullo",
-    "progress"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "722274c5286adfbba575de73ea5e1ec7267c5553",
-   "url": "https://www.yna.co.kr/view/AKR20261123076700001",
-   "simhash": "7a2d6d6128acc2a5",
-   "event_key": "78deb0d57dabf7f310153818e0acf24fbd09abd4",
-   "title": "野, '曺탄핵'에 李대통령 재판 재개 맞불…\"사법부 결단해야\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "결단해야",
-    "대통령",
-    "사법부",
-    "재개",
-    "재판",
-    "탄핵"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "d50a7445e0af2a7667579128c97498387353ec30",
-   "url": "https://www.yna.co.kr/view/AKR20261123069100001",
-   "simhash": "3315be2fa3444ce5",
-   "event_key": "35d7f868c29adf9286cd39eac16a85afddd7325e",
-   "title": "김민석 \"曺탄핵·민생에 모든 역량…한덕수 판결에 국민 비판\"",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "김민석",
-    "모든",
-    "민생",
-    "역량",
-    "탄핵",
-    "한덕수"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6874097d734f8b5c93d2bb4bbbafef89c1544f2b",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008858836",
-   "simhash": "579fb5d696fcd037",
-   "event_key": "3c5287996c3c11e4ed831cf6171cbb3509b1a703",
-   "title": "\"탄핵 사유 차고 넘쳐\"…\"억지로 끼워 맞춰\"",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "끼워",
-    "넘쳐",
-    "사유",
-    "억지",
-    "차고",
-    "탄핵"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "70cdb821c52f0f93ace32f7ed047644e5ab2dadb",
-   "url": "https://www.mk.co.kr/news/politics/12215933",
-   "simhash": "d45234693ad99032",
-   "event_key": "9b4a4e3d458ece0455e886ba69c503bc70ef5fd2",
-   "title": "서영교, 조희대 겨냥해 “1월 법관인사前 막아야”...내달 2일 탄핵소추안 의결 시사",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "겨냥해",
-    "막아야",
-    "법관인사",
-    "서영교",
-    "조희대",
-    "탄핵소추안"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b12e693fcbb510636007c7b9fb87ca86463615be",
-   "url": "https://www.mk.co.kr/news/politics/12215908",
-   "simhash": "c5137fe13290e534",
-   "event_key": "d02058627ce3c338f2fc1444d8acb90567ff9617",
-   "title": "장동혁 “탄핵안 의결하면 이미 늦는다”…법원에 李 재판 재개 촉구",
-   "source": "매일경제",
-   "category": "kr",
-   "tokens": [
-    "늦는다",
-    "법원",
-    "의결하면",
-    "이미",
-    "장동혁",
-    "탄핵안"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "674b98e3b452b76021d429cd2bd8a4ec3cf513d5",
-   "url": "https://www.theguardian.com/us-news/2026/nov/22/trump-cryptocurrency-gala-meme-coin",
-   "simhash": "7590449a7ab6c53f",
-   "event_key": "443f14a595b138a7e4d6ad358d672d055d5aac92",
-   "title": "Trump hosts third crypto gala for meme coin amid conflict of interest outcry",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "conflict",
-    "crypto",
-    "hosts",
-    "interest",
-    "outcry",
-    "trump"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c44b1ada86cc9cb014fc683aba45810e2f4f8f7c",
-   "url": "https://www.yna.co.kr/view/AKR20261123070200009",
-   "simhash": "e1788c80ae852d67",
-   "event_key": "feb8592d16af89428cd378f475c7c9b6e3794bcf",
-   "title": "멜라니아, 우크라전서 존재감…푸틴·젤렌스키 측과 비공식 소통",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "멜라니아",
-    "비공식",
-    "우크라전서",
-    "젤렌스키",
-    "존재감",
-    "푸틴"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "811badf8e21e08cba2f786b11c129186c8affab3",
-   "url": "https://www.bbc.co.uk/news/articles/cr894gjz0j0yo?at_medium=RSS&at_campaign=rss",
-   "simhash": "0bf2fc1518b09161",
-   "event_key": "dfcee7df4630182ddca6fd50f5433c9eeb32febc",
-   "title": "Explosion on Russian ship at Libya port caused by suspected drone attack, officials say",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "attack",
-    "caused",
-    "explosion",
-    "officials",
-    "russian",
-    "suspected"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "1ad5e415d2fd018f66cad6f0282b80ab5ab2e406",
-   "url": "https://www.theguardian.com/us-news/2026/nov/22/abdul-el-sayed-trump-care-health-proposal-name",
-   "simhash": "ed87392855fc06be",
-   "event_key": "0ff1e922be781e376bc2a2cfbf08dd9094be9350",
-   "title": "Abdul El-Sayed doubles down on ‘TrumpCare’ health plan, urging president to ‘get it done’",
-   "source": "The Guardian",
-   "category": "world",
-   "tokens": [
-    "abdul",
-    "doubles",
-    "health",
-    "president",
-    "trumpcare",
-    "urging"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "78d9c77b07fffb4f647f3a2a9bb30a859df374d7",
-   "url": "https://www.npr.org/2026/11/22/nx-s1-6050236/ukraine-war-spilling-into-nato-territory",
-   "simhash": "7f665c738e2aee9d",
-   "event_key": "5c2a22fbb3a84e1992029eef06c72cb1e6801017",
-   "title": "Ukraine war spilling into NATO territory",
-   "source": "NPR",
-   "category": "world",
-   "tokens": [
-    "nato",
-    "spilling",
-    "territory",
-    "ukraine",
-    "war"
-   ],
-   "sent_at": "2026-11-23T12:22:44+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "7c93f8279c4b9588172e04fd261363d9a085e9c9",
    "url": "https://www.etnews.com/20261125000227",
@@ -11630,6 +11251,377 @@
     "trump"
    ],
    "sent_at": "2026-12-28T11:31:27+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "70fe49a86010d54f74a8ccecb20609b8f5111cf5",
+   "url": "https://www.etnews.com/20261229000060",
+   "simhash": "cc8c91de108a90c9",
+   "event_key": "142afe0bf1871bdaba236e6ef365ccb30994bc20",
+   "title": "이노티움, 데이터 가치 기반 AI DLP 'innoAI ZIKION' 출시",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "dlp",
+    "innoai",
+    "zikion",
+    "가치",
+    "데이터",
+    "이노티움"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "56d68ecbf6d49bfe16a563a6177b85a66b12202a",
+   "url": "https://www.etnews.com/20261229000156",
+   "simhash": "b68903abd0cbc355",
+   "event_key": "c582848b302a424f280da77b7248157b5c6be1b6",
+   "title": "KAIST 자율주행 AI, 엔비디아 국제대회서 혁신상 수상",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "kaist",
+    "국제대회서",
+    "수상",
+    "엔비디아",
+    "자율주행",
+    "혁신상"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "85c63f7564c7efc98a42c76828b3413e66b33f20",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "simhash": "196b578388c56433",
+   "event_key": "1ac3d0b34b424bd85457e6efb5308d482991e8c7",
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "founders",
+    "lessons",
+    "openai",
+    "roadmap",
+    "ships",
+    "your"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c96d84b6f2759ff6bcaab059ef74cbfb4fa34f65",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zTFdoRlN6eTlYN2xKVExzN01wdUtJd0xjN0NqMk56a2VnVFRRdUpLY05qdEhzMlMtVVhkYXFWa2VkNzNEWGQxOWZvRVctcjlNSlF3QWpJMkszRlhU?oc=5",
+   "simhash": "a174d660d9954192",
+   "event_key": "8bf175dff39a711c2c97818246e1df7ad743162c",
+   "title": "[홍콩 특징주] 샤오펑, L4급 대형 화물 자율주행 시장 진출…AI 반도체 외부 사업 확대",
+   "source": "뉴스핌",
+   "category": "ai",
+   "tokens": [
+    "대형",
+    "샤오펑",
+    "시장",
+    "자율주행",
+    "진출",
+    "화물"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7cef1a51fb2ed785ac3b0d1975ce76676587af46",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CMEFlYnhtaWtkUW1kODA1UjJ6NG9rYmpSd0VNTXQtdkRYNXJsN2ctaWxSTEhaR3pPd0VMbkpnMnpRckI3ZnVsMGlIMEJvWUJkaW9NUFFYcWEySDVpSDV0eWRyVDV3S2M?oc=5",
+   "simhash": "ba12523acc359e79",
+   "event_key": "9cc24e2071dfa2429e662100fae0ce4ce772bb21",
+   "title": "\"처음부터 학습할 필요 없다\"…AMD, 범용 AI를 국가별 언어·문화 특화 모델로 전환",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "amd",
+    "국가별",
+    "범용",
+    "처음",
+    "필요",
+    "학습할"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "524639f9db5769541b9ee3f3f834add60baf2a1d",
+   "url": "https://www.venturesquare.net/1140740/",
+   "simhash": "00abf810cc5e3960",
+   "event_key": "a83396a20048bf2d5b47243820ab9cd8ab1785d5",
+   "title": "이지씨테라퓨틱스, 서울대기술지주서 2억 원 투자 유치…차세대 합성골이식재 임상 진입",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "서울대기술지주서",
+    "유치",
+    "이지씨테라퓨틱스",
+    "임상",
+    "차세대",
+    "합성골이식재"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5eda1a00c0c5e60b927b8ada8d88fa7f2610be65",
+   "url": "https://www.venturesquare.net/1140730/",
+   "simhash": "35d588b4d8139b53",
+   "event_key": "fe791aed89f99c1d93e6ecf87209b0b52b00a002",
+   "title": "옥외광고 효과도 AI로 예측…드래프타입, 스톤브릿지벤처스서 30억 원 투자 유치",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "드래프타입",
+    "스톤브릿지벤처스",
+    "예측",
+    "옥외광고",
+    "유치",
+    "효과"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "92d7c4c5399b21c3785b00ae926f596287262efb",
+   "url": "https://www.producthunt.com/products/willow-voice",
+   "simhash": "e89a7991e1e5c63d",
+   "event_key": "1aeaa7c4a85c44c40410a1c0127264f25eb32eb1",
+   "title": "Willow Notetaker for iOS",
+   "source": "Product Hunt",
+   "category": "biz",
+   "tokens": [
+    "ios",
+    "notetaker",
+    "willow"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5bd5f58435e3394fd5149433194aeab2ff42596c",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhVGFUbkZXeFBoS2NOVlFZQktzVHFRaW5jNXMzSEw4RW1TbXZ1OTlnRjJFV1UtTHBsY2FGWHZPVGxrbjgxTTAxV3hsYkpvcVA1cWZkUG1aRXRES1XSAWBBVV95cUxOdlVqN0c4RFRXLVVpak9nd3JXTFZiSWlKWFlMTjk3TXpoZHY2VFU3d19PLVpsaS1kYnEzMDFHblc5WGo5VW8xY1ZTbmtIVUFWNFBEV05NamVTRUVUNjB1LVk?oc=5",
+   "simhash": "22253db5b53a3b8d",
+   "event_key": "de7f4a0cbdeb7cbca937c63cc5488339e3528e30",
+   "title": "소상공인 건강검진 최대 10만원…청년 폐업시 최대 2천만원 보장",
+   "source": "연합뉴스",
+   "category": "biz",
+   "tokens": [
+    "건강검진",
+    "만원",
+    "천만원",
+    "청년",
+    "최대",
+    "폐업시"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e462367be38adbf91783eb9bbe0f3f34809a5f8c",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "simhash": "ab56ecc8cc7ba254",
+   "event_key": "e34acf726925c4a7982d19e02705e8d0cf628d43",
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "funding",
+    "lack",
+    "linux",
+    "longer",
+    "maintained",
+    "pages"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "3f2ac69f6b546bd69115b1b4d9f6b8fa4c5830de",
+   "url": "https://www.yna.co.kr/view/AKR20261229094100002",
+   "simhash": "277541241703e08c",
+   "event_key": "ae528a3216e07d0a47d75a82115464bd8f7ad363",
+   "title": "예보 지방 이전 저지되나…야당 법안 발의",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "발의",
+    "법안",
+    "야당",
+    "예보",
+    "저지되나",
+    "지방"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "aac3f676f9c4a31e4e39a7ce299ab88ca01907b2",
+   "url": "https://www.yna.co.kr/view/AKR20261229071700001",
+   "simhash": "2e62cd1049c20105",
+   "event_key": "05d959c7aa6a8723ace2b64c1f27ebf7f281679a",
+   "title": "국힘 \"曺탄핵, 사법 방탄도구 수단 자백\"…與때리며 여론전 고삐",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국힘",
+    "때리며",
+    "방탄도구",
+    "사법",
+    "수단",
+    "여론전"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "43e501a2c55c62b21b57953918c7d3d52418b986",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913992",
+   "simhash": "f12be2446cb96985",
+   "event_key": "843ef456a995a28a74764fadb242e52e51a63767",
+   "title": "정점식 \"이 대통령, 주말에 SNS 13건…탄핵 언급 없어\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "sns",
+    "언급",
+    "없어",
+    "정점식",
+    "주말"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1f53dcbfaebe2d24561dfe9ba4c5a09a54b685be",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008914330",
+   "simhash": "e201c5cd91214dc2",
+   "event_key": "a09b74f82853577ad75892b472ce770780e33a0f",
+   "title": "청와대 \"한일 정상, 내년 1월 일본서 셔틀외교…일정 조율 중\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "셔틀외교",
+    "일본서",
+    "일정",
+    "정상",
+    "청와대",
+    "한일"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c92916020abbd7ee055eae47753a639c82c5819b",
+   "url": "https://www.mk.co.kr/news/politics/12244870",
+   "simhash": "3b187a99d024d00f",
+   "event_key": "e91e6f6723d9ab2143266330268989bf0cb534af",
+   "title": "2027 급변하는 국제 정세와 한국의 외교안보 전략",
+   "source": "매일경제",
+   "category": "kr",
+   "tokens": [
+    "2027",
+    "국제",
+    "급변하",
+    "외교안보",
+    "정세",
+    "한국"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9d134017f0d5bec34ad1f26e6dca878bc76b7c43",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/trump-blames-cuba-for-funding-black-lives-matter-protests?traffic_source=rss",
+   "simhash": "2af76212e1465e5f",
+   "event_key": "a61eeae3b4c0a70a8df9dead554554d977e9825a",
+   "title": "Trump blames Cuba for funding Black Lives Matter protests",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "black",
+    "blames",
+    "funding",
+    "matter",
+    "protests",
+    "trump"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d62f6fa1e4958cc6aaae6c40bdd09877b9f23a24",
+   "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+   "simhash": "80eed87b8da5d0f1",
+   "event_key": "06e115a30368bd6ebb86711e38ec62e720c0985f",
+   "title": "Morocco’s Israel ties face public opposition over Gaza war",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "face",
+    "israel",
+    "morocco",
+    "opposition",
+    "public",
+    "ties"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "ce7dce108b2dc3d37ca4aab0160d7fdb54088e7e",
+   "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+   "simhash": "1ea6271b255fc516",
+   "event_key": "a9cef1a4768a0e96dbe5b0a77c31ad0b730dbeaa",
+   "title": "Why has the US struck Cuba and what do we know so far?",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "far",
+    "know",
+    "struck"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2879fceb91346ad45970680e1dfcc1c231b4e4f6",
+   "url": "https://www.yna.co.kr/view/AKR20261229095500083",
+   "simhash": "314f60b697004a11",
+   "event_key": "b32d7b5f0d0e2f2ce8e95c9f4d5fbfce6617675b",
+   "title": "[美 쿠바 공격] 中왕이 \"무력사용 반대…공공연한 국제법 위반 규탄\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "공공연한",
+    "국제법",
+    "무력사용",
+    "반대",
+    "왕이",
+    "위반"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "2ef8731a6aa7f844ecfa2c081b932889019b191b",
+   "url": "https://www.yna.co.kr/view/AKR20261229004251072",
+   "simhash": "4cad9f578605cb12",
+   "event_key": "40d79f64c61b3a3bbfe3ab697a4439930d089232",
+   "title": "[美 쿠바 공격] 中·러, 29일 안보리 긴급회의 소집…\"美 불법공격\"(종합)",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "긴급회",
+    "불법공격",
+    "소집",
+    "안보리"
+   ],
+   "sent_at": "2026-12-29T13:30:00+09:00",
    "followup_count": 0
   }
  ]
