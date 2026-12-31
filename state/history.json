@@ -1,382 +1,7 @@
 {
  "version": 1,
- "updated_at": "2026-12-29T13:30:00+09:00",
+ "updated_at": "2026-12-31T12:14:58+09:00",
  "entries": [
-  {
-   "url_hash": "7c93f8279c4b9588172e04fd261363d9a085e9c9",
-   "url": "https://www.etnews.com/20261125000227",
-   "simhash": "d9aa2f8d2e1edc1f",
-   "event_key": "a4d0a55d3ae5a5d21c8c6492efd2175415e9564f",
-   "title": "오픈AI·앤트로픽, 인간 통제 벗어난 초강력 AI 미공개 의혹",
-   "source": "전자신문",
-   "category": "ai",
-   "tokens": [
-    "미공개",
-    "벗어난",
-    "앤트로픽",
-    "오픈",
-    "인간",
-    "초강력"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "71615ee1ebfde34573cc0ca80d61b2954451a819",
-   "url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-   "simhash": "7b729b0e14771506",
-   "event_key": "942a3a3649ec6410e04c485202ecad00a6d06eb0",
-   "title": "Even the best AI agents struggle with everyday life",
-   "source": "TechCrunch AI",
-   "category": "ai",
-   "tokens": [
-    "agents",
-    "best",
-    "even",
-    "everyday",
-    "life",
-    "struggle"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "ba8ab74438f5d836e94b7e0d371fc3e49072775c",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12VG5ad0Rpc3VpVVF3b2ZFQl94UmFFZnVfMlhYOXZONzNCclBydjJFTTdId3FfWktHdWdycWNQX2NNSm9yNjY2STZhc0x0dXJtWlN6cGxlN3ViRHhxTDlxb3dyS2hfV2M?oc=5",
-   "simhash": "2c06c72aa25ff331",
-   "event_key": "df5009711d014e35735836cb94c16a6a68669b03",
-   "title": "화웨이, 美 재판 9개 혐의 중 7개 유죄…조직범죄 공모는 무죄, \"미중 AI·반도체 기술 패권 경쟁에 미칠 영향 주목\"",
-   "source": "인공지능신문",
-   "category": "ai",
-   "tokens": [
-    "공모",
-    "유죄",
-    "재판",
-    "조직범죄",
-    "혐의",
-    "화웨"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "e44b052b1931911fe106d5f3344dca02f76e061b",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vY1NPLTFlOFFIV2pjWHNlZDg0YXdCNDFUOTU3RU45T1dqNTJMbzdwUk5sbEJJYjN6bGxMM0ducmVMM1BEeW9wWDNxYjRZSHJyQ3ptSmptWkc0S1nSAWBBVV95cUxPdUJ2VGVHQmVndkZZUXllM1lKYlhlMVl6MzRlYU5IYTNLT1pNdVZwLXlCSmJkeHVySW50ZjdZZUNuXzhoM1Q2WENIWkplaC1TbnhTbXE5eURzeWlGNFVYM1Y?oc=5",
-   "simhash": "15e0a6f5a13caf20",
-   "event_key": "c63d834b6642bb5874ddb4ef168eacda91b91bba",
-   "title": "EBS, 생성형 AI 기반 애니메이션 5편 내달 순차 방영",
-   "source": "연합뉴스",
-   "category": "ai",
-   "tokens": [
-    "ebs",
-    "기반",
-    "내달",
-    "생성형",
-    "순차",
-    "애니메이션"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "09674db67e33fc38c23d3f7be27caac14a26c8c8",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBRc2dKNE5SbTR3TXpiQTZCOXI1bVJMcDJDazVQNy01UUgtNWRYbWFoa0w5Ym1BalF2SEU4M01EdHhZWTgzbVJrSFlENHpXd1lpRUE4SUZldUdyTDJGZmRSZHJsQmc?oc=5",
-   "simhash": "360c4b5e371e4f1c",
-   "event_key": "af8bbf48aafa1b080d7f97ef91b0aef90331fda8",
-   "title": "포천시, 인공지능 업무비서 '포비' 도입…생성형 모델 여러 개 한곳에서 활용",
-   "source": "서울경제TV",
-   "category": "ai",
-   "tokens": [
-    "도입",
-    "모델",
-    "생성형",
-    "업무비서",
-    "포비",
-    "포천시"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "819f0d552a4a8c360eab338e8cc114cc4aa6aacc",
-   "url": "https://platum.kr/archives/299376?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%2588%2598%25eb%258f%2584%25ec%258b%259c%25ec%2584%25a4-%25ec%2597%25b4%25ec%2596%25b4-%25eb%25b3%25b4%25ec%2595%2588-%25ec%258b%25a4%25ec%25a6%259d-%25ea%25b8%25b0%25ec%25a7%2580%25ea%25b5%25ad-%25eb%258d%25b0%25ec%259d%25b4%25ed%2584%25b0%25eb%25a1%259c-%25ec%25a1%25b0%25eb%2582%259c%25ec%259e%2590-%25ec%2588%2598",
-   "simhash": "80eb05a1b4d532c6",
-   "event_key": "6e322f0ad1e787970cf425b4e9352a07c3a937fa",
-   "title": "수도시설 열어 보안 실증, 기지국 데이터로 조난자 수색… 대·중소기업 상생협력 우수사례 10건",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "기지국",
-    "데이터",
-    "상생협력",
-    "수도시설",
-    "우수사례",
-    "중소기업"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "4aa40dc8b721a4a9f0652e8edcc0b49520b42a16",
-   "url": "https://platum.kr/archives/299350?utm_source=rss&utm_medium=rss&utm_campaign=%25ec%259b%25a8%25ec%2596%25b4%25eb%259f%25ac%25eb%25b8%2594%25ec%2597%2590%25ec%259d%25b4%25ec%2595%2584%25ec%259d%25b4-30%25ec%2596%25b5-%25ec%259b%2590-%25ed%2594%2584%25eb%25a6%25aca-%25ed%2588%25ac%25ec%259e%2590-%25ec%259c%25a0%25ec%25b9%2598-%25ec%25a1%25b0%25ec%2584%25a0%25ec%2586%258c%25c2%25b7",
-   "simhash": "1d2f24f21cb0b2c7",
-   "event_key": "9c8ddfeec425d5560ba18f9cb56958a5dc24139e",
-   "title": "웨어러블에이아이, 30억 원 프리A 투자 유치… 조선소·물류 현장 자율주행 고도화",
-   "source": "Platum",
-   "category": "biz",
-   "tokens": [
-    "고도화",
-    "물류",
-    "웨어러블에이아",
-    "자율주행",
-    "조선소",
-    "프리"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "388f4aa5f277fc6692e37312bbc4ac3c41015348",
-   "url": "https://techcrunch.com/2026/11/23/supertake-raises-20m-to-let-ai-agents-turn-your-market-predictions-into-stock-portfolios/",
-   "simhash": "0d5a4116c9a41ed7",
-   "event_key": "8fa4890d1c02fe95eda53ad718c61bb9b06c6fb5",
-   "title": "Supertake raises $20M to let AI agents turn your market predictions into stock portfolios",
-   "source": "TechCrunch Startups",
-   "category": "biz",
-   "tokens": [
-    "agents",
-    "market",
-    "portfolios",
-    "predictions",
-    "raises",
-    "supertake"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7d1db4c2f1dcc7b327c947cae792b9bdf390aee7",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EczAyaERTdEx4YkhzeG1MXzZzQ3BhMFZSS0EwMmhEM0IxcHU2Z0lET1RsQmhSVmNWcFcyT2dZNXlBLW85elFxYThmc0loZEt0YW1RR1BEbW4tZw?oc=5",
-   "simhash": "8e37f17c2e3aba0a",
-   "event_key": "0a3262e923d02bd234c50f4f7868b2b02885754d",
-   "title": "두 차례 사업 실패가 이끈 소상공인 결제앱",
-   "source": "한국경제",
-   "category": "biz",
-   "tokens": [
-    "결제앱",
-    "사업",
-    "소상공인",
-    "실패",
-    "이끈",
-    "차례"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "5ee45fc63309ecc32b708b1ffdc6ce46c1956b4c",
-   "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf",
-   "simhash": "63c7a1d19b1d9469",
-   "event_key": "c733821f64d391c56163d1da6f91c1b9f3052106",
-   "title": "Matrix Multiplication is Θ(n^2.25) [pdf]",
-   "source": "Hacker News",
-   "category": "biz",
-   "tokens": [
-    "matrix",
-    "multiplication"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "b13eaa7bda9b6af748a0c57506b07a6b6c40022e",
-   "url": "https://www.yna.co.kr/view/AKR20261125101900001",
-   "simhash": "565adf97b718e840",
-   "event_key": "409ff43b6a3c150f2cadd739a1630d14e2c810db",
-   "title": "MB, 내달 2일 나경원 주도 연구단체 간담회 참석…의원들과 오찬",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "간담회",
-    "나경원",
-    "내달",
-    "연구단체",
-    "의원들",
-    "주도"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "6c3228ef99096de9e4270a42e6b763c3c165f9e7",
-   "url": "https://www.yna.co.kr/view/AKR20261125092200001",
-   "simhash": "d8205cbcf9c2f30c",
-   "event_key": "bb53d5913c8ce95fbfcb1fa5c01f7d5057bb598a",
-   "title": "與, 진보野와 '曺탄핵' 연대 잰걸음…혁신당 \"일정 先확정\" 압박",
-   "source": "연합뉴스",
-   "category": "kr",
-   "tokens": [
-    "연대",
-    "일정",
-    "잰걸음",
-    "진보",
-    "탄핵",
-    "혁신당"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "01b9c3fa3b55560782160ff8a67139e571983267",
-   "url": "https://www.khan.co.kr/article/202611251342001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "ccae0bf0ec28abf1",
-   "event_key": "d353dda258d2259571e85564dfc95c03e09a1a0f",
-   "title": "양대노총 ‘정년 연장’ 최후통첩…“연내 입법 안 되면 대화 없다”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "양대노총",
-    "연내",
-    "연장",
-    "입법",
-    "정년",
-    "최후통첩"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "c44c872ad5ce8e777c8d335edac364cfa813b4cf",
-   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008862811",
-   "simhash": "66df412d41086b47",
-   "event_key": "f504c9e7d1c6b909dbadf1a5445f48c29045b539",
-   "title": "갈수록 이전투구 양상으로 바뀌는 국힘 '조작 징계' 의혹",
-   "source": "SBS",
-   "category": "kr",
-   "tokens": [
-    "갈수록",
-    "국힘",
-    "바뀌",
-    "양상",
-    "이전투구",
-    "조작"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "29d3c4cce651dcfd2a6df1363ed6ff9fae0f9787",
-   "url": "https://www.khan.co.kr/article/202611251110001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
-   "simhash": "9f70428402510603",
-   "event_key": "4386b0ce71fca1e55f867d26156c5bf37c7d14a6",
-   "title": "김민석 “조희대 대법원장 탄핵 신속 추진 위한 5당 연대 공식 제안”",
-   "source": "경향신문",
-   "category": "kr",
-   "tokens": [
-    "김민석",
-    "대법원장",
-    "신속",
-    "조희대",
-    "추진",
-    "탄핵"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "904ce6720643fdc65800fd09f0903c58f79bf277",
-   "url": "https://www.bbc.co.uk/news/articles/cmx27g533zwyo?at_medium=RSS&at_campaign=rss",
-   "simhash": "4246de1ab77cc2b7",
-   "event_key": "f637533def9e837782ba07e13707b3f98264e3a6",
-   "title": "Russia's own figures show almost 500,000 deaths in war in Ukraine",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "almost",
-    "deaths",
-    "figures",
-    "russia",
-    "show",
-    "ukraine"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "7d807c2e25bb804639739080880bb61557519092",
-   "url": "https://www.bbc.co.uk/news/articles/cv702rw7dzx5o?at_medium=RSS&at_campaign=rss",
-   "simhash": "4a3af8f84b5e1fa2",
-   "event_key": "812b86486f5e004b810eb60c9c33be5083b2a3a1",
-   "title": "China-linked network using AI fakes to smear Taiwan election candidates, BBC Verify finds",
-   "source": "BBC World",
-   "category": "world",
-   "tokens": [
-    "candidates",
-    "election",
-    "linked",
-    "network",
-    "taiwan",
-    "verify"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "0364753e3d0de9a7a1354d76da6eed4dfb4dd05f",
-   "url": "https://www.aljazeera.com/news/2026/11/25/the-gambia-election-can-the-next-president-deliver-on-a-decade-of-promise?traffic_source=rss",
-   "simhash": "44fab3de4719d903",
-   "event_key": "3873d098a8e864310ee4bb0512f1e8a79c8b1b45",
-   "title": "The Gambia election: Can the next president deliver on a decade of promise",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "decade",
-    "deliver",
-    "election",
-    "gambia",
-    "president",
-    "promise"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "dec8472fc4a0521a804f86a445ce89f4e74045fa",
-   "url": "https://www.yna.co.kr/view/AKR20261125101800083",
-   "simhash": "62d3d7366d5d0d31",
-   "event_key": "cff77272efa7cb29c1cb2b0b317c85067c0474c4",
-   "title": "中 \"트럼프, 대만독립 지지 안한다 말해\"…美에 실천 촉구",
-   "source": "연합뉴스",
-   "category": "world",
-   "tokens": [
-    "대만독립",
-    "말해",
-    "실천",
-    "안한다",
-    "지지",
-    "트럼프"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
-  {
-   "url_hash": "229105bf1fda06790cddc58a35ab230752929f4c",
-   "url": "https://www.aljazeera.com/news/2026/11/25/uk-warns-companies-of-potential-russian-sabotage-threat?traffic_source=rss",
-   "simhash": "4d25a7d2be984b4f",
-   "event_key": "6bae690db8c0fd04b96b9251220df1a69c8dbe22",
-   "title": "UK warns companies of potential Russian sabotage threat",
-   "source": "Al Jazeera",
-   "category": "world",
-   "tokens": [
-    "companies",
-    "potential",
-    "sabotage",
-    "threat",
-    "warns"
-   ],
-   "sent_at": "2026-11-25T14:09:39+09:00",
-   "followup_count": 0
-  },
   {
    "url_hash": "dfe64ce243fa74bbfbb93c37fd2d58fb624caea8",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qOUF6YUVUcUtCWUJUcWpPNkJWcGlGY1B3RjF0VGh3WDlkQ1pHN2tqUTVHN1lndFlRV3Rsdm9hODd0VmxydFpzTTJMcFJCYXFwV3I4LVBOV1NDeUpkc2pVYWVRNHRUMWM?oc=5",
@@ -11622,6 +11247,383 @@
     "안보리"
    ],
    "sent_at": "2026-12-29T13:30:00+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e5eaddfbab9130631cd42fe397f47db7719536b4",
+   "url": "https://www.etnews.com/20261230000414",
+   "simhash": "9e2dba14b89fc07f",
+   "event_key": "dd19afde1ccb561efbcd9117a29c3e5ba3ea030f",
+   "title": "[새해 달라지는 것들/AI] 제조 AX 교육생에 월 100만원…공공 현장에 AI로봇 대거 투입",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "공공",
+    "교육생",
+    "로봇",
+    "만원",
+    "제조",
+    "현장"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "7dc80885d2753cf418958bf2e0ed2e4a17b23ab3",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDZ044azBjVE5GbWE4STVRNWtxUTM3Z1RoSEdCT2ZLc1FQby1IeUtNcHJFWXcwdjY1MWpiY1ptSVRvRVBkN3hJc0ZHbkRCWmtwVmJWejVydEVLUFlVcnppRmNlYms1LXM?oc=5",
+   "simhash": "88e6a529d37df6c1",
+   "event_key": "7ff3d2f72497517afab4bfacb76cf56372505474",
+   "title": "AI 기술패권 경쟁 새 국면…美, 새해부터 대중국 첨단 반도체 수출 제한 강화",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "경쟁",
+    "국면",
+    "기술패권",
+    "대중국",
+    "새해",
+    "첨단"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8cd5b2a5a373b81ead84f67acd5954a225b93d20",
+   "url": "https://www.etnews.com/20261231000061",
+   "simhash": "c910547905efa812",
+   "event_key": "1e9983cf869bbb9e7e967c2fd372281d2de69b50",
+   "title": "“머스크의 AI '그록', 1년 넘게 '클로드'에 배웠다”… 스페이스X 주가 '출렁'",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "그록",
+    "넘게",
+    "머스크",
+    "배웠다",
+    "스페이스",
+    "클로드"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "931d078ff883b1ca37b4df90a01abfd96b7520c3",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWXZURkFuQWZBcWRGUWpUdWdwMHpYMkJhalNMSzNMdEI5cVY1RVlPNk9VMkpmcXdpZEpnbUFSbUJ1ZjhiYlRFNHJFRnkySG85cE1VeW95LW9CbXdsSnA1dV8ya2VLMEk?oc=5",
+   "simhash": "f4048a3e815fbf79",
+   "event_key": "814bab68fc1682b873dc6895170c752fdeb4cade",
+   "title": "논문 검색부터 신약·단백질 설계까지…문샷 AI, 과학연구 에이전트 공개",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "검색",
+    "과학연구",
+    "논문",
+    "단백질",
+    "신약",
+    "에이전트"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c4e853704fb4e41502ef62e52ddb13c4b9f62281",
+   "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+   "simhash": "4d2a79ac54010764",
+   "event_key": "6cba121cf97e5455c8dc6d08cb827a7b868fc27b",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "source": "The Verge AI",
+   "category": "ai",
+   "tokens": [
+    "being",
+    "breach",
+    "code",
+    "gemini",
+    "google",
+    "investigated"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "268aaa817783dd82d2fbc5693a4a27188c29e950",
+   "url": "https://platum.kr/archives/302530?utm_source=rss&utm_medium=rss&utm_campaign=%25ed%2581%25b4%25eb%25a6%25adai-%25eb%258b%25a5%25ed%2584%25b0%25eb%2582%2598%25ec%259a%25b0-%25ec%25b0%25bd%25ec%2597%2585%25ec%259e%2590-%25ec%259e%25a5%25ec%25a7%2580%25ed%2598%25b8-%25ea%25b3%25b5%25eb%258f%2599%25eb%258c%2580%25ed%2591%259c-%25ec%2584%25a0%25ec%259e%2584",
+   "simhash": "2ed7821f194001c1",
+   "event_key": "a0d92168d128508b97971863697da3dbd98d36f5",
+   "title": "클릭AI, 닥터나우 창업자 장지호 공동대표 선임",
+   "source": "Platum",
+   "category": "biz",
+   "tokens": [
+    "공동대표",
+    "닥터나우",
+    "선임",
+    "장지호",
+    "창업자",
+    "클릭"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e6a8184af6b002417f545f220c3489476640daf5",
+   "url": "https://www.venturesquare.net/1141169/",
+   "simhash": "2ca0a0e009c41d08",
+   "event_key": "0d8d4e0dd0e6fb006eb2e9739d8537daef573f9c",
+   "title": "초음파로 시술 후에도 조절하는 봉합사…튜너블바이오시스템즈, 프리시드 투자 유치",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "봉합사",
+    "시술",
+    "조절하",
+    "초음파",
+    "튜너블바이오시스",
+    "프리시드"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "55697b2014a8395ddd8ae384f9be75f1940bd98b",
+   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+   "simhash": "abb4c6ab93917550",
+   "event_key": "9ff947a97f947ad3b0ba59bf2d5481466248a593",
+   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "bets",
+    "biggest",
+    "nvidia",
+    "robots",
+    "since",
+    "startup"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "1750e5d3a22aec641a11058bc6f3120d551a5aed",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jRXRWTDRkNkR4dDBWbjdraV9pbEZyeUZ1X0dmb3p5VHRNeWpEMWsxTU5zUEtnZ2JpWFNYZm95aW4wZHg1WlRGYWxTWUZKRldBUTZZb29QX1BwSzdVRDlR?oc=5",
+   "simhash": "d9361c33a9205b32",
+   "event_key": "5b2ed58384601e3ef8a85027f8dccf31bbcdbdc7",
+   "title": "충북도, 내년 소상공인육성자금 확대…2000억→2500억",
+   "source": "뉴스1",
+   "category": "biz",
+   "tokens": [
+    "2000",
+    "2500",
+    "소상공인육성자금",
+    "충북"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "282b4448ec54eeef01df22abe6eb1f5156f93113",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHTnhwNzVOSmRRQnJSSXNWQzJYWHlFaV9tVlY3Nl95VGtkVmt4dkJ4ZDlCYm1MZ1RKNnJSVHQtVUdaRFFZbXJJWjJodXdJNVJScHIxTm1IRW5Qd3NJZzNCUU5SNE03dzE1ZG9oTmpfUdIBZkFVX3lxTE9FV0FleTJFeDNTSkZST2xEMWpXbkpoMXVZcm5IN3BGcS1lVFczcFZZbUs5SkVHN3Z0bzV2aFc5V1VDTEl3WU5MYy03TEVaRlhyRWRvQktiSlVSZmprMnBOeHI5Ry1oQQ?oc=5",
+   "simhash": "2af5807063d76df7",
+   "event_key": "19ab74a0696b28226c03679779a65da733d63786",
+   "title": "중앙대 창업지원단 “아이템보다 사람, 제품보다 시장을 살피는 것이 순서” [서울창경 x 모두의 창업]",
+   "source": "동아일보",
+   "category": "biz",
+   "tokens": [
+    "사람",
+    "시장",
+    "아이템보다",
+    "제품보다",
+    "중앙대",
+    "창업지원단"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d3fe3d6c0486b8e71e20493074631eb82475f827",
+   "url": "https://www.yna.co.kr/view/AKR20261231050600001",
+   "simhash": "5af1d0e86eb016a7",
+   "event_key": "d729af1b4bc8852fe4ee9a0946a334341f7f854a",
+   "title": "한병도 \"曺대법원장 지키기 열올리는 국힘…기괴한 입법 화풀이\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "국힘",
+    "기괴한",
+    "대법원장",
+    "열올리",
+    "지키기",
+    "한병"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "cfac31ebef37f2ee30667cc762be5787b5b43ea2",
+   "url": "https://www.yna.co.kr/view/AKR20261231046300001",
+   "simhash": "e465a16315adb452",
+   "event_key": "b2a66efd51e20078fc762aff6c3ccce37bde871f",
+   "title": "장동혁 \"李정권, 삼권분립 지키겠다는 청소년들 불법 사찰\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "불법",
+    "삼권분립",
+    "장동혁",
+    "정권",
+    "지키겠다",
+    "청소년들"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "07efc3765653f6f0f554e2ce982f247754883c59",
+   "url": "https://www.khan.co.kr/article/202612311056001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "8c800384e8bed93c",
+   "event_key": "b4d2921e3fab280df72ee9831b6e0cfa8ec0f406",
+   "title": "윤상현, 정책 플랫폼 ‘모두의청년’ 추진…“청년이 직접 정책 제안”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "모두의청년",
+    "윤상현",
+    "정책",
+    "청년",
+    "추진",
+    "플랫폼"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "53739c516eccf272621099b6edeae74b5d564f6d",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918128",
+   "simhash": "71c6cc3c20c2e7ab",
+   "event_key": "edbc76b3a8cea7d9156a4199b8b22fffd8af048b",
+   "title": "국민의힘 \"조희대 탄핵 배후는 이 대통령\"…청와대 앞에서 대여 공세",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "국민의힘",
+    "대통령",
+    "앞에서",
+    "조희대",
+    "청와대",
+    "탄핵"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e01fb02b5e32d1c70c8238eda0339b0decdbc5d9",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917595",
+   "simhash": "4a01a2f0b4002352",
+   "event_key": "23d824ab68e0e69642f17e15b1159aaa891639cd",
+   "title": "'일몰 법안' 5건 해 넘기나…사흘째 필리버스터",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "넘기나",
+    "법안",
+    "사흘째",
+    "일몰",
+    "필리버스터"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "281a49a38022de55e4e117fc0ff764b0b30c281d",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+   "simhash": "bee6755d56333703",
+   "event_key": "ece91e1ee6740378c12e813b29534127a1bfdf2b",
+   "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "analysis",
+    "attack",
+    "election",
+    "navigate",
+    "tightrope",
+    "vance"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "8246361d4f3779ddcf43415649164146ae98dc07",
+   "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+   "simhash": "0346545f0967e29d",
+   "event_key": "de3499bf871e78c8278bbaaec2513f9707fef116",
+   "title": "New Ukraine peace talks possible in January, Kremlin says",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "january",
+    "kremlin",
+    "peace",
+    "possible",
+    "talks",
+    "ukraine"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "c5b5f5c8ab4179cfbebfe0af72bb193c87b60b4a",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/israeli-president-condemns-racist-attacks-against-arab-minority?traffic_source=rss",
+   "simhash": "e5ccd01e192ac2c9",
+   "event_key": "0c9d64cae13e07bb7925f9935369dad8e3205d4b",
+   "title": "Israeli president condemns racist attacks against Arab minority",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "against",
+    "attacks",
+    "condemns",
+    "israeli",
+    "minority",
+    "president"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d08dea81f0cf4e80c752407b3f95919cb58e41e8",
+   "url": "https://www.yna.co.kr/view/AKR20261231080200009",
+   "simhash": "00a204bd0e651097",
+   "event_key": "7e58f01684b8ec8a0f2e1596835580145b6a235b",
+   "title": "중러 정상 새해 축전 교환…\"긴밀 교류 유지\" 한목소리",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "교환",
+    "새해",
+    "정상",
+    "중러",
+    "축전",
+    "한목소리"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e21b673e730eeaf7b35c0ab264a86f1d400bdc0c",
+   "url": "https://www.yna.co.kr/view/AKR20261231027700009",
+   "simhash": "21b6f42173f21197",
+   "event_key": "0390fcd2685d5a7ca20523b27a4c2cd27bfa567f",
+   "title": "\"美로펌 中변호사, 美외교관과 연애하며 기밀수집 시도 의혹\"",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "기밀수집",
+    "로펌",
+    "변호사",
+    "시도",
+    "연애",
+    "외교관"
+   ],
+   "sent_at": "2026-12-31T12:14:58+09:00",
    "followup_count": 0
   }
  ]
