@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-31T12:14:58+09:00",
+ "updated_at": "2027-01-01T12:25:23+09:00",
  "entries": [
   {
    "url_hash": "dfe64ce243fa74bbfbb93c37fd2d58fb624caea8",
@@ -11624,6 +11624,379 @@
     "외교관"
    ],
    "sent_at": "2026-12-31T12:14:58+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "e6ea71e3c059323c604fe7719cc0dc437d9915cc",
+   "url": "https://www.etnews.com/20270101000063",
+   "simhash": "1b2458efc1c11715",
+   "event_key": "54503f60add8bf6011815bd29b4824bf02a46796",
+   "title": "지난해 수출 사상 첫 1조달러 돌파…세계 4위 전망",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "돌파",
+    "사상",
+    "세계",
+    "수출",
+    "조달러",
+    "지난해"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "4bb6c882f9190b449076ba8310ade7f5175497e2",
+   "url": "https://www.etnews.com/20270101000046",
+   "simhash": "0c48381cf4b794b9",
+   "event_key": "166244723f64eb18fc578eed113de963b00a3694",
+   "title": "노태문 삼성전자 사장, 한국전자정보통신산업진흥회장 취임…AI 전환 주도",
+   "source": "전자신문",
+   "category": "ai",
+   "tokens": [
+    "노태문",
+    "사장",
+    "산업진흥회장",
+    "삼성전자",
+    "취임",
+    "한국전자정보통신"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9af456fdf7fcb2bbd1b171e9b5bc893c6c0e26b1",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NWm5WRENBVEM2YTNBX19OcjluTmxia1ZKMEctcXAxZlN4SUVudnl5VXc0ckRSUEJOUkpQa3V0YlRhU1o2emFQMlQzMmZ3Z3hBZi16UjhLQW5zUkF2dFNhMUlLMG9hXzg?oc=5",
+   "simhash": "48f002c8f01cfb01",
+   "event_key": "b0e537ac9cda1657ab3abb2df63df04606f27c85",
+   "title": "\"AI 에이전트도 통신 가입자가 된다\"…버라이즌 슐먼 CEO, 인공지능 전용 요금제 구상",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "ceo",
+    "가입자",
+    "버라이즌",
+    "에이전트",
+    "요금제",
+    "통신"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "33c43160a832651c209ed7c44f029ccd77dcada6",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QeUY5OTdsOENZdmh5VXBQcl9aNE5RTE9OamxJNWdCSTgxaWNUbFQtUzZoSFNKSDN4UDdsRG16aGdRejBqUURKSXVibzNCMnZrZE9jdS1tcDg2OW1IVFY4TnZKNmtTMHc?oc=5",
+   "simhash": "0b22200dc1c8c048",
+   "event_key": "9fb8356cfb01789796459a8283dc1dfaeb69223f",
+   "title": "AI 에이전트, 실행부터 통제까지 하나의 체계로…AWS·엔비디아, 차세대 에이전틱 AI 구축 전략 공개",
+   "source": "인공지능신문",
+   "category": "ai",
+   "tokens": [
+    "aws",
+    "실행",
+    "에이전트",
+    "에이전틱",
+    "엔비디아",
+    "차세대"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "41d836294ae92fbccc70ba519a61e001df409941",
+   "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+   "simhash": "633d8d1375ce6aa5",
+   "event_key": "b51334b9bb36ae07b8f92bcff1f457f6ef4521e8",
+   "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+   "source": "TechCrunch AI",
+   "category": "ai",
+   "tokens": [
+    "didn",
+    "graveyard",
+    "list",
+    "projects",
+    "running",
+    "startups"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "85e2126f573f5b6b950a58a43f467f80ae213ff5",
+   "url": "https://www.venturesquare.net/1141368/",
+   "simhash": "f6d73e0a14d76040",
+   "event_key": "2e85ac458d4271aab1ce0ae2d535ccb0e7baec20",
+   "title": "창업을 지원하는 정부에서 성장을 설계하는 정부로…중기부 ‘기업성장정책실’ 신설",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "기업성장정책실",
+    "설계하",
+    "정부",
+    "중기부",
+    "지원하",
+    "창업"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "5f7eb8d378eb5e677ddd9d6e4141cc36f5d0d669",
+   "url": "https://www.venturesquare.net/1141335/",
+   "simhash": "de8d064c0c51242f",
+   "event_key": "434d71348a63bbaf1d04dc733185a6beb974ec76",
+   "title": "연어 대신 김에서 PDRN 추출…해양바이오 스타트업 더마레, 프리A 투자 유치",
+   "source": "벤처스퀘어",
+   "category": "biz",
+   "tokens": [
+    "pdrn",
+    "김에서",
+    "대신",
+    "더마레",
+    "연어",
+    "해양바이오"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "6f15d55e036261e723461bdfaab24b31ca5b9591",
+   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+   "simhash": "1c4f247011a2d529",
+   "event_key": "b1055f7b7de673681684b09b484c396653fa88fd",
+   "title": "AI will get cheaper to use, and pricier to build, in 2027",
+   "source": "TechCrunch Startups",
+   "category": "biz",
+   "tokens": [
+    "2027",
+    "build",
+    "cheaper",
+    "get",
+    "pricier",
+    "use"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "f2affbbf7d71223722d7fd3c2c79640f1d12cc81",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5USGpjRzQ4U1d0N09icURJSlBBMm9lT05xS1JIWmpoZFU1UVRQYU1RRk9heFJDU0VVWVY1RGFRTGYtbnY0SkloenhTa0QyUWViZy1oZ2lkQWpNdERjM2xhV21EdnREWkNIRkFkcUVB?oc=5",
+   "simhash": "01473a97c6081e97",
+   "event_key": "427e7023706386f979bf9ebf635347f05593dc5f",
+   "title": "소상공인 악순환 끊으려면…창업 전 검증·폐업 전 취업 연계해야",
+   "source": "www.cctoday.co.kr",
+   "category": "biz",
+   "tokens": [
+    "검증",
+    "끊으려면",
+    "악순환",
+    "연계해야",
+    "창업",
+    "폐업"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "9cb19dde079795ed4a3b2ce386e20aeb90555172",
+   "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+   "simhash": "6446771bfc694002",
+   "event_key": "4f1101a29b9bef8daeaf4eabb9c694e937cc23c3",
+   "title": "What Do People Do All Day?",
+   "source": "Hacker News",
+   "category": "biz",
+   "tokens": [
+    "day",
+    "people"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "cf17de3882b3b7ce3b2fe4db321f2ee7c1dd0c03",
+   "url": "https://www.khan.co.kr/article/202701011212001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "7d0045280a78b316",
+   "event_key": "557b896ca6546aa247e10408d76c792ab98c127b",
+   "title": "카니 “캐나다산 자동차 관세 35% 인상, 주저 없이 대응”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "관세",
+    "인상",
+    "자동차",
+    "주저",
+    "카니",
+    "캐나다산"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "65acc1fbae99eb99a0ed15910396bae83ef9a1fd",
+   "url": "https://www.khan.co.kr/article/202701011106001/?utm_source=khan_rss&utm_medium=rss&utm_campaign=total_news",
+   "simhash": "40d791fda8619295",
+   "event_key": "26c1403652374314cf700ad6f4c3ad44e469f369",
+   "title": "“조희대 탄핵소추 철회하라” 2차 총궐기 예고 대학생들 요구에···전용기 “헌재 결정으로 결론 내려져야”",
+   "source": "경향신문",
+   "category": "kr",
+   "tokens": [
+    "내려져야",
+    "대학생들",
+    "조희대",
+    "철회하라",
+    "총궐기",
+    "탄핵소추"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "b38f6e3308bc657eb9d5725e9ad560154f257437",
+   "url": "https://www.yna.co.kr/view/AKR20270101034200002",
+   "simhash": "3612d80a424eb790",
+   "event_key": "9aeb4a094975353e5966f7ca554e3094ab08f06a",
+   "title": "박홍근 \"다투는 사이 민생 뒷전 안 돼…양극화 완화 집중\"",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "다투",
+    "뒷전",
+    "민생",
+    "박홍근",
+    "사이",
+    "양극화"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "957a13cdde40f0cc28848f89b40e3c90316c12c5",
+   "url": "https://www.yna.co.kr/view/AKR20270101019700001",
+   "simhash": "288826870ccf4282",
+   "event_key": "cb2ef695f029c40a54dd38a2acd782b9869ca9c4",
+   "title": "金, 새해 첫날 \"曺탄핵으로 민주주의 세울 것\"…국민배당도 강조",
+   "source": "연합뉴스",
+   "category": "kr",
+   "tokens": [
+    "강조",
+    "국민배당",
+    "민주주",
+    "세울",
+    "첫날",
+    "탄핵"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "04af047bf4838f8aaa3a5981608791b30aafeb30",
+   "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918696",
+   "simhash": "a5ef66f6184eb840",
+   "event_key": "c7fc3470d89b0975a3ebb608c0bf6cf8dc4aad8f",
+   "title": "돌멩이 또 소환한 대통령…김민석 \"전 이름부터 돌멩이\"",
+   "source": "SBS",
+   "category": "kr",
+   "tokens": [
+    "김민석",
+    "돌멩",
+    "소환한",
+    "이름"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "eb711d650e7c9728a7fbc8554606f3f94705005e",
+   "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "simhash": "47570880210e146d",
+   "event_key": "9892fd02a7754d7ce8084887f23107dc50523cd2",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "auto",
+    "canada",
+    "escalation",
+    "raises",
+    "tariffs",
+    "trade"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "d103c623ee7dfb2b1beba435f2311b24db3e8e00",
+   "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+   "simhash": "ccc68599c90e0e3b",
+   "event_key": "080317b9d38bcd09978df04aa7ac23ec33f5a929",
+   "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "anti",
+    "cold",
+    "communist",
+    "target",
+    "ties",
+    "triggers"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "539e7ca6d0a996bebb720fa01ac84691424a65aa",
+   "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+   "simhash": "1d7d9cd11b03542a",
+   "event_key": "4d65810f7c4c870afb69ac35a61a6d25c66eafa6",
+   "title": "Trump says US working to get stranded Americans out of Cuba",
+   "source": "BBC World",
+   "category": "world",
+   "tokens": [
+    "americans",
+    "cuba",
+    "get",
+    "stranded",
+    "working"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "677a144b4f7b451e33008ab77f3081995b4a0b45",
+   "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+   "simhash": "90ab9892bd5d643d",
+   "event_key": "0de93d667eb76d9283faa4959304089cfb2b9e4c",
+   "title": "European leaders address war, economic challenges in New Year messages",
+   "source": "Al Jazeera",
+   "category": "world",
+   "tokens": [
+    "address",
+    "challenges",
+    "economic",
+    "european",
+    "leaders",
+    "messages"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
+   "followup_count": 0
+  },
+  {
+   "url_hash": "6c9e641d1d5d52696b38684fb884cc4e186cdd85",
+   "url": "https://www.yna.co.kr/view/AKR20270101003800071",
+   "simhash": "e94b9803c23380ac",
+   "event_key": "02940b4edb4989e88e7d8ec32e2c4ca9c63c5958",
+   "title": "美 새 우주전략 \"中·러의 적대활동 무력격퇴\"…돈로주의 확장판",
+   "source": "연합뉴스",
+   "category": "world",
+   "tokens": [
+    "돈로주",
+    "러의",
+    "무력격퇴",
+    "우주전략",
+    "적대활동",
+    "확장판"
+   ],
+   "sent_at": "2027-01-01T12:25:23+09:00",
    "followup_count": 0
   }
  ]
